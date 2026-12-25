@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Receita Federal (Auditor e Analista)</title>
+  <meta name="description" content="Central de Estudos para Auditor-Fiscal e Analista-Tributário da Receita Federal: aulas interativas, questões comentadas, revisão espaçada e simulados.">
+  <meta property="og:title" content="Central de Estudos · Receita Federal">
+  <meta property="og:description" content="Aulas interativas, questões comentadas, revisão espaçada e simulados para Auditor-Fiscal e Analista-Tributário.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#084880">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Central RFB">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <div class="app">
+    <header class="topbar" id="topbar"></header>
+    <nav class="nav" id="nav" aria-label="Navegação principal"></nav>
+    <main id="main" tabindex="-1"><p class="loading">Carregando…</p></main>
+    <footer class="rodape-site" id="rodape"></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    // Se o app não abrir (internet lenta ou arquivo que falhou), mostra um aviso em vez de ficar em "Carregando…" para sempre.
+    (function () {
+      function aviso(texto) {
+        var m = document.getElementById('main'); if (!m || !m.querySelector('.loading')) return;
+        m.innerHTML = '<div class="card"><h1>' + texto + '</h1><p>Seu progresso está salvo neste aparelho. Confira a internet e tente de novo.</p><button class="btn primary" onclick="location.reload()">Tentar de novo</button></div><p class="loading" hidden></p>';
+      }
+      addEventListener('error', function (e) { if (e.message || (e.target && /src\/app\.js/.test(e.target.src || ''))) aviso('O app não abriu'); }, true);
+      setTimeout(function () { aviso('O app está demorando para abrir'); }, 20000);
+    })();
+  </script>
+  <noscript><p class="wrap">Esta aplicação precisa de JavaScript para salvar seu progresso.</p></noscript>
+  <!-- Contagem de visitas sem cookies (GoatCounter); painel privado do responsável. -->
+  <script data-goatcounter="https://centraldeestudos.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="window.dispatchEvent(new Event('gc-pronto'))"></script>
+  <script type="module" src="src/app.js?v=1"></script>
+</body>
+</html>

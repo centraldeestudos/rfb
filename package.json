@@ -1,0 +1,16 @@
+{
+  "name": "central-de-estudos-rfb",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Central de Estudos RFB (Klogan Labs): lições, aulas interativas, questões comentadas, revisão espaçada e simulados.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --check src/app.js && node --test \"tests/*.test.js\"",
+    "conferir": "node scripts/conferir.mjs",
+    "versao": "node scripts/nova-versao.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

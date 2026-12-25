@@ -1,0 +1,8 @@
+.claude/
+.DS_Store
+node_modules/
+videos/
+revisao/
+*.zip
+*.pdf
+provas-originais/
