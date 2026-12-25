@@ -1,1 +1,3 @@
-{ "minimoPorMateria": 300, "excecoes": {}, "motivo": "Regra do dono: concurso novo só vai ao ar com 300 questões ou mais por matéria." }
+{ "minimoPorMateria": 300,
+  "excecoes": { "RLM": 150, "EST": 150, "ECON": 200, "FIN": 100, "GEST": 150, "ADP": 150, "PREV": 345 },
+  "motivo": "300 por matéria do edital. Raciocínio + Estatística, Economia + Finanças e Administração Geral + Pública são uma matéria só no edital. Em Previdenciário, 45 são de certo ou errado e não contam." }
