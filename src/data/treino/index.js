@@ -13,6 +13,10 @@ import { TREINO_PREV_1 } from './prev-1.js';
 import { TREINO_PREV_2 } from './prev-2.js';
 import { TREINO_PREV_3 } from './prev-3.js';
 import { TREINO_PREV_4 } from './prev-4.js';
+import { TREINO_COMEX_1 } from './comex-1.js';
+import { TREINO_COMEX_2 } from './comex-2.js';
+import { TREINO_COMEX_3 } from './comex-3.js';
+import { TREINO_COMEX_4 } from './comex-4.js';
 import { TREINO_ING } from './ing.js';
 import { TREINO_TI_1 } from './ti-1.js';
 import { TREINO_TI_2 } from './ti-2.js';
@@ -54,4 +58,4 @@ import { TREINO_EST_4 } from './est-4.js';
 const LICITACOES = [...TREINO_GEST_1, ...TREINO_GEST_2, ...TREINO_GEST_3, ...TREINO_GEST_4]
   .filter((q) => q.topico === 'GEST-06' && !/8\.666|10\.520/.test(JSON.stringify([q.enunciado, q.alternativas]))).map((q) => ({ ...q, topico: 'ADM-16', skill: 'treino-adm-16' }));
 
-export const QUESTOES_TREINO = semEstadual(aproveitar([...LICITACOES, ...TREINO_ING, ...TREINO_ADUA_1, ...TREINO_ADUA_2, ...TREINO_ADUA_3, ...TREINO_ADUA_4, ...TREINO_ADUA_5, ...TREINO_LTRI_1, ...TREINO_LTRI_2, ...TREINO_LTRI_3, ...TREINO_LTRI_4, ...TREINO_PREV_1, ...TREINO_PREV_2, ...TREINO_PREV_3, ...TREINO_PREV_4, ...TREINO_TI_1, ...TREINO_TI_2, ...TREINO_TI_3, ...TREINO_TI_4, ...TREINO_TRIB_1, ...TREINO_TRIB_2, ...TREINO_TRIB_3, ...TREINO_TRIB_4, ...TREINO_CONT_1, ...TREINO_CONT_2, ...TREINO_CONT_3, ...TREINO_PORT_1, ...TREINO_PORT_2, ...TREINO_PORT_3, ...TREINO_PORT_4, ...TREINO_CONST_1, ...TREINO_CONST_2, ...TREINO_CONST_3, ...TREINO_CONST_4, ...TREINO_ADM_1, ...TREINO_ADM_2, ...TREINO_ADM_3, ...TREINO_ADM_4, ...TREINO_RLM_1, ...TREINO_RLM_2, ...TREINO_RLM_3, ...TREINO_RLM_4, ...TREINO_GEST_1, ...TREINO_GEST_2, ...TREINO_GEST_3, ...TREINO_GEST_4, ...TREINO_EST_1, ...TREINO_EST_2, ...TREINO_EST_3, ...TREINO_EST_4]));
+export const QUESTOES_TREINO = semEstadual(aproveitar([...LICITACOES, ...TREINO_ING, ...TREINO_ADUA_1, ...TREINO_ADUA_2, ...TREINO_ADUA_3, ...TREINO_ADUA_4, ...TREINO_ADUA_5, ...TREINO_LTRI_1, ...TREINO_LTRI_2, ...TREINO_LTRI_3, ...TREINO_LTRI_4, ...TREINO_PREV_1, ...TREINO_PREV_2, ...TREINO_PREV_3, ...TREINO_PREV_4, ...TREINO_COMEX_1, ...TREINO_COMEX_2, ...TREINO_COMEX_3, ...TREINO_COMEX_4, ...TREINO_TI_1, ...TREINO_TI_2, ...TREINO_TI_3, ...TREINO_TI_4, ...TREINO_TRIB_1, ...TREINO_TRIB_2, ...TREINO_TRIB_3, ...TREINO_TRIB_4, ...TREINO_CONT_1, ...TREINO_CONT_2, ...TREINO_CONT_3, ...TREINO_PORT_1, ...TREINO_PORT_2, ...TREINO_PORT_3, ...TREINO_PORT_4, ...TREINO_CONST_1, ...TREINO_CONST_2, ...TREINO_CONST_3, ...TREINO_CONST_4, ...TREINO_ADM_1, ...TREINO_ADM_2, ...TREINO_ADM_3, ...TREINO_ADM_4, ...TREINO_RLM_1, ...TREINO_RLM_2, ...TREINO_RLM_3, ...TREINO_RLM_4, ...TREINO_GEST_1, ...TREINO_GEST_2, ...TREINO_GEST_3, ...TREINO_GEST_4, ...TREINO_EST_1, ...TREINO_EST_2, ...TREINO_EST_3, ...TREINO_EST_4]));
