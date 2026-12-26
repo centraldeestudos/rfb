@@ -3,6 +3,7 @@ import { PREV_1 } from './aulas-prev-lote1.js';
 import { PREV_2 } from './aulas-prev-lote2.js';
 import { PREV_3 } from './aulas-prev-lote3.js';
 import { juntar } from './lote-helper.js';
+import { AULAS_RFB } from './aulas-rfb/index.js';
 import { aplicarAprofundamento } from './aprofundar/index.js';
 import { LABS } from './labs/index.js';
 import { AULAS_EST_L, QUESTOES_EST_L } from './aulas-est-lote.js';
@@ -260,7 +261,7 @@ const TODAS = [
 aplicarAprofundamento(TODAS);
 const PREV = juntar([...PREV_1, ...PREV_2, ...PREV_3]);
 // Previdenciário: as três questões de cada aula são de certo ou errado (treino rápido); o banco e os simulados usam 5 alternativas.
-export const AULAS = aproveitar([...TODAS, ...PREV.aulas]);
+export const AULAS = [...aproveitar([...TODAS, ...PREV.aulas]), ...AULAS_RFB];
 export const QUESTOES_AULAS = aproveitar([...QUESTOES, ...PREV.questoes]);
 for (const a of AULAS) if (!a.visual && LABS[a.id]) { a.visual = 'lab'; a.lab = LABS[a.id]; }
 

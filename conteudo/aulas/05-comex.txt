@@ -1,0 +1,370 @@
+@COMEX-01|Por que os países trocam|Teorias do comércio e balanço de pagamentos|Quem faz melhor o quê
+O Aplicar as teorias do comércio e ler as contas externas.
+S O país A faz vinho e tecido mais rápido que B. Ainda assim, vale a pena comprar algo de B?
+Z Vale. O que importa é a **vantagem comparativa**: produzir aquilo em que se abre mão de menos.
+Z **Vantagem absoluta** (Adam Smith) olha quem produz com menos trabalho. **Comparativa** (Ricardo) olha o **custo de oportunidade**.
+M **Heckscher-Ohlin:** o país exporta o bem que usa mais o fator que tem em abundância (terra, trabalho ou capital).
+M **Paradoxo de Leontief:** os Estados Unidos, ricos em capital, exportavam bens com mais trabalho. O dado contrariou o modelo.
+M **Nova teoria (Krugman):** economias de escala e variedade explicam o comércio entre países parecidos e dentro do mesmo setor.
+M **Termos de troca:** preço das exportações ÷ preço das importações. Se sobe, o país compra mais com a mesma venda.
+M **Balanço de pagamentos:** transações correntes (bens, serviços, renda primária e secundária), conta capital e conta financeira. Déficit corrente precisa de financiamento.
+M **Desvalorização** encarece o importado e barateia o exportado. Melhora o saldo se as quantidades reagirem: soma das elasticidades maior que 1 (**Marshall-Lerner**). No começo pode piorar: **curva J**.
+M **Bretton Woods:** dólar ligado ao ouro e moedas ligadas ao dólar, até o início dos anos 1970. Dilema de Triffin: os déficits que davam liquidez minavam a confiança.
+P Ter vantagem absoluta em tudo não impede o ganho com a troca.
+P Com câmbio flutuante e capital livre, política fiscal perde força e a monetária ganha.
+P Juros pagos ao exterior são renda primária; remessa de emigrante é renda secundária.
+A Uma médica digita mais rápido que o secretário. Mesmo assim contrata o secretário: a hora dela vale mais atendendo.
+E País com muita terra exporta soja: Heckscher-Ohlin.
+E Alemanha e França trocam carros entre si: escala e variedade.
+N A médica e o secretário.|Vantagem comparativa.|Médica rápida em tudo=Vantagem absoluta;Consulta perdida ao digitar=Custo de oportunidade;Dividir as tarefas=Especialização|No consultório há salário combinado; entre países, os preços decidem quem ganha mais.
+D Smith: absoluta. Ricardo: comparativa.
+D Heckscher-Ohlin: fatores abundantes.
+D Termos de troca: Px ÷ Pm.
+D Transações correntes: bens + serviços + rendas.
+D Marshall-Lerner: soma das elasticidades > 1.
+R A faz vinho em 2 h e tecido em 4 h. B, 6 h em cada. Quem exporta o quê?|**Custo do vinho em A:** 2/4 = 0,5 tecido.|**Em B:** 6/6 = 1 tecido.|**Menor custo:** vinho em A; logo, tecido em B.|**Conclusão:** A exporta vinho, e B, tecido.
+X Confundir absoluta com comparativa.|A comparativa usa custo de oportunidade.
+X Achar que desvalorizar melhora o saldo na hora.|Pode piorar antes: curva J.
+X Pôr juros na conta de serviços.|São renda primária.
+Q Com suas palavras: por que até o país mais produtivo ganha com o comércio?
+V O que é custo de oportunidade?|O que se deixa de produzir para fazer outra coisa.
+V O que Leontief encontrou?|Resultado contrário ao previsto para um país rico em capital.
+V O que mede a renda primária?|Juros, lucros e salários entre residentes e não residentes.
+F CONC: Teorias do comércio e balanço de pagamentos.
+@COMEX-02|Políticas comerciais, GATT e barreiras|Proteger ou abrir|Tarifa, cota e exigência técnica
+O Classificar barreiras e aplicar os princípios do sistema multilateral.
+S Um país baixa a tarifa do café só para um amigo. Os outros membros da OMC podem reclamar?
+Z Podem. Pela **nação mais favorecida**, a vantagem dada a um vale para todos os membros.
+Z **Tratamento nacional:** depois de entrar e pagar os direitos, o produto estrangeiro não pode ser pior tratado que o nacional.
+M **Barreira tarifária:** o imposto de importação. Pode ser ad valorem (%), específica (valor por unidade) ou mista.
+M **Não tarifárias:** cota, licença, exigência técnica, medida sanitária, controle de preço, compras com preferência nacional.
+M **Tarifa consolidada** é o teto prometido na OMC; **aplicada** é a cobrada de fato, igual ou menor.
+M **Efeitos da tarifa (país pequeno):** preço interno sobe, consumo e importação caem, produção local cresce, governo arrecada e há **perda de peso morto**. A cota dá efeito parecido, mas a renda fica com quem tem a licença.
+M **Proteção efetiva:** mede a proteção do valor agregado. Insumo livre e produto final taxado protegem mais que a tarifa mostra.
+M **Argumentos de proteção:** indústria nascente (temporária), segurança, emprego. **Substituição de importações:** criar indústria para o mercado interno.
+M **Rodadas do GATT:** Kennedy (antidumping), Tóquio (barreiras não tarifárias), Uruguai (criou a OMC, com serviços e propriedade intelectual), Doha (desenvolvimento).
+P Exceções à nação mais favorecida: acordos regionais, sistema de preferências para países em desenvolvimento e defesa comercial.
+P Restrição quantitativa é proibida em regra pelo artigo XI, com exceções.
+A Nação mais favorecida é a regra da festa: se deu bolo a um convidado, dê a todos. Tratamento nacional é não dar ao convidado o pedaço queimado.
+E Exigir rótulo só do produto importado: fere o tratamento nacional.
+E Tarifa de 15% mais US$ 2,00 por quilo: mista.
+N Regras de uma festa.|Os princípios.|Bolo para todos=Nação mais favorecida;Mesmo pedaço para visita e família=Tratamento nacional;Prometer um teto de cobrança na porta=Tarifa consolidada|Na festa o anfitrião manda; na OMC há exceções previstas.
+D Art. I do GATT: nação mais favorecida.
+D Art. III: tratamento nacional.
+D Art. XI: fim das restrições quantitativas.
+D Art. XX: exceções gerais.
+D Art. XXIV: acordos regionais.
+R Tarifa consolidada de 35% e aplicada de 14%. O país pode subir para 20%?|**Teto:** 35%.|**Nova aplicada:** 20%.|**Compare:** 20 < 35.|**Conclusão:** pode, desde que valha para todos os membros.
+X Tratar cota e tarifa como iguais.|Na cota, a renda vai a quem importa.
+X Confundir os dois princípios.|Um é entre estrangeiros; o outro, entre estrangeiro e nacional.
+X Defender indústria nascente para sempre.|O argumento é temporário.
+Q Com suas palavras: por que uma cota pode ser pior que uma tarifa?
+V O que é tarifa consolidada?|O teto assumido na OMC.
+V Qual rodada criou a OMC?|A do Uruguai.
+V O que mede a proteção efetiva?|A proteção sobre o valor agregado.
+F GATT: Arts. I, II, III, XI, XX e XXIV.
+@COMEX-03|Integração regional e blocos|Da preferência à união econômica|Que degrau é este?
+O Reconhecer o estágio de integração de cada bloco e seus efeitos.
+S Três países zeraram tarifas entre si, mas cada um cobra o que quer de fora. Que bloco é esse?
+Z É **área de livre comércio**. A integração é uma escada, e cada degrau acrescenta algo.
+Z **1.** Preferência tarifária: desconto. **2.** Livre comércio: zero entre sócios. **3.** União aduaneira: tarifa externa comum. **4.** Mercado comum: circulam bens, serviços, capital e pessoas. **5.** União econômica: políticas e moeda.
+M **Criação de comércio:** o sócio mais eficiente substitui a produção local cara. **Desvio:** o sócio mais caro toma o lugar de um terceiro mais eficiente.
+M **Regras de origem** impedem que um terceiro entre pelo sócio de tarifa menor. São mais necessárias na área de livre comércio.
+M **GATT, art. XXIV** aceita blocos se eliminarem barreiras em quase todo o comércio interno e não piorarem a situação dos demais.
+M **União Europeia:** mercado comum e, na zona do euro, união econômica e monetária. **USMCA** (sucessor do Nafta): livre comércio.
+M **ALADI** (Tratado de Montevidéu de 1980): flexível, com acordos de alcance parcial. Sucedeu a ALALC (1960).
+M **Comunidade Andina:** Bolívia, Colômbia, Equador e Peru. **Aliança do Pacífico:** Chile, Colômbia, México e Peru.
+M **SICA:** América Central. **CARICOM:** Caribe.
+P Tarifa externa comum separa livre comércio de união aduaneira.
+P Livre circulação de pessoas e capitais separa união aduaneira de mercado comum.
+P Pertencer à ALADI não impede de pertencer ao Mercosul.
+A É um condomínio que evolui: primeiro desconto entre vizinhos, depois sem cobrança, depois mesma portaria, depois portas abertas, por fim conta conjunta.
+E Sócios com mesma tarifa para terceiros: união aduaneira.
+E Compra do sócio que custa mais que a de fora, só por ser livre de tarifa: desvio.
+N Um condomínio.|Os estágios.|Sem cobrança entre vizinhos=Livre comércio;Portaria única=União aduaneira;Portas abertas=Mercado comum;Conta conjunta=União monetária|Condomínio tem um síndico; bloco pode ser só entre governos.
+D Livre comércio: zero interno, tarifas próprias.
+D União aduaneira: tarifa externa comum.
+D Mercado comum: fatores circulam.
+D ALADI: 1980, acordos parciais.
+D Desvio x criação de comércio.
+R Fora do bloco o produto custa 100, com tarifa de 20%; no sócio, 110, sem tarifa. O que ocorre?|**Preço de fora com tarifa:** 120.|**Preço do sócio:** 110.|**Escolha:** compra do sócio.|**Conclusão:** desvio de comércio, porque o produtor eficiente (100) perdeu a venda.
+X Chamar livre comércio de união aduaneira.|Falta a tarifa externa comum.
+X Achar que todo bloco só cria comércio.|Pode haver desvio.
+X Pôr o Chile na Comunidade Andina como membro.|Saiu em 1976.
+Q Com suas palavras: por que a área de livre comércio precisa de regra de origem?
+V O que acrescenta o mercado comum?|Circulação de serviços, capital e pessoas.
+V O que é a ALADI?|Associação latino-americana de integração, flexível.
+V Qual artigo do GATT trata dos blocos?|O XXIV.
+F GATT: Art. XXIV.
+F CONC: Estágios de integração e blocos.
+@COMEX-04|Mercosul|Órgãos, tarifa comum, origem e controvérsias|Quem decide no bloco
+O Identificar órgãos, normas e solução de controvérsias do Mercosul e o estágio do bloco.
+S Um sócio descumpre uma regra do bloco. Quem julga, e onde fica o tribunal?
+Z O **Mercosul** nasceu com o **Tratado de Assunção** (1991). O objetivo é um mercado comum; hoje é uma **união aduaneira imperfeita**, porque há exceções à tarifa comum.
+Z Controvérsia: negociação direta, tribunal arbitral **ad hoc** e recurso ao **Tribunal Permanente de Revisão**, em Assunção.
+M **Ouro Preto (1994):** deu personalidade jurídica internacional e definiu os órgãos.
+M **Com poder de decisão:** Conselho do Mercado Comum (**decisões**), Grupo Mercado Comum (**resoluções**) e Comissão de Comércio (**diretrizes**). Decidem por consenso, com todos os Estados presentes.
+M **Outros:** Parlamento, Foro Consultivo Econômico-Social e Secretaria, em Montevidéu.
+M **Olivos (2002):** regula as controvérsias. As partes podem ir direto ao Tribunal Permanente.
+M **Ushuaia:** compromisso democrático; a ruptura pode levar à suspensão.
+M **Tarifa externa comum (TEC):** usa a NCM, de oito dígitos: seis do Sistema Harmonizado e dois do bloco. Há listas de exceção.
+M **Origem:** o regime novo, em vigor no Brasil desde julho de 2024, admite até 45% de conteúdo de fora, como regra geral.
+M **FOCEM:** fundo que reduz diferenças entre os sócios.
+M **Composição:** Argentina, Brasil, Paraguai, Uruguai e Bolívia (adesão em 2024). Venezuela está suspensa.
+P Normas do bloco são obrigatórias, mas não valem direto no país: precisam ser **incorporadas**.
+P O bloco é intergovernamental, e não supranacional.
+P Secretaria: Montevidéu. Tribunal: Assunção.
+A É uma cooperativa de vizinhos em que toda decisão exige que todos digam sim, e cada um ainda precisa aprová-la em casa.
+E Conselho edita uma decisão sobre tarifas: vale após incorporação.
+E Suspensão do Paraguai em 2012: cláusula democrática.
+N Cooperativa de vizinhos.|O Mercosul.|Assembleia dos chefes=Conselho;Diretoria=Grupo;Setor de vendas=Comissão de Comércio;Aprovar em casa=Incorporação|Na cooperativa a maioria basta; no bloco, exige-se consenso.
+D 1991: Assunção. 1994: Ouro Preto. 2002: Olivos.
+D CMC: decisões. GMC: resoluções. CCM: diretrizes.
+D NCM: 6 dígitos do SH + 2 do bloco.
+D Consenso para decidir.
+D Tribunal Permanente: Assunção.
+R Produto feito no Brasil com 40% de insumos asiáticos circula como originário?|**Regra geral:** até 45% de fora.|**Caso:** 40%.|**Compare:** dentro do limite.|**Conclusão:** em regra, sim, salvo requisito específico.
+X Chamar o Mercosul de mercado comum pronto.|É união aduaneira imperfeita.
+X Trocar decisões por resoluções.|Decisões são do Conselho; resoluções, do Grupo.
+X Dizer que a norma vale direto.|Precisa de incorporação.
+Q Com suas palavras: por que se diz que a união aduaneira é imperfeita?
+V Qual o objetivo do Tratado de Assunção?|Constituir um mercado comum.
+V Que protocolo trata de controvérsias?|Olivos.
+V Para que serve o FOCEM?|Reduzir assimetrias entre sócios.
+F MERC: Órgãos, normas e controvérsias.
+@COMEX-05|OMC e seus acordos|Regras, decisões e disputas entre países|O país que descumpre
+O Explicar a estrutura da OMC, o sistema de disputas e os principais acordos.
+S O país X proíbe a carne do país Y alegando doença, sem prova científica. O que Y pode fazer?
+Z Pode abrir uma **controvérsia na OMC**. A regra sanitária precisa de base científica.
+Z A **OMC** foi criada pelo Acordo de Marraqueche e funciona desde 1995. Decide, em regra, por **consenso**, um país, um voto.
+M **Etapas da disputa:** consultas (60 dias em regra), painel, apelação, adoção do relatório, cumprimento e, se não cumprir, compensação ou retaliação autorizada.
+M **Consenso negativo:** o relatório é adotado, salvo se todos forem contra.
+M **Órgão de Apelação:** só questões de direito. Está parado desde 2019 por falta de membros.
+M **GATS:** serviços, em quatro modos: comércio transfronteiriço, consumo no exterior, presença comercial e movimento de pessoas.
+M **TRIPS:** propriedade intelectual. **TRIMS:** medidas de investimento, como exigir conteúdo nacional.
+M **SPS:** medidas sanitárias, com base científica. **TBT:** regulamentos técnicos, sem obstáculo desnecessário.
+M **Outros:** licenças de importação, valoração, regras de origem, subsídios, antidumping, salvaguardas, agricultura e facilitação do comércio.
+M **Tratamento especial e diferenciado:** prazos maiores para países em desenvolvimento.
+P Nem todo acordo obriga todos: os **plurilaterais** (como compras governamentais) só valem para quem aderiu.
+P Retaliação precisa de autorização do Órgão de Solução de Controvérsias.
+A É um condomínio com regimento, síndico e câmara de conciliação. A diferença é que o síndico não tem polícia: quem pune é o vizinho prejudicado, com autorização.
+E Turista brasileiro usa hotel em Portugal: consumo no exterior.
+E Banco estrangeiro abre agência aqui: presença comercial.
+N Um condomínio.|A OMC.|Regimento=Acordos;Conversa antes da briga=Consultas;Câmara=Painel;Multa aplicada pelo vizinho=Retaliação autorizada|No condomínio há justiça comum acima; na OMC, não.
+D 1995: início da OMC.
+D Consultas: 60 dias em regra.
+D Apelação: só direito.
+D GATS: quatro modos.
+D Relatório: consenso negativo.
+R Empresa indiana faz software e entrega pela internet ao Brasil. Qual o modo do GATS?|**Quem se move?** Ninguém.|**O que cruza a fronteira?** O serviço.|**Modo 1:** transfronteiriço.|**Conclusão:** comércio transfronteiriço.
+X Retaliar por conta própria.|Exige autorização.
+X Dar ao Órgão de Apelação o reexame dos fatos.|Só examina direito.
+X Trocar SPS por TBT.|SPS: saúde e sanidade. TBT: requisito técnico.
+Q Com suas palavras: por que a disputa começa com consultas?
+V Quem criou a OMC?|O Acordo de Marraqueche.
+V O que TRIMS proíbe?|Exigências como conteúdo nacional mínimo.
+V O que é acordo plurilateral?|O que só obriga quem adere.
+F GATT: Acordo de Marraqueche, GATS, TRIPS, SPS, TBT e controvérsias.
+@COMEX-06|Defesa comercial|Antidumping, compensatórias e salvaguardas|Preço justo ou surto?
+O Aplicar os requisitos e prazos de cada medida e saber quem decide no Brasil.
+S A importação de um calçado triplicou. O preço é normal na origem. A fábrica nacional pode pedir antidumping?
+Z Não: sem preço menor que o da origem, não há **dumping**. Pode ser caso de **salvaguarda**, por surto com prejuízo grave.
+Z São três remédios: **antidumping** (preço desleal), **compensatória** (subsídio) e **salvaguarda** (surto).
+M **Margem de dumping:** valor normal − preço de exportação, em condições comparáveis. Relativa: divide pelo preço de exportação.
+M **Sem venda normal na origem:** usa-se preço a terceiro país ou **valor construído** (custo + despesas + lucro).
+M **Provas:** prática, dano à indústria doméstica e nexo causal.
+M **Subsídio acionável:** contribuição do governo, benefício e **especificidade**. Subsídio à exportação e ao uso de produto nacional é proibido.
+M **Salvaguarda:** alcança todas as origens, dano grave, até 4 anos, no total 8 (10 no Brasil, como país em desenvolvimento). Pede ajuste da indústria e pode exigir compensação.
+M **Prazos:** antidumping e compensatória até 5 anos, com revisão; compromisso de preço suspende a investigação.
+M **No Brasil:** o Departamento de Defesa Comercial, na Secex, investiga; o Gecex, da Camex, decide; recurso ao Conselho Estratégico; a Receita cobra.
+P Não se somam antidumping e compensatória pela mesma situação de dumping ou de subsídio à exportação.
+P Margem de minimis: menos de 2% no antidumping encerra a investigação.
+P Menor direito: pode-se cobrar menos que a margem, se bastar.
+A São três remédios para três males: febre, infecção e excesso. O médico precisa do exame certo antes de receitar.
+E Governo estrangeiro financia aço a juro zero: compensatória.
+E Preço na origem 100, exportação a 80: margem relativa de 25%.
+N Três remédios.|As medidas.|Preço desleal=Antidumping;Ajuda do governo=Compensatória;Excesso repentino=Salvaguarda|O remédio cura; a medida só compensa por um tempo.
+D Antidumping: 5 anos, com revisão.
+D Salvaguarda: 4 anos, prorrogável.
+D Dano: importante no antidumping, grave na salvaguarda.
+D Decisão: Gecex. Investigação: Secex.
+D Menos de 2%: margem desprezível.
+R Valor normal de US$ 60,00, exportação a US$ 48,00. Margem relativa?|**Absoluta:** 60 − 48 = 12.|**Divide:** 12 ÷ 48.|**Resultado:** 0,25.|**Conclusão:** 25%.
+X Pedir antidumping por surto de compras.|Surto é caso de salvaguarda.
+X Dispensar o nexo causal.|É requisito das medidas.
+X Dizer que a Receita decide a medida.|Ela cobra; o Gecex decide.
+Q Com suas palavras: por que a salvaguarda exige prejuízo mais forte?
+V O que é valor construído?|Custo, despesas e lucro razoável.
+V O que é compromisso de preço?|O exportador revê o preço para eliminar o dano.
+V O que torna o subsídio questionável?|Benefício, governo e especificidade.
+F D8058: Requisitos e prazos.
+F GATT: Art. VI e acordos de antidumping, subsídios e salvaguardas.
+@COMEX-07|Valoração aduaneira|Seis métodos, uma ordem|Primeiro, o preço pago
+O Aplicar os métodos do Acordo de Valoração na ordem certa e fazer os ajustes.
+S O importador declarou US$ 50.000,00, mas pagou à parte US$ 3.000,00 de comissão de venda. A base muda?
+Z Muda. O **valor de transação** é o preço pago ou a pagar **mais** os ajustes do artigo 8. A comissão de venda entra.
+Z São seis métodos, em **ordem obrigatória**: só se passa ao seguinte se o anterior não servir.
+M **1º Valor de transação** da própria mercadoria. **2º** De mercadorias idênticas. **3º** De similares. **4º Dedutivo:** parte da revenda aqui e deduz. **5º Computado:** soma custos, despesas e lucro. **6º Último recurso:** critérios razoáveis.
+M **Ordem trocável:** só entre o 4º e o 5º, a pedido do importador, conforme a regra do país.
+M **Somam-se:** comissão de venda e corretagem, embalagem, materiais fornecidos pelo comprador (**assists**), royalties ligados à mercadoria e **condição de venda**, parte da revenda que volta ao vendedor. No Brasil, também frete e seguro até o porto.
+M **Não entram:** comissão de compra, montagem após a importação, transporte interno e tributos daqui, se destacados.
+M **Partes vinculadas:** o vínculo não derruba o preço; é preciso ver se o influenciou.
+M **Dúvida do fisco:** primeiro pedir explicações e documentos; só depois afastar o primeiro método.
+P Último recurso proíbe: preço de venda de bem produzido no país, preço do mercado interno do exportador, o maior de dois valores, valores mínimos e arbitrários.
+P Sem venda (amostra, consignação, aluguel), o primeiro método não se aplica.
+A É como descobrir o preço justo de um carro: primeiro, o recibo; sem ele, um carro igual; depois, um parecido; depois, contas de trás para a frente.
+E Molde enviado de graça ao fabricante: assist, soma-se.
+E Seguro interno destacado: não entra.
+N O preço de um carro usado.|Os métodos.|Recibo=Valor de transação;Carro igual=Idênticas;Carro parecido=Similares;Revenda menos lucro=Dedutivo;Peças mais mão de obra=Computado|No carro você escolhe o critério; na aduana, a ordem é fixa.
+D Artigo 1: valor de transação. Artigo 8: ajustes.
+D Ordem: transação, idênticas, similares, dedutivo, computado, último recurso.
+D Royalties: ligação + condição de venda.
+D Comissão de venda soma; de compra, não.
+D Base: artigo VII do GATT.
+R Preço de 50.000, comissão de venda de 3.000, comissão de compra de 2.000 e embalagem de 1.000. Valor?|**Preço:** 50.000.|**Somam:** 3.000 e 1.000.|**Não soma:** comissão de compra.|**Conclusão:** US$ 54.000,00, antes de frete e seguro.
+X Rejeitar preço só por haver vínculo.|É preciso mostrar influência.
+X Pular direto ao último recurso.|A ordem é obrigatória.
+X Somar todo royalty.|Só o ligado ao bem e condição da venda.
+Q Com suas palavras: por que a ordem dos métodos protege o importador?
+V O que são assists?|Bens ou serviços que o comprador fornece ao produtor, grátis ou a preço reduzido.
+V O que é método computado?|Custo, despesas e lucro.
+V O que a aduana faz antes de recusar o preço?|Pede explicações e documentos.
+F GATT: Art. VII e Acordo de Valoração Aduaneira, arts. 1 a 8.
+F D6759: Arts. 75 a 89.
+@COMEX-08|Classificação de mercadorias e aduana mundial|SH, NCM, regras gerais e Marco SAFE|Bicicleta desmontada
+O Usar as regras gerais de interpretação e situar o papel da Organização Mundial das Aduanas.
+S Uma bicicleta chega desmontada na caixa. Classifica-se como peças ou como bicicleta?
+Z Como **bicicleta**. A Regra Geral 2 a) trata o artigo incompleto ou desmontado, com as características essenciais, como completo.
+Z O **Sistema Harmonizado (SH)** dá um código a cada mercadoria. A **NCM** usa os seis dígitos dele e acrescenta dois.
+M **Estrutura:** capítulo (2 dígitos), posição (4), subposição (6), item (7º) e subitem (8º).
+M **Regra 1:** valem os textos das posições e as notas; títulos são só indicativos.
+M **Regra 2 b):** misturas e artigos de mais de uma matéria.
+M **Regra 3:** na dúvida entre posições: a) a mais **específica**; b) a que dá o **caráter essencial**; c) a **última** na ordem numérica.
+M **Regra 4:** artigo mais semelhante. **Regra 5:** estojos e embalagens. **Regra 6:** subposições, comparando só as do mesmo nível.
+M **NESH:** notas explicativas, apoio fundamental na interpretação.
+M **Para que serve o código:** alíquota, licença, defesa comercial, origem, estatística.
+M **OMA** (Bruxelas): administra o SH, a **Convenção de Quioto Revisada** (simplificação) e o **Marco SAFE** (segurança, base do OEA).
+P Siga a ordem: não use a Regra 3 se a 1 resolve.
+P Kit de venda a varejo: vale o artigo que dá o caráter essencial.
+P Errar o código gera multa de 1% do valor aduaneiro, além da diferença de tributo.
+A É como guardar um objeto na loja: primeiro a placa da seção; se serve em duas, a mais exata; se empatar, a que define o objeto; por fim, a última placa.
+E Barbeador elétrico: posição própria vale mais que “aparelhos elétricos”.
+E Estojo de violão vendido junto: segue o violão.
+N A seção da loja.|As regras gerais.|Placa exata=Mais específica;O que define o objeto=Caráter essencial;Última placa=Última posição|Na loja, seção errada só atrapalha; na aduana, gera multa.
+D NCM: 8 dígitos (6 do SH + 2).
+D RGI 1: textos e notas.
+D RGI 2 a): incompleto e desmontado.
+D RGI 3: específica, essencial, última.
+D OMA: sede em Bruxelas.
+R Estojo com escova, pente e tesoura, para viagem. Como classificar?|**Regra 1:** não há posição para o conjunto inteiro, na hipótese.|**Regra 3 a):** as posições citam só partes.|**Regra 3 b):** qual dá o caráter essencial?|**Conclusão:** se nenhum se destaca, 3 c): a última na ordem numérica.
+X Classificar pelo título da seção.|Títulos são indicativos.
+X Começar pela regra do mais específico.|Primeiro a Regra 1.
+X Tratar desmontado como peças soltas.|Vale o artigo completo.
+Q Com suas palavras: por que a ordem das regras evita brigas?
+V Quantos dígitos tem a NCM?|Oito.
+V O que são as NESH?|Notas que explicam o Sistema Harmonizado.
+V O que é o Marco SAFE?|Normas da OMA para segurança da cadeia logística.
+F SH: Regras gerais, Quioto e SAFE.
+F D6759: Arts. 94 e 711.
+@COMEX-09|Órgãos, Siscomex e modalidades|Quem faz o quê no comércio exterior brasileiro|Conta e ordem ou encomenda?
+O Identificar os órgãos, os sistemas e as modalidades de importação, exportação e incentivo.
+S A loja quer importar, mas usa uma trading. Quem compra: a loja ou a trading? A resposta muda a modalidade.
+Z **Por conta própria:** importa para si. **Por conta e ordem:** a trading só presta serviço, com dinheiro da loja. **Por encomenda:** a trading compra com recurso próprio e revende ao encomendante certo.
+Z Esconder o real comprador é infração grave: **interposição fraudulenta**.
+M **Camex:** formula políticas. O Conselho Estratégico é presidido pelo **Vice-Presidente da República**; o Gecex decide tarifas e defesa comercial.
+M **Secex** (Ministério do Desenvolvimento, Indústria, Comércio e Serviços): licenças, drawback, estatísticas e investigação de dumping.
+M **Receita Federal:** controle aduaneiro e tributos. **Banco Central:** câmbio. **Itamaraty:** negociações.
+M **Portal Único Siscomex:** janela única. **Duimp** e **DU-E** reúnem dados em uma declaração. **Catálogo de Produtos** guarda descrição por atributos.
+M **Licenciamento:** a maior parte é dispensada; outras exigem licença, automática ou não.
+M **Exportação direta** (o próprio produtor) ou **indireta** (por comercial exportadora, com fim específico).
+M **Apoio:** Proex (financiamento e equalização), seguro de crédito, BNDES, Apex-Brasil.
+P Encomendante e adquirente precisam ser informados na declaração.
+P Exportação em consignação: envia sem venda fechada, com prazo para vender ou trazer de volta.
+P Imposto de exportação e de importação são extrafiscais: o Executivo muda alíquotas.
+A Conta e ordem é pedir ao amigo que compre com o seu dinheiro. Encomenda é ele comprar com o dele porque você prometeu ficar com o produto.
+E Trading fecha câmbio com recurso da loja: conta e ordem.
+E Governo cobre a diferença de juros: equalização do Proex.
+N Pedir ao amigo.|Modalidades.|Com o seu dinheiro=Conta e ordem;Com o dele, para você=Encomenda;Comprar sozinho=Conta própria|Entre amigos basta a palavra; na aduana, há contrato e registro.
+D Camex: política. Secex: execução administrativa.
+D Duimp: importação. DU-E: exportação.
+D Conta e ordem: recurso do adquirente.
+D Encomenda: recurso do importador.
+D Proex: financiamento e equalização.
+R Trading usa capital próprio e já tem contrato de revenda à loja. Modalidade?|**Dinheiro:** da trading.|**Destino:** comprador certo.|**Serviço ou compra?** Compra e revenda.|**Conclusão:** importação por encomenda.
+X Chamar toda compra por trading de conta e ordem.|Depende de quem paga.
+X Pôr a presidência do Conselho da Camex no Ministro da Fazenda.|É do Vice-Presidente da República.
+X Dizer que a Receita concede drawback suspensão.|É a Secex.
+Q Com suas palavras: por que a lei quer saber quem é o comprador de verdade?
+V O que é DU-E?|Declaração única de exportação.
+V O que faz a Apex-Brasil?|Promove exportações e atrai investimentos.
+V O que é interposição fraudulenta?|Ocultar o real interessado na operação.
+F D6759: Regras de importação por terceiros e de despacho.
+F CONC: Órgãos e sistemas de comércio exterior.
+@COMEX-10|Câmbio, pagamentos e seguro|Como o dinheiro atravessa a fronteira|Quem corre o risco
+O Comparar formas de pagamento pelo risco e explicar as regras de câmbio e de seguro.
+S Você vende para um cliente novo do outro lado do mundo. Entrega primeiro ou recebe primeiro?
+Z Depende do risco. No **pagamento antecipado**, o risco é do importador. Na **remessa sem saque**, é do exportador.
+Z No meio ficam a **cobrança documentária** e a **carta de crédito**, em que o banco participa.
+M **Lei 14.286/2021:** câmbio livre, sem limite de valor, por instituição autorizada; o cliente declara a finalidade; o exportador pode manter recursos fora.
+M **Câmbio flutuante** com atuação eventual do Banco Central: flutuação suja.
+M **Cobrança à vista:** documentos contra pagamento. **A prazo:** documentos contra aceite. O banco **não garante**.
+M **Carta de crédito:** o banco emissor paga se os documentos estiverem **conformes**. É irrevogável (UCP 600) e independente da compra e venda: o banco olha papel, não mercadoria.
+M **Confirmada:** um segundo banco também garante.
+M **ACC:** adiantamento antes do embarque. **ACE:** depois do embarque.
+M **Seguro:** avaria **particular** atinge um interessado; avaria **grossa** é sacrifício proposital para salvar todos, e o prejuízo é rateado.
+M **CIF e CIP:** o vendedor contrata seguro de, no mínimo, 110% do valor.
+P Ordem de segurança para o exportador: antecipado, carta de crédito, cobrança, sem saque.
+P Discrepância nos documentos permite recusar o pagamento.
+P Hedge protege contra a variação do câmbio.
+A É como comprar de um estranho pela internet: pagar antes, pagar na entrega, ou usar um intermediário que segura o dinheiro até conferir os papéis.
+E Jogar carga ao mar na tempestade: avaria grossa.
+E Empresa do mesmo grupo: remessa sem saque.
+N Compra entre estranhos.|Formas de pagamento.|Pagar antes=Antecipado;Intermediário que garante=Carta de crédito;Entregador que cobra=Cobrança;Fiado=Sem saque|O intermediário da internet olha o produto; o banco só olha documentos.
+D Antecipado: risco do importador.
+D Sem saque: risco do exportador.
+D UCP 600: crédito irrevogável.
+D ACC: antes do embarque. ACE: depois.
+D Seguro CIF e CIP: 110%.
+R O navio chega com carga defeituosa, mas os documentos da carta de crédito estão perfeitos. O banco paga?|**Princípio:** autonomia do crédito.|**O que o banco examina:** documentos.|**Situação:** conformes.|**Conclusão:** paga; o defeito se discute no contrato de venda.
+X Dizer que o banco garante a cobrança.|Só entrega documentos e cobra.
+X Achar que há teto para comprar dólar.|A lei não fixa limite de valor.
+X Ratear avaria particular.|Só a grossa é rateada.
+Q Com suas palavras: por que a carta de crédito dá segurança aos dois lados?
+V Quem declara a finalidade do câmbio?|O cliente.
+V O que é ACE?|Adiantamento sobre cambiais entregues, após o embarque.
+V O que é avaria grossa?|Dano proposital para salvar navio e carga, dividido entre todos.
+F L14286: Arts. 2º a 6º.
+F CCI: UCP 600 e coberturas de seguro.
+@COMEX-11|Incoterms, contratos e transporte|Onde passa o risco|FOB ou FCA?
+O Dizer, em cada Incoterm, onde o risco passa e quem paga frete e seguro.
+S No contrato CIF Santos, o navio afunda no caminho. O prejuízo é do vendedor, que pagou o frete, ou do comprador?
+Z Do **comprador**. No CIF, o vendedor paga frete e seguro até Santos, mas o **risco** passa quando a carga embarca na origem.
+Z **Incoterms** dizem quem entrega, quem paga e quem corre o risco. Não tratam de preço, propriedade nem de quebra do contrato.
+M **Grupo E:** EXW, vendedor deixa no seu estabelecimento. **Grupo F:** FCA, FAS, FOB, comprador paga o frete principal. **Grupo C:** CFR, CIF, CPT, CIP, vendedor paga o frete, mas o risco passa na origem. **Grupo D:** DAP, DPU, DDP, risco do vendedor até o destino.
+M **Só para navio:** FAS, FOB, CFR e CIF. Contêiner entregue em terminal: melhor FCA, CPT ou CIP.
+M **Incoterms 2020:** DPU no lugar do DAT; seguro do CIP com cobertura ampla; CIF, com a mínima.
+M **DDP:** vendedor desembaraça na importação. **EXW:** obrigação mínima do vendedor.
+M **Convenção de Viena (CISG):** regra da compra e venda internacional entre empresas de países signatários, salvo exclusão pelas partes.
+M **Transporte:** marítimo (B/L), aéreo (AWB), rodoviário (CRT). **Multimodal:** um só contrato e um operador responsável do recebimento à entrega.
+M **Frete:** prepaid, na origem; collect, no destino. **Demurrage:** multa pelo atraso do navio ou do contêiner.
+P No grupo C, custo e risco passam em lugares diferentes. É a pegadinha campeã.
+P FOB: risco passa com a carga **a bordo**.
+A É dividir a corrida de táxi com hora de descer: o Incoterm diz até onde cada um paga e onde a mala passa a ser problema do outro.
+E Venda FCA aeroporto: risco passa ao entregar ao transportador.
+E Soja a granel: FOB ou CIF fazem sentido.
+N Mala no táxi.|Risco e custo.|Entregar a mala=Passagem do risco;Pagar a corrida=Frete;Levar até a porta e descarregar=DPU|No táxi, quem paga costuma carregar; no grupo C, não.
+D EXW: mínimo do vendedor. DDP: máximo.
+D FOB: a bordo.
+D CIF: frete e seguro do vendedor, risco do comprador após o embarque.
+D DPU: entregue e descarregada.
+D Marítimos: FAS, FOB, CFR e CIF.
+R Venda CPT Curitiba. A carga cai no trajeto, depois de entregue ao transportador. De quem é o prejuízo?|**Grupo C:** vendedor paga o frete.|**Risco:** passa na entrega ao transportador, na origem.|**Fato:** a queda foi depois.|**Conclusão:** do comprador.
+X Ligar o risco a quem paga o frete.|No grupo C, são pontos diferentes.
+X Usar FOB para contêiner no terminal.|O indicado é FCA.
+X Achar que o Incoterm transfere a propriedade.|Não trata disso.
+Q Com suas palavras: por que CIF e DAP são diferentes, se nos dois o vendedor paga o frete?
+V Quem contrata o seguro no CIF?|O vendedor.
+V O que é demurrage?|Multa por atraso além do tempo contratado.
+V Qual termo obriga o vendedor a desembaraçar na importação?|DDP.
+F CCI: Incoterms 2020.
+F CONC: Contratos, transportes e logística.

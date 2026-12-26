@@ -2,6 +2,7 @@
 // Estado editorial: "disponivel" = publicado no app, com revisão técnica do autor;
 // validação humana (professor/revisor) PENDENTE. Não marcar "validado" sem registro de revisor.
 
+import { DISCURSIVAS_RFB } from './discursivas-rfb.js';
 const AUTORIA = {
   tipo: 'autoral',
   autor: 'Claude (assistente de IA)',
@@ -350,40 +351,7 @@ export const QUESTOES = [
   },
 ];
 
-export const DISCURSIVAS = [
-  {
-    id: 'bd-disc-01',
-    topico: 'TI-06',
-    autoria: AUTORIA,
-    status: 'disponivel',
-    tipo: 'treino', // treino = rubrica pedagógica; simulacao_oficial = critérios do edital selecionado
-    enunciado: 'A Secretaria precisa registrar contribuintes, as notas fiscais que eles emitem e os produtos de cada nota, com quantidade e valor unitário. Proponha um modelo relacional mínimo (tabelas, chaves primárias e chaves estrangeiras) e explique como as restrições escolhidas garantem a integridade dos dados. Limite: 20 linhas.',
-    limiteLinhas: 20,
-    rubrica: [
-      { id: 'comando', nome: 'Atendimento ao comando', max: 6, itens: [
-        'Apresentei as tabelas de contribuinte, nota e item/produto.',
-        'Indiquei a chave primária de cada tabela.',
-        'Indiquei as chaves estrangeiras e o que elas referenciam.',
-        'Expliquei como as restrições garantem a integridade.',
-      ] },
-      { id: 'precisao', nome: 'Precisão técnica', max: 10, itens: [
-        'Contribuinte–Nota tratado como 1:N, com a FK na nota.',
-        'Nota–Produto tratado como N:N, com tabela associativa.',
-        'Quantidade e valor unitário na tabela associativa.',
-        'Distingui integridade de entidade (PK) de integridade referencial (FK).',
-        'Usei NOT NULL/UNIQUE onde a regra de negócio exige.',
-      ] },
-      { id: 'organizacao', nome: 'Organização', max: 5, itens: [
-        'Texto em sequência lógica (tabelas → chaves → integridade).',
-        'Sem repetições ou trechos contraditórios.',
-      ] },
-      { id: 'linguagem', nome: 'Linguagem', max: 4, itens: [
-        'Norma culta, frases claras e termos técnicos corretos.',
-      ] },
-    ],
-    modelo: 'CONTRIBUINTE(id_contribuinte PK, inscricao_estadual UNIQUE NOT NULL, razao_social). NOTA_FISCAL(id_emitente, serie, numero, data_emissao), com PK composta (id_emitente, serie, numero) e id_emitente como FK para CONTRIBUINTE, NOT NULL. PRODUTO(codigo PK, descricao). ITEM_NOTA(id_emitente, serie, numero, num_item, codigo_produto, quantidade, valor_unitario), com PK (id_emitente, serie, numero, num_item), FK composta para NOTA_FISCAL e FK codigo_produto para PRODUTO.\n\nA relação entre contribuinte e nota é 1:N; por isso a chave estrangeira fica na nota. A relação entre nota e produto é N:N e é resolvida pela tabela associativa ITEM_NOTA, que guarda os atributos do par: quantidade e valor unitário.\n\nAs chaves primárias asseguram a integridade de entidade: cada linha é identificada de forma única e nenhuma coluna da PK aceita nulo. As chaves estrangeiras asseguram a integridade referencial: não é possível registrar nota de contribuinte inexistente nem item de produto não cadastrado. NOT NULL nas FKs torna obrigatórios o emitente da nota e o produto do item; UNIQUE na inscrição estadual impede cadastro duplicado.',
-  },
-];
+export { DISCURSIVAS_RFB as DISCURSIVAS };
 
 export function licao(id) { return LICOES.find((l) => l.id === id); }
 
@@ -398,4 +366,4 @@ export function etapasDa(l) {
 }
 export function questao(id) { return QUESTOES.find((q) => q.id === id); }
 export function questoesDaSkill(skill) { return QUESTOES.filter((q) => q.skill === skill); }
-export function discursiva(id) { return DISCURSIVAS.find((d) => d.id === id); }
+export function discursiva(id) { return DISCURSIVAS_RFB.find((d) => d.id === id); }

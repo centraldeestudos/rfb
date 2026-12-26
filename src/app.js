@@ -1,7 +1,8 @@
 import { CURSO } from './curso.js';
 import { TERMOS } from './data/termos.js';
 import { EDITAL, DISCIPLINAS, disciplina, topico } from './data/edital.js';
-import { LICOES, QUESTOES, DISCURSIVAS, licao, questao as questaoLicao, questoesDaSkill, discursiva, etapasDa } from './data/licoes.js';
+import { discursivasDaTrilha, linhasManuscritas } from './data/discursivas-rfb.js';
+import { LICOES, QUESTOES, licao, questao as questaoLicao, questoesDaSkill, discursiva, etapasDa } from './data/licoes.js';
 import { QUESTOES_ESPELHO, LOTES_EXTRA } from './data/espelho/index.js';
 import { QUESTOES_TREINO } from './data/treino/index.js';
 import { PROVAS } from './data/provas.js';
@@ -893,7 +894,7 @@ function primeirosPassos() {
 
 function viewHoje() {
   const d = hoje();
-  const rec = recomendar({ estado: S, licoes: LICOES, aulas: aulasAtivas(), discursivas: DISCURSIVAS, hoje: d, fase: { minutos: 60 } });
+  const rec = recomendar({ estado: S, licoes: LICOES, aulas: aulasAtivas(), discursivas: discursivasDaTrilha(S.trilhaAtiva), hoje: d, fase: { minutos: 60 } });
   const due = vencidos(S.revisoes, d);
   const cardsHoje = fc.cardsVencidos(S.flashcards, d).length;
   const ultimaAtividade = [S.sessoes.at(-1)?.data, S.tentativas.at(-1)?.data].filter(Boolean).sort().at(-1);
@@ -2020,6 +2021,8 @@ function cuboHTML() {
   </section>`;
 }
 
+// Questões do banco não têm lista de pistas: o “jeito simples” faz esse papel.
+const pistasDe = (q) => q.pistas || [q.simples];
 let estadoAula = {}; // por aula: { expl, ex, pistas: {qid: n}, revelar: {i: true}, camada }
 function viewAula(id) {
   const a = aulaPorId(id);
@@ -2036,7 +2039,7 @@ function viewAula(id) {
   ctl.outroJeito = () => { ea.expl = (ea.expl + 1) % a.explicacoesAlternativas.length; rerender('outro-jeito'); };
   ctl.exemplo = () => { ea.ex = (ea.ex + 1) % a.exemplos.length; rerender('exemplo-extra'); };
   ctl.passoAPasso = () => { document.getElementById('resolvido').open = true; document.getElementById('resolvido').scrollIntoView({ block: 'start' }); };
-  ctl.pista = (el) => { const qid = el.dataset.q; ea.pistas[qid] = Math.min((ea.pistas[qid] || 0) + 1, questao(qid).pistas.length); reg.pistas = (reg.pistas || 0) + 1; salvar(); rerender(`pistas-${qid}`); };
+  ctl.pista = (el) => { const qid = el.dataset.q; ea.pistas[qid] = Math.min((ea.pistas[qid] || 0) + 1, pistasDe(questao(qid)).length); reg.pistas = (reg.pistas || 0) + 1; salvar(); rerender(`pistas-${qid}`); };
   ctl.revelar = (el) => { ea.revelar[el.dataset.i] = true; rerender(`rev-${el.dataset.i}`); };
   ctl.visOp = (el) => { visualAula = { ...visualAula, op: el.dataset.op, previsao: null, comparar: false }; rerender('vis-t'); };
   ctl.visToggle = (el) => { visualAula[el.dataset.k] = !visualAula[el.dataset.k]; visualAula.previsao = null; rerender('vis-t'); };
@@ -2119,10 +2122,10 @@ function viewAula(id) {
 
   const exercicio = (qid, rotulo, sub) => {
     const q = questao(qid); const tid = reg.respostas?.[qid]; const t = tid && S.tentativas.find((x) => x.id === tid);
-    const np = ea.pistas[qid] || 0;
+    const np = ea.pistas[qid] || 0; const pistas = pistasDe(q);
     return `<section class="bloco" aria-labelledby="ex-${qid}"><div class="kicker">${rotulo}</div><h2 id="ex-${qid}" class="bloco-t">${sub}</h2>
-      ${!t ? `<div id="pistas-${qid}">${q.pistas.slice(0, np).map((p) => `<p class="info-box small">${esc(p)}</p>`).join('')}
-        ${np < q.pistas.length ? `<button class="btn small ghost" data-act="pista" data-q="${qid}">Quero uma pista (${np}/${q.pistas.length})</button>` : '<p class="small muted">Você viu todas as pistas.</p>'}</div>` : ''}
+      ${!t ? `<div id="pistas-${qid}">${pistas.slice(0, np).map((p) => `<p class="info-box small">${esc(p)}</p>`).join('')}
+        ${np < pistas.length ? `<button class="btn small ghost" data-act="pista" data-q="${qid}">Quero uma pista (${np}/${pistas.length})</button>` : '<p class="small muted">Você viu todas as pistas.</p>'}</div>` : ''}
       ${questaoHTML(q, { chave: `aula-${qid}`, tentativa: t })}
       ${t ? `<p class="small muted">Pistas usadas: ${t.pistas ?? 0}.</p>` : ''}</section>`;
   };
@@ -2138,7 +2141,7 @@ function viewAula(id) {
   ${vespera(a.topico) ? `<p style="margin:0 0 1rem"><a class="btn ghost small" href="#/vespera/${a.topico}">📄 Resumo de véspera</a></p>` : ''}
 
   <section class="card"><div class="eyebrow">Objetivo</div><p style="margin:.2rem 0 0;font-size:1.05rem">${esc(a.objetivo)}</p></section>
-  <details class="card"><summary>Pré-requisito: ${esc(a.preRequisitos.map((x) => x.titulo).join(', '))}</summary>${a.preRequisitos.map((x) => `<p class="small" style="margin:.5rem 0 0">${esc(x.texto)}</p>`).join('')}</details>
+  ${a.preRequisitos.length ? `<details class="card"><summary>Pré-requisito: ${esc(a.preRequisitos.map((x) => x.titulo).join(', '))}</summary>${a.preRequisitos.map((x) => `<p class="small" style="margin:.5rem 0 0">${esc(x.texto)}</p>`).join('')}</details>` : ''}
   <section class="card destaque"><div class="eyebrow">Situação inicial</div><p style="margin:.2rem 0 0">${esc(a.situacao)}</p></section>
   ${cenaDaAula(a.id) ? `<section class="card" aria-labelledby="videoaula-t"><div class="eyebrow">Videoaula interativa</div><h2 id="videoaula-t" class="bloco-t" style="margin-top:.2rem">Assista e responda</h2><p class="small muted" style="margin:.2rem 0 0">O vídeo para e pergunta. Toque na resposta para continuar.</p><div id="videoaula" data-aula="${a.id}"></div></section>` : ''}
   ${video ? `<section class="card" id="video-aula" tabindex="-1" aria-labelledby="video-t"><div class="eyebrow">Vídeo da aula${video.duracao ? ` · ${esc(video.duracao)}` : ''}</div><h2 id="video-t" class="bloco-t" style="margin-top:.2rem">${esc(video.titulo || a.titulo)}</h2>
@@ -2198,7 +2201,7 @@ function viewAula(id) {
   ${(() => { const tp = topico(a.topico); return tp ? `<section class="bloco" aria-labelledby="tutor-t"><h2 id="tutor-t" class="bloco-t">Tirar dúvida com o tutor</h2>${tutorHTML(tt.perguntaAssunto({ disciplina: tp.disciplina.nome, topico: tp.titulo, escopo: tp.escopo }), 'Não ficou claro?', { tipo: 'assunto', id: a.topico, disciplina: tp.disciplina.nome, topico: tp.titulo, escopo: tp.escopo })}</section>` : ''; })()}
 
   <section class="bloco" aria-labelledby="ref-t"><h2 id="ref-t" class="bloco-t">Referências</h2>
-    <ul class="small">${a.referencias.map((r) => `<li><a href="${r.url}" target="_blank" rel="noopener">${esc(r.titulo)}</a> — ${esc(r.autor)} (${esc(r.publicacao)}). Consultado em ${fmtDate(r.consulta)}. ${esc(r.trechos)}</li>`).join('')}</ul>
+    <ul class="small">${a.referencias.map((r) => `<li>${r.url ? `<a href="${r.url}" target="_blank" rel="noopener">${esc(r.titulo)}</a>` : esc(r.titulo)} — ${esc(r.autor)} (${esc(r.publicacao)}).${r.consulta ? ` Consultado em ${fmtDate(r.consulta)}.` : ''} ${esc(r.trechos)}</li>`).join('')}</ul>
     <p class="small muted">${esc(a.autoria.autor)} · ${esc(a.autoria.revisaoTecnica)} · validação humana pendente.</p></section>
 
   <div id="concluida" tabindex="-1">${reg.concluidaEm ? `<div class="card destaque" style="text-align:center"><span class="selo-ok">${ICO.ok}</span><h2 style="margin:.6rem 0 .2rem">Aula concluída</h2><p class="small muted" style="margin:0">Próxima revisão: ${S.revisoes[a.skill] ? fmtDate(S.revisoes[a.skill].vence) : '—'}. “Retido” só depois de um acerto seguro 7+ dias depois.</p></div>` : ''}</div>
@@ -2768,8 +2771,9 @@ function viewSimulados() {
   ${PROVAS.length ? `<section class="card"><h2 style="margin-top:0">Provas anteriores</h2>
     <p>Catálogo das provas anteriores e o mapa de assuntos que a banca cobrou.</p>
     <a class="btn" href="#/provas">Ver catálogo</a></section>` : ''}
-  <section class="card"><h2 style="margin-top:0">Discursiva</h2>
-    ${DISCURSIVAS.map((d) => `<p>${esc(d.enunciado.slice(0, 120))}…</p><p class="small muted">Treino com rubrica pedagógica · resposta-modelo separada do enunciado.</p><a class="btn" href="#/simulados/discursiva/${d.id}">Abrir treino</a>`).join('')}
+  <section class="card"><h2 style="margin-top:0">Discursivas</h2>
+    <p>${S.trilhaAtiva === 'analista' ? 'Na prova: 1 questão de Direito Tributário e Previdenciário' : 'Na prova: 2 questões, uma de Direito Tributário e uma de Legislação Aduaneira'}. Cada uma vale 30 pontos e pede de 20 a 30 linhas. É preciso fazer pelo menos metade dos pontos.</p>
+    ${Object.entries(Object.groupBy ? Object.groupBy(discursivasDaTrilha(S.trilhaAtiva), (d) => d.materia) : { Treinos: discursivasDaTrilha(S.trilhaAtiva) }).map(([materia, lista]) => `<details><summary>${esc(materia)} · ${lista.length} treinos</summary><ul class="clean list">${lista.map((d) => { const feita = S.discursivas.filter((x) => x.discursiva === d.id && x.autoavaliacao).at(-1); return `<li><a href="#/simulados/discursiva/${d.id}">${esc(d.titulo)}</a>${feita ? ` <span class="tag ok">${String(feita.pontos).replace('.', ',')} de 30</span>` : S.rascunhos[d.id] ? ' <span class="tag info">rascunho</span>' : ''}</li>`; }).join('')}</ul></details>`).join('')}
   </section>`;
 }
 
@@ -3103,6 +3107,7 @@ function viewProvas() {
     <ul class="clean list">${itens.map((q) => `<li class="small"><strong>Q${q.origem.questao}</strong> · ${esc(q.origem.tema)}${(ba.anuladas || []).includes(q.origem.questao) ? ' <span class="tag warn">anulada</span>' : ''}</li>`).join('')}</ul></details>`).join('')}`;
 }
 
+const textoContagem = (v) => `${v.length} letras · cerca de ${linhasManuscritas(v)} linhas à mão`;
 function viewDiscursiva(id) {
   const dq = discursiva(id);
   if (!dq) return '<h1>Discursiva não encontrada</h1>';
@@ -3110,11 +3115,11 @@ function viewDiscursiva(id) {
   const envio = [...S.discursivas].reverse().find((x) => x.discursiva === id && !x.fechada);
   ctl.sair = () => { salvar('Rascunho salvo.'); location.hash = '#/simulados'; };
   const topo = `<div class="sessao-top"><button class="btn small" data-act="sair">Pausar e sair</button><span class="etapa">Treino de discursiva</span></div>`;
-  const cab = `<h1>Discursiva · ${esc(topico(dq.topico)?.titulo || 'treino')}</h1><p><span class="tag info">Treino · rubrica pedagógica</span> ${statusTag(dq.status)}</p>
-    <div class="card"><h2 style="margin-top:0">Enunciado</h2><p style="margin:0">${esc(dq.enunciado)}</p></div>`;
+  const cab = `<h1>${esc(dq.titulo)}</h1><p class="muted" style="margin:0">${esc(dq.materia)} · 30 pontos</p><p><span class="tag info">Treino · rubrica pedagógica</span> ${statusTag(dq.status)}</p>
+    <div class="card"><h2 style="margin-top:0">Enunciado</h2><p style="margin:0;white-space:pre-line">${esc(dq.enunciado)}</p></div>`;
   if (!envio) {
     ctl.rascunho = (el) => { S.rascunhos[id] = el.value; contar(el.value); clearTimeout(ctl._t); ctl._t = setTimeout(() => salvar(), 600); };
-    const contar = (v) => { const el = document.getElementById('cont'); if (el) el.textContent = `${v.length} caracteres · ${v ? v.split('\n').length : 0} linhas digitadas`; };
+    const contar = (v) => { const el = document.getElementById('cont'); if (el) el.textContent = textoContagem(v); };
     ctl.enviar = () => {
       const texto = S.rascunhos[id] || '';
       if (texto.trim().length < 80) { toast('Escreva um pouco mais antes de enviar (mínimo de 80 caracteres).'); return; }
@@ -3124,8 +3129,8 @@ function viewDiscursiva(id) {
     return `${topo}${cab}
       <label class="field" for="resp">Sua resposta</label>
       <textarea id="resp" data-input="rascunho" rows="14" aria-describedby="cont">${esc(rasc)}</textarea>
-      <p class="hint" id="cont">${rasc.length} caracteres · ${rasc ? rasc.split('\n').length : 0} linhas digitadas</p>
-      <p class="small muted">${dq.limiteLinhas ? `Limite do enunciado: ${dq.limiteLinhas} linhas manuscritas (aproximação). ` : ''}Salvo automaticamente.</p>
+      <p class="hint" id="cont">${textoContagem(rasc)}</p>
+      <p class="small muted">Escreva de ${dq.minLinhas} a ${dq.limiteLinhas} linhas. A conta usa cerca de 75 letras por linha; na folha, depende da sua letra. Salvo automaticamente.</p>
       <button class="btn primary block" data-act="enviar">Enviar para autoavaliação</button>
       <p class="small muted" style="margin-top:.6rem">A resposta-modelo só aparece depois do envio.</p>`;
   }

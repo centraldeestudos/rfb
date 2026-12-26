@@ -1,0 +1,442 @@
+@DADOS-01|Dados, atributos e transformação|Do número bruto à informação|Limpar antes de analisar
+O Classificar atributos e escolher a transformação adequada.
+S Na planilha, a idade de alguém é 340 e a cidade aparece como “SP”, “S. Paulo” e “São Paulo”. Dá para calcular alguma coisa?
+Z Ainda não. **Dado** é o registro bruto; **informação** é o dado com sentido; **conhecimento** é usá-la para decidir.
+Z Antes da conta vem a **limpeza**: tratar erro, falta, repetição e formato.
+M **Qualitativos:** **nominal** (cor, Estado) e **ordinal** (baixo, médio, alto). **Quantitativos:** **discreto** (filhos) e **contínuo** (renda).
+M **Escala intervalar** (zero convencional: °C) e **de razão** (zero real: peso).
+M **Estruturado:** tabela. **Semiestruturado:** JSON, XML. **Não estruturado:** texto, foto, áudio.
+M **Transformações:** padronizar formato, eliminar duplicado, preencher falta (média, mediana, regra) ou excluir, codificar categoria (one-hot), agrupar em faixas (discretizar).
+M **Escalas:** **normalização** leva a 0–1: (x − mín) ÷ (máx − mín). **Padronização:** (x − média) ÷ desvio.
+M **Extremos (outliers):** podem ser erro ou o caso mais importante, como a fraude.
+M **Métrica** mede; **indicador** compara com objetivo.
+M **Metadado:** dado sobre o dado. **Granularidade:** nível de detalhe.
+P CPF é número só na aparência: é **nominal**. Não faz sentido tirar média.
+P Média sofre com extremos; mediana, não.
+A Ingredientes na cozinha: lavar, cortar e medir antes de cozinhar.
+E Satisfação de 1 a 5: ordinal.
+E Renda de 0 a 10 mil, valor 2.500: normalizado, 0,25.
+N Preparar ingredientes.|Transformação.|Lavar=Limpar;Cortar igual=Padronizar;Separar o estragado=Tratar erro;Receita=Análise|O tomate ruim vai ao lixo; o dado estranho precisa ser investigado.
+D Nominal, ordinal, discreto, contínuo.
+D Normalizar: 0 a 1. Padronizar: média 0, desvio 1.
+D JSON e XML: semiestruturados.
+D Metadado: dado sobre o dado.
+D Outlier: investigar antes de excluir.
+R Valores 10, 20 e 50. Normalize o 20.|**Mínimo:** 10. **Máximo:** 50.|**Numerador:** 20 − 10 = 10.|**Denominador:** 40.|**Conclusão:** 0,25.
+X Tirar média de código.|É atributo nominal.
+X Apagar todo extremo.|Pode ser o achado.
+X Trocar falta por zero.|Zero é valor; falta é ausência.
+Q Com suas palavras: qual a diferença entre dado e informação?
+V O que é one-hot?|Uma coluna de 0 e 1 para cada categoria.
+V O que é granularidade?|Nível de detalhe do registro.
+V Foto é que tipo de dado?|Não estruturado.
+F CONC: Fundamentos de dados.
+@DADOS-02|Análise e visualização|Perguntar, calcular e mostrar|O gráfico certo
+O Associar tipo de análise, gráfico e ferramenta à pergunta.
+S O chefe pergunta: “o que aconteceu, por que, e o que vai acontecer?” É a mesma análise?
+Z São três: **descritiva**, **diagnóstica** e **preditiva**. A quarta, **prescritiva**, responde “o que fazer?”.
+Z O gráfico depende da pergunta: comparar, ver evolução, relação ou distribuição.
+M **Barras:** comparar categorias. **Linha:** tempo. **Dispersão:** relação entre duas medidas. **Histograma:** distribuição. **Boxplot:** mediana, quartis e extremos. **Mapa de calor:** intensidade.
+M **Pizza:** poucas partes de um todo. Muitas fatias confundem.
+M **Eixo de barras** começa em zero; cortar exagera a diferença.
+M **Agrupamento (k-médias):** junta semelhantes sem rótulo. **Tendência, sazonalidade, ruído:** partes da série temporal. **Projeção:** média móvel, regressão.
+M **Microsoft Fabric:** plataforma única: **OneLake** (armazenamento), Data Factory (integração), engenharia, ciência de dados, warehouse, tempo real e Power BI.
+M **Python:** pandas (tabelas), NumPy (números), Matplotlib e Seaborn (gráficos), Plotly (interativo), scikit-learn (modelos).
+M **R:** dplyr (manipular), ggplot2 (gráficos), Shiny (painel). **JavaScript:** D3.js, Chart.js.
+M **Painel bom:** poucos indicadores, contexto, filtro, título que diz o achado.
+P Correlação não é causa.
+P Histograma tem barras coladas (faixas); barras comuns separam categorias.
+A É contar uma história: escolha a cena, a luz e tire o que distrai.
+E Arrecadação mês a mês: linha.
+E Faturamento x tributo de 500 empresas: dispersão.
+N Contar uma história.|Visualização.|Cena principal=Indicador;Legenda=Contexto;Cortar o supérfluo=Menos elementos|A história pode ser inventada; o gráfico, não.
+D Descritiva, diagnóstica, preditiva e prescritiva.
+D Linha: tempo. Dispersão: relação.
+D Boxplot: linha é a mediana.
+D OneLake: armazenamento do Fabric.
+D pandas, dplyr: tabelas. ggplot2, Matplotlib: gráficos.
+R Quer mostrar a distribuição da idade dos contribuintes. Qual gráfico?|**Variável:** uma, quantitativa.|**Pergunta:** como se espalha.|**Opções:** histograma ou boxplot.|**Conclusão:** histograma para a forma; boxplot para resumo e extremos.
+X Cortar o eixo das barras.|Comece em zero.
+X Usar pizza com doze fatias.|Prefira barras.
+X Concluir causa de um gráfico.|Mostra só associação.
+Q Com suas palavras: como você escolhe um gráfico?
+V O que faz a análise prescritiva?|Recomenda ação.
+V O que é sazonalidade?|Padrão que se repete em período fixo.
+V Qual biblioteca JavaScript dá controle fino?|D3.js.
+F CONC: Análise e visualização de dados.
+@DADOS-03|Governança e qualidade de dados|Quem responde pelo dado|O cadastro desatualizado
+O Identificar papéis, modelos de governança e dimensões da qualidade.
+S O cadastro diz 12 empregados; são 45. O formato está certo. Qual o defeito? Quem resolve?
+Z Falta **acurácia**: o dado não bate com a realidade. Resolve o **responsável pelo dado** na área de negócio.
+Z **Governança** define regras e decide. **Gestão** executa. Dado é um **ativo** da instituição.
+M **Papéis:** **dono** (data owner) decide regras e acesso; **curador** (data steward) cuida de definição e qualidade; **custodiante** guarda e protege na tecnologia; **usuário** usa conforme as regras.
+M **Modelos:** **centralizado** (um núcleo decide), **descentralizado ou compartilhado** (áreas participam), **federado** (núcleo dá o padrão, áreas aplicam).
+M **Qualidade:** acurácia, **completude** (falta?), **consistência** (bate entre bases?), **unicidade** (repete?), **validade** (formato e regra), **tempestividade** (atual?).
+M **Catálogo:** o que existe, onde e de quem. **Glossário:** o que significa. **Linhagem:** de onde veio e por onde passou.
+M **Dados mestres:** cadastro único de pessoas, produtos, locais. **Referência:** tabelas de códigos.
+M **DAMA-DMBOK:** guia com áreas de conhecimento, governança no centro.
+M **LGPD:** sem inventário não se cumpre necessidade nem direitos.
+P Validade não é acurácia: um CPF pode ter formato certo e ser de outra pessoa.
+P Tecnologia guarda, mas não é dona.
+A Biblioteca: alguém decide as regras, alguém arruma e corrige as fichas, alguém cuida do prédio.
+E 30% sem telefone obrigatório: completude.
+E Mesma empresa em duas grafias: unicidade.
+N Uma biblioteca.|Papéis.|Diretor da coleção=Dono;Bibliotecário=Curador;Zelador do prédio=Custodiante;Fichário=Catálogo|O livro é um; o dado pode ter mil cópias.
+D Dono decide; curador cuida; custodiante guarda.
+D Seis dimensões da qualidade.
+D Federado: padrão central, execução local.
+D Linhagem: caminho do dado.
+D Glossário: significado. Catálogo: inventário.
+R Base A diz “ativa”; base B, “baixada”, para a mesma empresa. Dimensão?|**Falta dado?** Não.|**Formato?** Certo.|**Entre bases:** não bate.|**Conclusão:** consistência; a linhagem ajuda a achar a fonte certa.
+X Pôr a tecnologia como dona.|É custodiante.
+X Confundir validade com acurácia.|Formato não garante verdade.
+X Tratar governança como software.|É papel, regra e decisão.
+Q Com suas palavras: por que cada dado precisa de um dono?
+V O que mede a completude?|Presença do valor exigido.
+V O que é linhagem?|Origem e transformações do dado.
+V O que faz o curador?|Cuida de definições e qualidade.
+F CONC: Governança de dados e DAMA-DMBOK.
+@DADOS-04|Versionamento de código|Git sem medo|Quem mudou esta linha?
+O Descrever o fluxo do Git e escolher o comando certo.
+S Dois colegas alteraram o mesmo arquivo. Como juntar sem perder o trabalho de ninguém?
+Z Com **controle de versão**. O **Git** guarda cada etapa, com autor, data e motivo, e ajuda a juntar.
+Z Git é a **ferramenta**; GitHub e GitLab são **serviços** que hospedam repositórios.
+M **Três áreas:** pasta de trabalho → preparação (staging) → repositório.
+M **Comandos do dia:** `git status` (situação), `git add` (preparar), `git commit -m` (registrar), `git push` (enviar), `git pull` (buscar e juntar), `git fetch` (só buscar), `git clone` (copiar).
+M **Ramo (branch):** linha paralela. `git switch -c novo` cria e muda. `git merge` junta.
+M **Rebase:** reaplica commits sobre outra base; história reta, mas reescreve. Evite em ramo público.
+M **Conflito:** mesma linha mudada nos dois lados. Edita-se, `git add` e conclui.
+M **Desfazer:** `git revert` cria commit contrário (seguro em ramo público); `git reset` move o ramo; `git restore` descarta mudança do arquivo.
+M **Ver:** `git log`, `git diff`, `git blame`. **Guardar por um momento:** `git stash`.
+M **.gitignore:** o que não entra (senhas, dados, temporários).
+M **Pull request:** pedir revisão antes de juntar.
+P `fetch` não altera seus arquivos; `pull` = fetch + merge.
+P Apagar senha num commit novo **não** a remove do histórico: troque a senha.
+A Jogo com pontos de salvar: cada commit é um ponto; o ramo é uma fase alternativa.
+E Testar ideia sem estragar o principal: ramo novo.
+E Quem escreveu a linha 40: `git blame`.
+N Pontos de salvar.|Commits.|Salvar=Commit;Fase alternativa=Branch;Juntar o progresso=Merge;Enviar à nuvem=Push|No jogo só há um jogador; no Git, muitos ao mesmo tempo.
+D add → commit → push.
+D pull = fetch + merge.
+D revert: seguro. reset: move a história.
+D Conflito: mesma parte alterada.
+D .gitignore: não rastrear.
+R Commit com erro já foi enviado ao ramo principal. Como desfazer?|**Público?** Sim.|**Evite:** reescrever a história.|**Comando:** `git revert`.|**Conclusão:** novo commit desfaz o anterior, sem apagar o registro.
+X Dizer que GitHub e Git são iguais.|Um é serviço; o outro, ferramenta.
+X Usar reset em ramo público.|Prefira revert.
+X Guardar base com CPF no repositório.|Use .gitignore e local seguro.
+Q Com suas palavras: para que serve a área de preparação?
+V O que faz o clone?|Copia o repositório com o histórico.
+V O que é conflito?|Mudanças diferentes no mesmo trecho.
+V O que é pull request?|Pedido de revisão e junção.
+F CONC: Controle de versão com Git.
+@DADOS-05|SQL|Perguntar ao banco|Clientes sem compra
+O Ler e montar consultas com filtro, junção e agrupamento.
+S Você quer os Estados com mais de 100 empresas ativas. Onde põe o “ativas” e onde põe o “mais de 100”?
+Z “Ativas” filtra **linhas**: `WHERE`. “Mais de 100” filtra **grupos**: `HAVING`.
+Z **SQL** diz o que você quer; o banco decide como buscar.
+M **Escrita:** SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY. **Execução lógica:** FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY.
+M **Junções:** INNER (só o que casa), LEFT (tudo da esquerda), RIGHT, FULL, CROSS (todas as combinações).
+M **Agregação:** COUNT, SUM, AVG, MIN, MAX. `COUNT(*)` conta linhas; `COUNT(coluna)` ignora nulo.
+M **NULL:** use `IS NULL`; `= NULL` nunca é verdadeiro. AVG ignora nulos.
+M **DISTINCT** tira repetidos. **UNION** junta sem repetir; **UNION ALL** mantém.
+M **LIKE:** `%` qualquer texto; `_` um caractere. **BETWEEN** inclui as pontas. **IN:** lista.
+M **Subconsulta e CTE (`WITH`).** **Janela:** `SUM(x) OVER (PARTITION BY ...)` calcula sem reduzir linhas.
+M **Grupos de comandos:** DDL (CREATE, ALTER, DROP), DML (INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK).
+M **Injeção de SQL:** evite juntar texto do usuário; use parâmetros.
+P `UPDATE` ou `DELETE` sem `WHERE` atinge a tabela toda.
+P Filtro da tabela da direita no `WHERE` transforma LEFT em INNER; ponha no `ON`.
+A Pedido ao bibliotecário: “livros (FROM) de 2020 (WHERE), por autor (GROUP BY), só quem tem mais de três (HAVING)”.
+E Clientes sem pedido: LEFT JOIN e `pedido.id IS NULL`.
+E Nome começa com “Ana”: `LIKE 'Ana%'`.
+N Pedido ao bibliotecário.|A consulta.|De qual estante=FROM;Que livros=WHERE;Juntar por autor=GROUP BY;Só quem tem mais de três=HAVING|O bibliotecário entende intenção; o banco, só a sintaxe.
+D WHERE: linhas. HAVING: grupos.
+D LEFT: mantém a esquerda.
+D NULL: IS NULL.
+D UNION tira repetidos.
+D DML altera dados; DDL, estrutura.
+R `SELECT uf, COUNT(*) FROM empresa WHERE ativa = 1 GROUP BY uf HAVING COUNT(*) > 100` faz o quê?|**FROM e WHERE:** empresas ativas.|**GROUP BY:** por Estado.|**HAVING:** grupos com mais de 100.|**Conclusão:** Estados com mais de 100 ativas e a contagem.
+X Usar WHERE com COUNT.|Use HAVING.
+X Comparar com = NULL.|Use IS NULL.
+X Esquecer coluna no GROUP BY.|Coluna sem agregação precisa estar no grupo.
+Q Com suas palavras: qual a diferença entre WHERE e HAVING?
+V O que faz o INNER JOIN?|Traz só as linhas que casam.
+V O que COUNT(coluna) ignora?|Nulos.
+V O que é CTE?|Consulta com nome, definida com WITH.
+F CONC: Linguagem SQL.
+@DADOS-06|Python e R|Ler código sem susto|O que imprime?
+O Prever o resultado de trechos simples e reconhecer estruturas.
+S `lista = [10, 20, 30]` e `print(lista[1])`. Sai 10 ou 20?
+Z **20.** Em **Python**, a contagem começa em **0**. Em **R**, começa em **1**.
+Z Leia de cima para baixo e anote o valor de cada variável.
+M **Python, coleções:** lista `[]` (muda), tupla `()` (não muda), dicionário `{chave: valor}`, conjunto `{}` (sem repetir).
+M **Fatia:** `x[1:3]` pega 1 e 2; o fim não entra. `x[-1]` é o último.
+M **Recuo** define o bloco. `for i in range(3)` faz 0, 1 e 2.
+M **Operadores:** `/` divide, `//` parte inteira, `%` resto, `**` potência; `==` compara, `=` atribui.
+M **Função:** `def`, `return`. Sem return, devolve `None`.
+M **Compreensão:** `[x*2 for x in v if x > 0]`.
+M **Cópia:** `b = a` aponta para a mesma lista; use `a.copy()`.
+M **pandas:** `df['col']`, `df[df['v'] > 10]`, `df.groupby('uf')['v'].sum()`, `merge`, `fillna`, `loc` (rótulo), `iloc` (posição).
+M **R:** `x <- c(1, 2, 3)`, operações em vetor, data.frame, `NA`, `mean(x, na.rm = TRUE)`, `%>%` ou `|>`, dplyr: filter, select, mutate, group_by, summarise.
+M **Erro:** `try/except`. **Bibliotecas:** `import`, `library()`.
+P `'2' + '3'` é `'23'`: texto se junta.
+P No R, `NA` contamina a conta sem `na.rm = TRUE`.
+A Receita passo a passo: siga cada linha com a mão no ingrediente.
+E `7 // 2` é 3 e `7 % 2` é 1.
+E `len('Receita')` é 7.
+N Receita passo a passo.|Um programa.|Ingredientes=Variáveis;“Repita três vezes”=for;“Se estiver seco”=if;Receita dentro da receita=Função|O cozinheiro corrige sozinho; o computador faz o que está escrito.
+D Python: índice 0. R: índice 1.
+D Lista muda; tupla, não.
+D range(n): 0 a n − 1.
+D loc: rótulo. iloc: posição.
+D R: NA e na.rm.
+R `t = 0`, depois `for i in range(1, 5): t += i`. Valor de t?|**range(1, 5):** 1, 2, 3, 4.|**Soma:** 1 + 2 + 3 + 4.|**Total:** 10.|**Conclusão:** t = 10.
+X Contar o fim do range.|Não entra.
+X Achar que b = a copia a lista.|Aponta para a mesma.
+X Usar = para comparar.|Use ==.
+Q Com suas palavras: por que b muda quando a muda?
+V O que devolve função sem return?|None.
+V O que é data frame?|Tabela com colunas nomeadas.
+V Como pegar o último item em Python?|Índice −1.
+F CONC: Python e R para dados.
+@TI-06|Bancos relacionais e modelagem|Tabelas que se conversam|Um pedido, vários produtos
+O Transformar um problema em tabelas com chaves e normalizá-las.
+S Um pedido tem vários produtos, e um produto está em vários pedidos. Quantas tabelas você cria?
+Z **Três:** pedido, produto e uma tabela **no meio** (item do pedido), com a chave dos dois.
+Z **Tabela** guarda linhas (registros) e colunas (atributos). **Chave primária** identifica a linha. **Chave estrangeira** aponta para outra tabela.
+M **Modelos:** conceitual (entidades e relacionamentos), lógico (tabelas e chaves), físico (tipos e índices no SGBD).
+M **Cardinalidade:** 1:1, 1:N (chave vai para o lado N), N:N (tabela associativa).
+M **Entidade fraca** depende de outra. **Atributos:** simples, composto, multivalorado, derivado.
+M **1ª forma normal:** valores atômicos, sem lista na célula. **2ª:** sem dependência de **parte** da chave composta. **3ª:** sem dependência **transitiva** (coluna que depende de outra que não é chave).
+M **Integridade:** de entidade (primária não nula), **referencial** (estrangeira existe), de domínio.
+M **ACID:** atomicidade, consistência, isolamento, durabilidade.
+M **Índice:** acelera leitura, custa na escrita. **Visão:** consulta salva.
+M **SGBDs:** Oracle, SQL Server, PostgreSQL, MySQL, DB2, SQLite.
+P Normalizar reduz repetição, mas pode exigir mais junções; em análise, às vezes se **desnormaliza**.
+P Estrangeira pode ser nula, se o relacionamento for opcional.
+A Agenda: em vez de escrever o endereço da empresa em cada contato, escreva uma vez e aponte.
+E Telefones “1111; 2222” na mesma célula: fere a 1ª forma.
+E Transferência: debitar e creditar juntos ou nada: atomicidade.
+N A agenda.|Relacionamento.|Nome único do contato=Chave primária;“Trabalha na empresa 7”=Chave estrangeira;Ficha da empresa 7=Tabela relacionada|Na agenda você entende abreviação; o banco exige o valor exato.
+D 1:N: chave no lado N.
+D N:N: tabela no meio.
+D 1FN atômico; 2FN parte da chave; 3FN transitiva.
+D ACID.
+D Referencial: estrangeira existe na origem.
+R Tabela(CPF, nome, id_cidade, nome_cidade). Qual forma normal falha?|**Chave:** CPF.|**nome_cidade depende de** id_cidade.|**id_cidade não é chave:** transitiva.|**Conclusão:** falha a 3ª; crie a tabela cidade.
+X Resolver N:N com lista na coluna.|Crie tabela associativa.
+X Criar índice em tudo.|Encarece a escrita.
+X Repetir valor na chave primária.|É única.
+Q Com suas palavras: por que repetir o nome da cidade é perigoso?
+V O que é atomicidade?|Tudo ou nada.
+V O que garante a integridade referencial?|Que o valor apontado exista.
+V O que é visão?|Consulta guardada com nome.
+F CONC: Modelo relacional e normalização.
+@DADOS-07|Bancos NoSQL|Quando a tabela não basta|Carrinho, rede ou sensor?
+O Escolher o tipo de NoSQL e aplicar o teorema CAP.
+S Você precisa achar “amigos dos amigos” em segundos, numa rede com milhões de pessoas. Tabela resolve bem?
+Z Com sofrimento. O **banco de grafos** guarda pessoas (nós) e ligações (arestas) e anda por elas depressa.
+Z **NoSQL** é “não só SQL”: esquema flexível e crescimento em **várias máquinas**.
+M **Chave-valor:** Redis, DynamoDB. Sessão, cache, carrinho.
+M **Documento:** MongoDB, CouchDB. JSON, catálogo, cadastro variado.
+M **Colunas largas:** Cassandra, HBase. Muita escrita, sensores, registros.
+M **Grafo:** Neo4j. Redes, fraude, rotas.
+M **Busca e séries temporais:** Elasticsearch, InfluxDB.
+M **Escala horizontal:** mais máquinas. **Vertical:** máquina maior.
+M **Fragmentar (sharding):** dividir dados. **Replicar:** copiar para resistir a falha.
+M **CAP:** se a rede **se parte**, escolha entre **consistência** e **disponibilidade**.
+M **BASE:** basicamente disponível, estado flexível, **consistência eventual**. Contrasta com ACID.
+M **Embutir x referenciar** no documento: embute o que se lê junto.
+P NoSQL não é sempre mais rápido nem sempre sem transação.
+P Tolerância à partição não é opção em sistema distribuído: rede falha.
+A Tabela é gaveta com divisórias; documento é pasta; chave-valor é guarda-volumes com número; grafo é mapa do metrô.
+E Curtidas que demoram segundos para igualar: consistência eventual.
+E Sócios em comum entre empresas suspeitas: grafo.
+N Lugares de guardar.|Tipos de NoSQL.|Guarda-volumes=Chave-valor;Pasta de papéis=Documento;Mapa do metrô=Grafo;Livro de registros=Colunas largas|No guarda-roupa cabe pouco; aqui, a escolha depende do volume e da pergunta.
+D MongoDB: documento. Redis: chave-valor.
+D Cassandra: colunas largas. Neo4j: grafo.
+D CAP: na partição, C ou A.
+D Eventual: iguala depois.
+D Sharding divide; réplica copia.
+R Milhões de leituras de sensor por minuto, sempre por aparelho e hora. Qual tipo?|**Escrita:** enorme.|**Consulta:** por chave e tempo.|**Relações:** poucas.|**Conclusão:** colunas largas (ou série temporal).
+X Dizer que NoSQL proíbe SQL.|É “não só”.
+X Escolher os três do CAP.|Na partição, só dois.
+X Usar documento para tudo.|Relações complexas pedem outro tipo.
+Q Com suas palavras: quando você aceitaria consistência eventual?
+V O que guarda o MongoDB?|Documentos parecidos com JSON.
+V O que é escala horizontal?|Adicionar máquinas.
+V Para que serve o Redis?|Acesso rápido por chave, como cache.
+F CONC: Bancos não relacionais.
+@DADOS-08|Big Data e nuvem|Muito dado, muitas máquinas|Contar palavras em paralelo
+O Reconhecer a arquitetura de Big Data e os modelos de nuvem.
+S Um arquivo de 10 terabytes não cabe na memória. Como contar as palavras dele?
+Z Dividindo: cada máquina conta um pedaço e, no fim, somam-se os totais. É a ideia do **MapReduce**.
+Z **Big Data:** volume, velocidade e variedade; depois, veracidade e valor.
+M **Hadoop:** HDFS (guarda em blocos com cópias), YARN (recursos), MapReduce (processa). **Spark:** processa em memória, mais rápido, com SQL, fluxo e aprendizado.
+M **Lote (batch)** x **fluxo (streaming).** **Kafka:** fila de eventos.
+M **Data lake:** bruto, esquema na leitura. **Warehouse:** tratado, esquema na escrita. **Lakehouse:** une os dois. Camadas bronze, prata e ouro.
+M **ETL:** transforma antes. **ELT:** carrega e transforma depois.
+M **Lambda:** lote + velocidade. **Kappa:** só fluxo.
+M **Formatos:** Parquet (colunas, bom para análise), Avro (linhas).
+M **Nuvem, características:** sob demanda, acesso pela rede, recursos agrupados, elasticidade, uso medido.
+M **IaaS:** máquina. **PaaS:** plataforma. **SaaS:** aplicativo. **Serverless:** só o código.
+M **Pública, privada, comunitária, híbrida.** Provedores: AWS, Azure, Google Cloud.
+M **Responsabilidade compartilhada:** provedor protege a infraestrutura; cliente, dados e acessos.
+P Parquet é colunar; CSV, não.
+P Data lake sem governança vira **pântano**.
+A Contar moedas de um cofre gigante: dez pessoas contam montes e somam no fim.
+E E-mail pelo navegador: SaaS.
+E Máquina virtual que você configura: IaaS.
+N Contar moedas em grupo.|MapReduce.|Dividir o cofre=Fragmentar;Cada um conta o seu=Map;Somar os papéis=Reduce|Pessoas cansam; máquinas falham e são trocadas.
+D 3 Vs: volume, velocidade e variedade.
+D Map: pares. Reduce: agrega.
+D Lake: bruto. Warehouse: modelado.
+D IaaS, PaaS e SaaS.
+D ELT: carrega antes.
+R Órgão quer rodar código só quando chega um arquivo, sem cuidar de servidor. O que usar?|**Servidor sempre ligado?** Não.|**Evento:** chegada do arquivo.|**Modelo:** função sob demanda.|**Conclusão:** serverless.
+X Dizer que a nuvem cuida de tudo.|O cliente cuida de acesso e dados.
+X Tratar lake como warehouse.|Um é bruto; o outro, modelado.
+X Achar Spark sinônimo de banco.|É motor de processamento.
+Q Com suas palavras: por que dividir o trabalho acelera?
+V O que é elasticidade?|Crescer e diminuir conforme o uso.
+V Quem gerencia o sistema operacional no PaaS?|O provedor.
+V O que é o HDFS?|Sistema de arquivos distribuído do Hadoop.
+F CONC: Big Data e computação em nuvem.
+@DADOS-09|Ciência de dados e aprendizado de máquina|Ensinar com exemplos|Decorou ou aprendeu?
+O Ordenar o ciclo de um projeto, escolher o tipo de aprendizado e avaliar o modelo.
+S O modelo acertou 99% nos dados de treino e 60% nos novos. Está bom?
+Z Não. Ele **decorou**: é o **sobreajuste** (overfitting). O que vale é acertar no que nunca viu.
+Z Por isso separam-se dados de **treino**, **validação** e **teste**.
+M **CRISP-DM:** negócio, dados, preparação, modelagem, avaliação, implantação, com idas e voltas.
+M **Papéis:** engenheiro (leva e prepara), analista (explica), cientista (modela), engenheiro de aprendizado (põe em uso).
+M **Supervisionado:** com resposta. **Classificação** (fraude ou não) e **regressão** (valor). **Não supervisionado:** sem resposta: agrupar, reduzir dimensões, regras de associação. **Por reforço:** prêmio e punição.
+M **Algoritmos:** regressão, árvore, floresta aleatória, boosting, k-vizinhos, SVM, Naive Bayes, redes neurais; k-médias, PCA.
+M **Subajuste:** simples demais. **Remédios do sobreajuste:** mais dados, modelo simples, regularização, validação cruzada.
+M **Matriz de confusão:** acurácia; **precisão** = VP ÷ (VP + FP); **recall** = VP ÷ (VP + FN); **F1** = média harmônica. Curva ROC e AUC.
+M **Regressão:** MAE, RMSE, R².
+M **Linguagem natural:** tokens, radical (stemming), lema, TF-IDF, embeddings, entidades, sentimento.
+M **Em uso:** acompanhar queda (drift) e refazer.
+P Fraude rara: acurácia engana; olhe precisão e recall.
+P Teste só no fim, uma vez.
+A Aluno que decora o gabarito vai mal quando a pergunta muda.
+E Separar clientes sem rótulo: k-médias.
+E Prever o valor do imóvel: regressão.
+N O aluno.|Treino e teste.|Lista de exercícios=Treino;Simulado=Validação;Prova=Teste;Decorar respostas=Sobreajuste|O aluno sabe quando chutou; o modelo, nem sempre.
+D Supervisionado: com rótulo.
+D Precisão: dos alertas. Recall: dos casos reais.
+D Sobreajuste: bom no treino, ruim no novo.
+D CRISP-DM: seis fases.
+D TF-IDF: peso da palavra.
+R 100 casos: VP = 8, FP = 4, FN = 2, VN = 86. Precisão e recall?|**Precisão:** 8 ÷ 12 = 66,7%.|**Recall:** 8 ÷ 10 = 80%.|**Acurácia:** 94%.|**Conclusão:** pega 80% das fraudes; um terço dos alertas é falso.
+X Avaliar no treino.|Use dados novos.
+X Chamar agrupamento de classificação.|Classificação tem rótulo.
+X Escolher só pela acurácia.|Veja o custo de cada erro.
+Q Com suas palavras: quando recall importa mais que precisão?
+V O que é validação cruzada?|Treinar e testar em partes que se revezam.
+V O que é drift?|Mudança nos dados ou na relação ao longo do tempo.
+V O que faz a PCA?|Reduz dimensões.
+F CONC: Ciência de dados e aprendizado de máquina.
+@DADOS-10|IA generativa e prompts|Pedir bem e conferir sempre|A lei que não existe
+O Explicar limites dos modelos de linguagem, montar prompts e verificar respostas.
+S O assistente citou um artigo de lei perfeito. Só que o artigo não existe. O que houve?
+Z **Alucinação:** texto convincente e falso. O modelo **prevê a próxima palavra**; ele não consulta a lei, a menos que você a forneça.
+Z Por isso: **confira na fonte** antes de usar.
+M **LLM:** rede treinada em muito texto, arquitetura **transformer** com **atenção**. Trabalha com **tokens** e uma **janela de contexto** limitada.
+M **Ajustes:** instruções, retorno humano, ajuste fino.
+M **Prompt bom:** papel, contexto, tarefa, formato, limites, exemplo.
+M **Técnicas:** sem exemplo (**zero-shot**), com poucos (**few-shot**), dividir em passos, pedir formato, pedir que diga “não sei”.
+M **Temperatura:** baixa, mais previsível; alta, mais variada.
+M **RAG:** busca documentos e responde com base neles. Reduz, mas não elimina, o erro.
+M **Limites:** data de corte, conta errada, viés, resposta diferente a cada vez, falta de fonte.
+M **Riscos:** vazar dado, **injeção de prompt** (texto externo que manda no modelo), direito autoral, excesso de confiança.
+M **Verificar:** fonte primária, segunda pessoa, teste do cálculo.
+P Resposta segura no tom não é resposta certa.
+P Pedir “não invente” ajuda, mas não garante.
+A Colega muito falante que leu tudo e às vezes completa com imaginação: ótimo para rascunho, ruim como prova.
+E “Resuma em cinco itens, linguagem simples, só com o texto abaixo”: prompt com limites.
+E Página com ordem escondida: injeção.
+N O colega falante.|O modelo.|Leu muito=Treino;Parou de ler em certa data=Data de corte;Completa a frase=Previsão;Pedir a página do livro=Conferir a fonte|O colega sabe que inventou; o modelo, não.
+D Token: pedaço de texto.
+D Alucinação: falso e convincente.
+D RAG: busca + geração.
+D Temperatura baixa: estável.
+D Few-shot: com exemplos.
+R Melhore: “fale sobre ICMS”.|**Contexto:** “para um cidadão leigo”.|**Tarefa e formato:** “explique o que é, em até 5 frases, com 1 exemplo”.|**Limite:** “se não souber, diga; não cite artigo sem o texto”.|**Conclusão:** pedido claro, resposta mais útil e fácil de conferir.
+X Usar a resposta sem ler.|Revise e confirme.
+X Colar dado sigiloso em ferramenta aberta.|Use só ambiente autorizado.
+X Achar que temperatura zero garante verdade.|Só dá estabilidade.
+Q Com suas palavras: por que o modelo inventa?
+V O que é janela de contexto?|O tanto de texto que o modelo considera por vez.
+V O que é few-shot?|Dar exemplos no pedido.
+V O que é injeção de prompt?|Texto externo que tenta comandar o modelo.
+F CONC: Modelos de linguagem e engenharia de prompts.
+@DADOS-11|Ética e governança da IA na Receita|Portaria RFB nº 647/2026|Quem assina a decisão?
+O Aplicar princípios, papéis e vedações da política de IA da Receita.
+S A ferramenta sugeriu autuar uma empresa. O servidor pode só clicar em “aceitar”?
+Z Não. A decisão final é **exclusiva do agente público**, que precisa analisar com **juízo crítico e independente**.
+Z A IA **apoia**; não decide nem responde.
+M **Princípios centrais:** supervisão humana, transparência, explicabilidade, não discriminação, segurança, proteção de dados e do **sigilo fiscal**.
+M **Explicabilidade:** mostrar, de forma compreensível, as razões do resultado.
+M **Curador:** servidor da **área de negócio**, formalmente designado, que acompanha funcionamento, qualidade e riscos.
+M **Governança:** o comitê de tecnologia (CTSI) aprova e prioriza casos de uso; soluções experimentais não dependem dessa aprovação.
+M **Soberania:** preferir, quando possível, o modelo com maior controle institucional; ambiente externo exige avaliação técnica.
+M **Viés:** dado passado injusto ensina regra injusta. Medir por grupo, rever dados, corrigir.
+M **Registro:** saber que IA foi usada e como.
+M **Servidor:** responsável pelo uso; sem dado sigiloso em ferramenta não autorizada.
+M **Descumprir:** infração funcional, com processo disciplinar, sem afastar responsabilidade civil e penal.
+P “O sistema errou” não isenta quem assinou.
+P Sigilo do CTN (art. 198) vale também para o que se digita na IA.
+A Copiloto automático: ajuda no voo, mas o piloto segue no comando e responde pelo pouso.
+E Modelo que marca mais um bairro pobre: investigar viés.
+E Colar declaração de contribuinte em site público: violação de sigilo.
+N O copiloto.|Supervisão humana.|Piloto=Agente público;Painel=Explicabilidade;Manutenção=Curador;Caixa-preta do voo=Registro de uso|O piloto treina anos em simulador; o servidor também precisa de capacitação.
+D Decisão final: agente público.
+D Curador: área de negócio.
+D CTSI: aprova casos de uso.
+D Descumprimento: infração funcional.
+D Sigilo fiscal: também no prompt.
+R Chefia quer usar serviço gratuito da internet para resumir processos fiscais. Pode?|**Dado:** sigiloso.|**Ambiente:** externo, sem avaliação.|**Regra:** só solução autorizada.|**Conclusão:** não; use a ferramenta institucional.
+X Pôr a culpa na ferramenta.|Responde quem decide.
+X Nomear curador só da tecnologia.|É da área de negócio.
+X Esconder o uso de IA.|Há dever de transparência.
+Q Com suas palavras: o que é supervisão humana de verdade?
+V O que é explicabilidade?|Mostrar as razões do resultado.
+V De onde vem o viés?|Dos dados, das escolhas do projeto e do uso.
+V O que ocorre a quem descumpre a portaria?|Apuração disciplinar.
+F P647: Conceitos, papéis, soberania e responsabilidade.
+F CTN: Art. 198.
+@DADOS-12|Segurança em projetos de dados e IA|Classificar, limitar e registrar|O link que vazou
+O Proteger dados em todas as fases do projeto e reduzir riscos da IA.
+S Você compartilhou um painel com “qualquer pessoa com o link”. Qual o risco?
+Z O link se espalha, e você não sabe quem viu. Libere **por pessoa ou grupo**, com prazo.
+Z Primeiro **classifique**: público, interno, restrito, sigiloso. O cuidado depende disso.
+M **Menor privilégio:** só o necessário. **Necessidade de conhecer.** Por **papel (RBAC)** ou por **atributo (ABAC)**.
+M **Autenticação** diz quem é; **autorização**, o que pode; **auditoria**, o que fez. Use **múltiplos fatores**.
+M **Criptografia:** guardado e em trânsito. Chaves longe dos dados.
+M **Ambientes separados:** desenvolvimento, teste e produção. Dado real em teste só **mascarado**.
+M **Pseudonimizar:** troca por código, reversível. **Anonimizar:** não volta, com esforço razoável. Combinação de CEP, nascimento e sexo pode **reidentificar**.
+M **Ciclo de vida:** coletar pouco, guardar pelo prazo, descartar com segurança.
+M **IA, riscos:** dado sigiloso no prompt, **envenenamento** da base de treino, injeção de prompt, extração de dados do treino, vazamento entre treino e teste.
+M **IA, defesas:** limpar dados pessoais, filtrar entradas e saídas, limitar ações, registrar, revisar por pessoa.
+M **Incidente:** conter, avaliar, comunicar, corrigir e aprender.
+P Tirar o nome não anonimiza.
+P Senha em código ou caderno compartilhado é vazamento à espera.
+A Chaves de um hotel: cada hóspede abre o seu quarto, a chave expira e a recepção sabe quem entrou.
+E Estagiário com acesso a toda a base: fere o menor privilégio.
+E Base de treino com exemplos plantados: envenenamento.
+N Chaves de hotel.|Controle de acesso.|Mostrar documento=Autenticação;Abrir só seu quarto=Autorização;Registro da porta=Auditoria;Chave que expira=Prazo de acesso|No hotel a cópia é difícil; o dado se copia sem deixar vazio.
+D Autenticar, autorizar, auditar.
+D Menor privilégio.
+D Pseudônimo volta; anônimo não.
+D Envenenamento: ataque à base de treino.
+D Teste: dado mascarado.
+R Equipe precisa de base real para testar um painel. O que fazer?|**Classifique:** há dado pessoal.|**Reduza:** só as colunas necessárias.|**Mascare:** troque identificadores e generalize datas.|**Conclusão:** ambiente de teste, acesso nominal, prazo e descarte.
+X Dar acesso “por garantia”.|Dê o necessário.
+X Achar que código no lugar do CPF anonimiza.|É pseudônimo.
+X Cuidar só do banco.|Planilhas, links e prompts também vazam.
+Q Com suas palavras: qual a diferença entre autenticar e autorizar?
+V O que é RBAC?|Acesso conforme o papel da pessoa.
+V O que é envenenamento de dados?|Inserir exemplos maliciosos no treino.
+V O que reduz a reidentificação?|Generalizar e retirar combinações únicas.
+F CONC: Segurança da informação em dados e IA.
+F LGPD: Arts. 6º, 12, 13 e 46 a 49.

@@ -1,0 +1,403 @@
+@ECON-01|Oferta, demanda e elasticidades|Escolher, trocar e reagir a preço|A gasolina subiu
+O Prever o que acontece com preço e quantidade e interpretar elasticidades.
+S A gasolina subiu 10% e as pessoas abasteceram só 2% menos. O posto faturou mais ou menos?
+Z Mais. A procura reagiu pouco: é **inelástica**. O preço maior compensou a queda.
+Z **Escassez** obriga a escolher. O **custo de oportunidade** é o que você deixa de lado.
+Z **Demanda:** preço sobe, quantidade procurada cai. **Oferta:** preço sobe, quantidade oferecida cresce. Onde se encontram, há **equilíbrio**.
+M **Andar na curva x deslocar a curva:** o preço do próprio bem move ao longo; renda, gostos, preço de outros bens e expectativas deslocam a demanda; custo e tecnologia deslocam a oferta.
+M **Bem normal:** renda sobe, procura sobe. **Inferior:** renda sobe, procura cai.
+M **Substitutos:** um encarece, o outro vende mais. **Complementares:** um encarece, o outro vende menos.
+M **Elasticidade-preço** = variação % da quantidade ÷ variação % do preço. Módulo > 1: elástica; < 1: inelástica; = 1: unitária.
+M **Receita:** com demanda inelástica, preço e receita andam juntos; com elástica, em sentidos opostos.
+M **Fluxo** mede-se no tempo (renda por mês); **estoque**, numa data (dívida hoje).
+M **Preço máximo** abaixo do equilíbrio gera falta; **preço mínimo** acima, sobra.
+P “Aumento da demanda” é deslocar a curva; “da quantidade demandada” é andar nela.
+P Mais substitutos, mais tempo e maior peso no orçamento deixam a demanda mais elástica.
+A O elástico: se estica muito com pouca força, a demanda é elástica; se quase não mexe, é inelástica.
+E Remédio sem substituto: inelástico.
+E Uma marca de água entre dez: elástica.
+N Um elástico.|Elasticidade.|Força=Mudança no preço;Quanto estica=Mudança na quantidade;Corda dura=Demanda inelástica|O elástico volta ao normal; o consumidor pode mudar de hábito.
+D Ep = %ΔQ ÷ %ΔP.
+D Inelástica: preço sobe, receita sobe.
+D Cruzada positiva: substitutos. Negativa: complementares.
+D Renda negativa: bem inferior.
+D Teto abaixo do equilíbrio: falta.
+R Preço sobe de 10 para 11 e a quantidade cai de 100 para 80. Elasticidade?|**Quantidade:** −20%.|**Preço:** +10%.|**Divisão:** −2.|**Conclusão:** módulo 2: elástica; a receita cai de 1.000 para 880.
+X Confundir deslocar com andar na curva.|Só o preço do próprio bem faz andar.
+X Dizer que toda alta de preço aumenta a receita.|Depende da elasticidade.
+X Chamar dívida de fluxo.|É estoque; o déficit é fluxo.
+Q Com suas palavras: por que o preço da gasolina quase não muda a procura no curto prazo?
+V O que é custo de oportunidade?|A melhor alternativa abandonada.
+V Quando dois bens são complementares?|Quando são usados juntos: um encarece, cai a procura do outro.
+V O que gera um preço mínimo acima do equilíbrio?|Excesso de oferta.
+F CONC: Microeconomia: demanda, oferta e elasticidades.
+@ECON-02|Como o consumidor escolhe|Orçamento, utilidade e indiferença|O segundo pedaço de pizza
+O Encontrar a escolha ótima e separar efeito renda de efeito substituição.
+S O primeiro pedaço de pizza é ótimo; o sexto, nem tanto. O que isso diz sobre as suas compras?
+Z É a **utilidade marginal decrescente**: cada unidade a mais agrada menos.
+Z A **restrição orçamentária** mostra o que cabe no bolso. A **curva de indiferença** reúne combinações que agradam igual.
+Z A melhor escolha é onde a reta do orçamento **encosta** na curva mais alta.
+M **No ótimo:** taxa marginal de substituição = razão dos preços. É o mesmo que igualar a utilidade marginal por real gasto em cada bem.
+M **Reta do orçamento:** renda desloca paralelamente; preço gira a reta.
+M **Curvas de indiferença:** descem, não se cruzam, são convexas; mais longe da origem é melhor.
+M **Substitutos perfeitos:** curvas retas. **Complementares perfeitos:** em L.
+M **Efeito substituição:** o bem mais barato fica atraente; sempre contra o preço. **Efeito renda:** muda o poder de compra.
+M **Bem de Giffen:** inferior, com efeito renda maior que o de substituição; a procura sobe com o preço.
+M **Excedente do consumidor:** quanto pagaria − quanto pagou.
+P Todo Giffen é inferior, mas nem todo inferior é Giffen.
+P Dobrar renda e preços juntos não muda a escolha.
+A Você tem R$ 50,00 no cinema: gasta o próximo real naquilo que ainda dá mais alegria, até empatar.
+E Pagaria R$ 80,00 no show e pagou R$ 50,00: excedente de R$ 30,00.
+E Sapato do pé direito e do esquerdo: complementares perfeitos.
+N Dinheiro no cinema.|Escolha ótima.|R$ 50,00=Restrição;Alegria da próxima pipoca=Utilidade marginal;Empate entre opções=Ponto ótimo|No cinema decide-se por impulso; o modelo supõe escolha racional.
+D Ótimo: TMS = Px ÷ Py.
+D UMx ÷ Px = UMy ÷ Py.
+D Substituição: sempre oposta ao preço.
+D Giffen: inferior com efeito renda dominante.
+D Excedente = disposição a pagar − preço.
+R Px = 4, Py = 2, UMx = 20, UMy = 8. O consumidor deve mudar?|**X por real:** 20 ÷ 4 = 5.|**Y por real:** 8 ÷ 2 = 4.|**X rende mais.**|**Conclusão:** comprar mais X e menos Y até igualar.
+X Fazer curvas de indiferença se cruzarem.|Isso seria contraditório.
+X Confundir utilidade total com marginal.|A total cresce enquanto a marginal é positiva.
+X Dizer que preço desloca a reta em paralelo.|Ele gira a reta.
+Q Com suas palavras: por que o ótimo está onde a reta encosta na curva?
+V O que é TMS?|Quanto se troca de um bem por outro mantendo a satisfação.
+V O que é bem inferior?|O que perde procura quando a renda cresce.
+V O que é excedente do consumidor?|Ganho de pagar menos do que se pagaria.
+F CONC: Teoria do consumidor.
+@ECON-03|Produção e custos|Quanto produzir e a que custo|O quinto cozinheiro
+O Diferenciar curto e longo prazo e calcular custos.
+S Na cozinha pequena, o segundo cozinheiro ajuda muito; o quinto atrapalha. Por quê?
+Z Porque a cozinha não cresceu. É a lei dos **rendimentos marginais decrescentes**: mais de um insumo, com outro fixo, rende cada vez menos.
+Z **Curto prazo:** algum insumo é fixo. **Longo prazo:** tudo varia.
+M **Produto marginal:** o acréscimo trazido pelo último trabalhador. **Médio:** produção ÷ trabalhadores.
+M **Marginal acima do médio puxa o médio para cima;** abaixo, para baixo. Cruzam-se no máximo do médio.
+M **Rendimentos de escala (longo prazo):** dobra tudo; se a produção mais que dobra, crescentes; dobra, constantes; menos, decrescentes.
+M **Custo fixo** não muda com a produção; **variável** muda; **marginal** é o da próxima unidade.
+M **Custo médio** em forma de U; o marginal o corta no **mínimo**.
+M **Economia de escala:** custo médio cai com o tamanho. **De escopo:** sai mais barato produzir dois bens juntos.
+M **Lucro econômico** desconta também o custo de oportunidade; o contábil, não.
+M **Custo irrecuperável** (sunk) não deve pesar na decisão.
+P Rendimentos marginais (curto prazo) não são rendimentos de escala (longo prazo).
+P Lucro econômico zero ainda remunera o dono pelo que ele ganharia em outro lugar.
+A Na cozinha: panelas fixas, cozinheiros variáveis; alugar um salão maior é o longo prazo.
+E Aluguel: fixo. Farinha: variável.
+E Ingresso já pago de filme ruim: custo irrecuperável.
+N Uma cozinha.|Produção.|Fogão=Insumo fixo;Cozinheiros=Insumo variável;Trocar de salão=Longo prazo|Cozinheiros cansam; o modelo só olha a proporção entre insumos.
+D PMg = ΔQ ÷ ΔL.
+D CT = CF + CV.
+D CMg = ΔCT ÷ ΔQ.
+D CMg corta CMe e CVMe no mínimo.
+D Lucro econômico = receita − custos explícitos e implícitos.
+R CF = 100; com 10 unidades CV = 200; com 11, CV = 215. CMe de 10 e CMg da 11ª?|**CT de 10:** 300.|**CMe:** 30.|**CT de 11:** 315.|**Conclusão:** CMe de 30 e CMg de 15.
+X Somar custo fixo no marginal.|O fixo não muda.
+X Insistir por causa do que já gastou.|Ignore o irrecuperável.
+X Chamar escala o que é curto prazo.|Escala varia todos os insumos.
+Q Com suas palavras: por que o custo médio primeiro cai e depois sobe?
+V O que é produto marginal?|Quanto a produção cresce com mais uma unidade do insumo.
+V Onde o marginal corta o médio?|No mínimo do custo médio.
+V O que é economia de escopo?|Produzir juntos custa menos que separado.
+F CONC: Teoria da produção e dos custos.
+@ECON-04|Estruturas de mercado|De muitos vendedores a um só|Quem manda no preço
+O Comparar mercados e encontrar a quantidade que maximiza o lucro.
+S Na feira, vinte barracas vendem o mesmo tomate. Na cidade, só uma empresa vende água. Quem escolhe o preço?
+Z Na feira, ninguém: é **concorrência perfeita**, e cada um aceita o preço. Na água, a empresa escolhe: é **monopólio**.
+Z Em qualquer mercado, produz-se até **receita marginal = custo marginal**.
+M **Concorrência perfeita:** muitos, produto igual, entrada livre, informação. P = RMg = CMg. No longo prazo, lucro econômico zero.
+M **Fechar no curto prazo:** se o preço não cobre o custo **variável** médio.
+M **Monopólio:** P > CMg, quantidade menor, **peso morto**. Opera no trecho elástico.
+M **Índice de Lerner:** (P − CMg) ÷ P = 1 ÷ módulo da elasticidade.
+M **Monopólio natural:** custo médio cai em toda a escala; uma empresa sai mais barato. Exige regulação.
+M **Discriminação de preços:** 1º grau (cada um paga o máximo), 2º (por quantidade), 3º (por grupo, como meia-entrada).
+M **Concorrência monopolística:** produto diferenciado e entrada livre; lucro zero no longo prazo.
+M **Oligopólio:** poucos e interdependentes. Cournot (quantidade), Bertrand (preço), Stackelberg (líder), cartel.
+M **Monopsônio:** um comprador; paga menos e contrata menos.
+M **Equilíbrio de Nash:** ninguém melhora mudando sozinho. Dilema dos prisioneiros: o melhor individual leva a resultado pior para os dois.
+P Monopolista não cobra “qualquer preço”: a demanda limita.
+P Cartel é instável: cada um ganha ao furar o acordo.
+A Na feira, você é um grão de areia; no monopólio, é a praia; no oligopólio, é uma mesa de pôquer.
+E Restaurantes de um bairro: concorrência monopolística.
+E Duas companhias aéreas na rota: oligopólio.
+N Feira, praia e pôquer.|Mercados.|Grão de areia=Tomador de preço;Dono da praia=Monopolista;Jogadores=Oligopólio|No pôquer alguém perde; no cartel, quem perde é o consumidor.
+D Máximo: RMg = CMg.
+D Competitivo: P = CMg.
+D Fechamento: P < CVMe.
+D Lerner = 1 ÷ |E|.
+D Nash: melhor resposta mútua.
+R Monopólio com P = 100 − Q e CMg = 20. Preço e quantidade?|**Receita:** 100Q − Q².|**RMg:** 100 − 2Q.|**Iguale:** 100 − 2Q = 20, Q = 40.|**Conclusão:** P = 60.
+X Usar P = CMg no monopólio.|Usa-se RMg = CMg.
+X Fechar por ter prejuízo no curto prazo.|Só se não cobre o variável.
+X Achar que monopólio sempre lucra.|Pode ter prejuízo se o custo for alto.
+Q Com suas palavras: por que o cartel tende a se desfazer?
+V O que é peso morto?|Perda de bem-estar que ninguém recebe.
+V O que é monopsônio?|Mercado com um só comprador.
+V Quanto lucra a concorrência perfeita no longo prazo?|Lucro econômico zero.
+F CONC: Estruturas de mercado e teoria dos jogos.
+@ECON-05|Eficiência e falhas de mercado|Quando o mercado erra|O vizinho barulhento
+O Identificar falhas de mercado e a correção de cada uma.
+S A fábrica suja o rio e o pescador perde a renda. O preço do produto mostra esse custo?
+Z Não. É uma **externalidade negativa**: o custo cai sobre quem não participou. O mercado produz **demais**.
+Z Na **positiva** (vacina), produz **de menos**.
+Z **Eficiência de Pareto:** não dá para melhorar alguém sem piorar outro. Não quer dizer justiça.
+M **Correções:** imposto de Pigou, subsídio, norma, licença negociável, negociação.
+M **Teorema de Coase:** com direitos definidos e custo de negociar baixo, as partes chegam ao eficiente.
+M **Bem público:** não rival e não excludente; carona. **Recurso comum:** rival e não excludente; uso excessivo. **Bem de clube:** não rival e excludente.
+M **Seleção adversa:** informação escondida **antes** do contrato. Mercado de carros usados (Akerlof). Solução: sinalização, garantia, triagem.
+M **Risco moral:** ação escondida **depois** do contrato. Segurado que descuida. Solução: franquia, incentivo, monitoramento.
+M **Vantagem comparativa:** trocar permite ganho mútuo; produz quem tem menor custo de oportunidade.
+M **Teoremas do bem-estar:** concorrência perfeita leva ao eficiente; com redistribuição, qualquer eficiente é alcançável.
+P Antes do contrato: seleção adversa. Depois: risco moral.
+P Eficiente pode ser desigual.
+A Barulho do vizinho: ele curte a festa e você paga com o sono.
+E Só doentes compram plano de saúde: seleção adversa.
+E Quem tem seguro deixa o carro aberto: risco moral.
+N O vizinho barulhento.|Externalidade.|Festa=Produção;Seu sono=Custo externo;Multa do condomínio=Imposto de Pigou;Acordo entre os dois=Coase|Dois vizinhos conversam; milhões de poluídos, não.
+D Negativa: produção acima da ótima.
+D Positiva: abaixo da ótima.
+D Seleção adversa: antes. Risco moral: depois.
+D Pareto: eficiência, não justiça.
+D Coase: direitos claros + custo baixo.
+R Custo privado de 10, custo externo de 4. Qual imposto por unidade corrige?|**Custo social:** 14.|**Diferença:** 4.|**Imposto de Pigou:** igual ao custo externo no ponto eficiente.|**Conclusão:** 4 por unidade.
+X Proibir toda poluição.|O ótimo raramente é zero.
+X Trocar risco moral por seleção adversa.|Veja se é antes ou depois do contrato.
+X Dizer que Pareto é distribuição justa.|É só eficiência.
+Q Com suas palavras: por que o seguro tem franquia?
+V O que é sinalização?|Quem sabe mostra a informação, como diploma ou garantia.
+V O que é recurso comum?|Rival e não excludente, como peixe no mar.
+V O que diz Akerlof?|Informação ruim afasta os bons produtos.
+F CONC: Falhas de mercado e bem-estar.
+@ECON-06|Economia comportamental|Por que decidimos fora do modelo|O empurrãozinho
+O Reconhecer vieses e avaliar o uso de nudges.
+S A carta diz: “nove em cada dez vizinhos já pagaram”. Muita gente paga depois disso. Ela obrigou alguém?
+Z Não. É um **nudge**: muda o jeito de apresentar a escolha, sem proibir nem mudar muito o incentivo.
+Z **Sistema 1:** rápido, automático. **Sistema 2:** lento, atento (Kahneman).
+Z **Heurística** é atalho mental. Ajuda, mas gera **vieses**.
+M **Disponibilidade:** julgar pelo que vem fácil à memória. **Representatividade:** julgar pela semelhança. **Ancoragem:** colar no primeiro número.
+M **Aversão à perda:** perder dói mais do que ganhar o mesmo agrada. **Status quo:** ficar como está. **Efeito dotação:** valorizar mais o que já é seu.
+M **Enquadramento:** 90% sobrevivem x 10% morrem.
+M **Desconto hiperbólico:** preferir o agora e adiar o esforço.
+M **Teoria do prospecto:** ganhos e perdas a partir de um ponto de referência; avesso a risco nos ganhos, amante nas perdas.
+M **Contabilidade mental:** separar dinheiro em “potes”.
+M **Norma social e opção padrão:** os nudges mais usados. Racionalidade **limitada** (Simon).
+P Multa e imposto não são nudges.
+P Nudge deve ser transparente e fácil de recusar; o contrário é **sludge**, que atrapalha.
+A É pôr a fruta na altura dos olhos: o doce continua lá.
+E Declaração pré-preenchida: reduz esforço e erro.
+E Achar avião mais perigoso após notícia de queda: disponibilidade.
+N A cantina.|Nudge.|Fruta na frente=Opção padrão;Doce ainda disponível=Liberdade mantida;Placa “a maioria escolhe fruta”=Norma social|Na cantina o interesse é claro; no governo, é preciso explicar o motivo.
+D Sistema 1: rápido. Sistema 2: lento.
+D Nudge: sem proibir e com saída fácil.
+D Perda pesa mais que ganho.
+D Âncora: primeiro número.
+D Padrão: a maioria não muda.
+R Tratar com A “salva 200 de 600” ou “400 morrem”. As pessoas preferem a primeira. Viés?|**Os resultados são iguais?** Sim.|**O que mudou?** A forma.|**Nome:** enquadramento.|**Conclusão:** efeito de enquadramento, com aversão à perda.
+X Chamar desconto em dinheiro alto de nudge.|É incentivo econômico.
+X Tratar heurística como sempre errada.|Muitas vezes funciona.
+X Confundir status quo com dotação.|Um é manter; o outro, valorizar o que se tem.
+Q Com suas palavras: que nudge ajudaria alguém a pagar em dia?
+V O que é ancoragem?|Influência do primeiro número visto.
+V O que diz a teoria do prospecto?|Avaliamos ganhos e perdas a partir de uma referência.
+V O que é sludge?|Atrito que dificulta a boa escolha.
+F CONC: Economia comportamental.
+@ECON-07|Contas nacionais e inflação|Somar o país sem contar duas vezes|O pão e a farinha
+O Calcular o PIB pelas três óticas e distinguir nominal de real.
+S O moinho vendeu farinha por 100, e a padaria, pão por 180. O PIB é 280?
+Z Não, é **180**. A farinha já está no pão. Conta-se só o **valor adicionado**: 100 + 80.
+Z **PIB** é o valor dos bens e serviços **finais** produzidos no território em um período.
+M **Três óticas:** produção (valor adicionado), renda (salários, lucros, juros, aluguéis) e despesa.
+M **Despesa:** Y = C + I + G + X − M.
+M **Interno x nacional:** PNB = PIB + renda líquida recebida do exterior.
+M **Bruto x líquido:** líquido desconta depreciação. **Preço de mercado x custo de fatores:** diferença de impostos indiretos menos subsídios.
+M **Investimento = poupança:** I = Sprivada + Sgoverno + Sexterna.
+M **Nominal:** preços do ano. **Real:** preços fixos. **Deflator** = nominal ÷ real × 100.
+M **Índices:** IPCA (meta de inflação, IBGE, 1 a 40 salários mínimos), INPC (1 a 5), IGP-M (FGV, peso do atacado).
+M **Inflação:** de demanda, de custos, inercial.
+P Transferência do governo não entra em G. Compra de ação não é investimento.
+P Estoque não vendido conta como investimento.
+P Laspeyres usa pesos da época-base; Paasche, da atual.
+A PIB é somar o que cada etapa colocou, e não o preço de cada etapa.
+E Empresa estrangeira produz aqui: entra no PIB, parte sai do PNB.
+E Venda de carro usado: não entra (só a comissão).
+N Bolo em camadas.|Valor adicionado.|Cada camada=Etapa;Bolo pronto=Bem final;Somar bolos parciais=Dupla contagem|O bolo é um; o país tem milhões de produtos.
+D Y = C + I + G + X − M.
+D PNB = PIB + renda líquida do exterior.
+D Deflator = nominal ÷ real × 100.
+D I = S total.
+D IPCA: índice da meta.
+R PIB nominal de 1.100 e deflator de 110 (base 100). PIB real?|**Fórmula:** nominal ÷ deflator × 100.|**Conta:** 1.100 ÷ 110 × 100.|**Resultado:** 1.000.|**Conclusão:** toda a diferença de 100 foi preço.
+X Somar bens intermediários.|Só o valor adicionado.
+X Pôr aposentadoria em G.|É transferência.
+X Comparar anos pelo nominal.|Use o real.
+Q Com suas palavras: por que a compra de ações não é investimento no PIB?
+V O que é depreciação?|Desgaste do capital.
+V O que mede o deflator?|A variação de preços dos bens do PIB.
+V O que é poupança externa?|O déficit em transações correntes.
+F CONC: Contabilidade nacional e índices de preços.
+@ECON-08|Setor externo e câmbio|O dólar e as contas com o mundo|Real forte ou fraco?
+O Ler o balanço de pagamentos e comparar regimes cambiais.
+S O dólar passou de R$ 5,00 para R$ 6,00. O real valorizou ou desvalorizou? Quem gosta disso?
+Z **Desvalorizou** (depreciou): são precisos mais reais por dólar. O exportador gosta; quem importa ou viaja, não.
+Z O **balanço de pagamentos** registra transações entre **residentes** e não residentes.
+M **Transações correntes:** balança comercial, serviços, renda primária (juros, lucros, salários) e secundária (transferências).
+M **Conta capital** (perdão de dívida, bens não produzidos) e **conta financeira** (investimento direto, em carteira, derivativos, outros, reservas).
+M **Déficit corrente** = usar poupança externa.
+M **Câmbio real** = nominal × preço externo ÷ preço interno. Mede competitividade.
+M **Regimes:** fixo (o Banco Central garante a taxa com reservas), flutuante (mercado), administrado (atuação eventual, caso do Brasil), bandas.
+M **Trindade impossível:** não dá para ter câmbio fixo, capital livre e política monetária própria juntos.
+M **Paridade do poder de compra:** diferença de inflação corrige o câmbio no longo prazo. **Paridade de juros:** diferença de juros reflete a expectativa cambial.
+M **Swap cambial:** Banco Central oferece proteção sem gastar reservas.
+P Taxa de câmbio subiu (R$ por US$) = moeda nacional perdeu valor.
+P Investimento direto não é dívida, mas gera remessa de lucros.
+A É a conta da casa com a rua: o que vende, o que compra, juros que paga e ajuda que recebe; se falta, vende um bem ou toma emprestado.
+E Turista brasileiro gasta em Lisboa: importação de serviço.
+E Juro alto aqui atrai dólar: o real tende a apreciar.
+N A casa e a rua.|Balanço de pagamentos.|Vendas menos compras=Transações correntes;Empréstimo do vizinho=Conta financeira;Dinheiro guardado=Reservas|A casa pode falir; o país ajusta pelo câmbio.
+D Correntes = comercial + serviços + rendas.
+D Depreciar: mais reais por dólar.
+D Câmbio real: E × P* ÷ P.
+D Fixo + capital livre: sem política monetária.
+D Déficit corrente = poupança externa positiva.
+R Câmbio nominal estável, inflação aqui de 10% e lá de 2%. O câmbio real?|**Fórmula:** E × P* ÷ P.|**P* sobe 2%, P sobe 10%.**|**Razão:** 1,02 ÷ 1,10 ≈ 0,927.|**Conclusão:** apreciação real de cerca de 7%: perde competitividade.
+X Ler dólar mais caro como real mais forte.|É o contrário.
+X Pôr lucros remetidos em serviços.|São renda primária.
+X Dizer que câmbio flutuante proíbe atuação.|Pode haver intervenção eventual.
+Q Com suas palavras: por que ninguém consegue os três itens da trindade?
+V O que é renda secundária?|Transferências sem contrapartida.
+V O que faz o juro interno alto?|Atrai capital e tende a apreciar a moeda.
+V O que é regime de bandas?|Câmbio livre entre um piso e um teto.
+F CONC: Balanço de pagamentos e câmbio.
+F L14286: Mercado de câmbio.
+@ECON-09|Moeda e política monetária|Como o Banco Central segura os preços|A Selic subiu
+O Explicar os instrumentos do Banco Central e o sistema de metas.
+S A inflação subiu e o Copom elevou a Selic. Como isso chega ao preço do pão?
+Z Juro maior encarece o crédito, esfria o consumo e o investimento, atrai dólar e segura expectativas. Os preços sobem menos.
+Z **Moeda** serve de meio de troca, unidade de conta e reserva de valor.
+M **Base monetária:** papel-moeda emitido + reservas bancárias. **M1:** papel-moeda com o público + depósitos à vista. M2, M3 e M4 somam aplicações.
+M **Multiplicador:** banco empresta parte dos depósitos e cria moeda. Compulsório maior, multiplicador menor.
+M **Mercado aberto:** Banco Central vende títulos, retira moeda; compra, injeta. **Compulsório:** parte dos depósitos retida. **Redesconto:** empréstimo aos bancos.
+M **Selic:** taxa das operações de um dia com títulos federais. O Copom fixa a meta.
+M **Metas de inflação:** Decreto 12.079/2024: meta **contínua** de 3%, com intervalo de 1,5 ponto. Descumpre se ficar fora do intervalo por **seis meses seguidos**; o presidente do Banco Central explica em carta e nota pública.
+M **Demanda por moeda (Keynes):** transação, precaução, especulação. **Teoria quantitativa:** M × V = P × Y.
+M **Fisher:** juro real ≈ nominal − inflação esperada.
+M **Autonomia do Banco Central:** mandatos fixos (LC 179/2021).
+P Depósito à vista é M1, mas não é base monetária.
+P Armadilha da liquidez: juro muito baixo, política monetária fraca.
+A A Selic é o freio de um caminhão: pisa agora, para lá na frente.
+E Banco Central compra títulos: expansionista.
+E Juro de 12% e inflação esperada de 4%: real de cerca de 8% (exato: 7,7%).
+N O freio do caminhão.|Política monetária.|Pedal=Selic;Distância até parar=Defasagem;Placa de limite=Meta|O motorista vê a rua; o Banco Central trabalha com previsão.
+D Base = papel-moeda emitido + reservas.
+D Vender títulos: contrai.
+D Meta: 3% ± 1,5 ponto, contínua.
+D Descumprimento: seis meses seguidos fora.
+D MV = PY.
+R Compulsório de 20%, sem moeda em mãos do público. Um depósito de 1.000 gera quanto, no máximo?|**Multiplicador:** 1 ÷ 0,2 = 5.|**Total de depósitos:** 5 × 1.000.|**Resultado:** 5.000.|**Conclusão:** 5.000, sendo 4.000 criados por empréstimos.
+X Dizer que vender títulos injeta moeda.|Retira.
+X Tratar a meta como de ano-calendário.|É contínua, em doze meses.
+X Trocar base monetária por M1.|São conceitos distintos.
+Q Com suas palavras: como o juro alto derruba a inflação?
+V Quais as funções da moeda?|Troca, conta e reserva.
+V O que é redesconto?|Empréstimo do Banco Central a bancos.
+V O que é juro real?|O nominal descontada a inflação.
+F D12079: Arts. 1º a 5º.
+F CONC: Economia monetária.
+@ECON-10|Política fiscal, ciclos e IS-LM|Gasto, tributo e juros|O pacote de obras
+O Prever o efeito de políticas no produto e nos juros.
+S Na crise, o governo gasta 100 em obras e o PIB cresce mais de 100. De onde vem o resto?
+Z Do **multiplicador**: o operário recebe, gasta no mercado, o dono do mercado gasta em outro lugar.
+Z **Expansionista:** gastar mais ou tributar menos. **Contracionista:** o contrário.
+M **Multiplicador simples** = 1 ÷ (1 − propensão a consumir). Tributo e importação o reduzem.
+M **Gasto x tributo:** gastar 100 pesa mais que cortar 100 de tributo, porque parte do corte é poupada.
+M **IS:** equilíbrio de bens; juro menor, produto maior. **LM:** equilíbrio da moeda; produto maior, juro maior.
+M **Fiscal expansionista:** IS para a direita: Y e i sobem. Parte do investimento é expulsa: **crowding out**.
+M **Monetária expansionista:** LM para a direita: Y sobe, i cai.
+M **Casos extremos:** armadilha da liquidez (LM horizontal: fiscal forte, monetária nula); clássico (LM vertical: fiscal nula).
+M **Economia aberta (Mundell-Fleming), capital livre:** câmbio fixo: fiscal forte; flutuante: monetária forte.
+M **Ciclo:** expansão, pico, recessão, vale. **Hiato:** produto efetivo − potencial.
+M **Curva de Phillips:** menos desemprego, mais inflação no curto prazo; no longo, some a troca.
+P Política **pró-cíclica** acentua o ciclo; **contracíclica** suaviza.
+P Orçamento equilibrado: gasto e tributo sobem iguais; o multiplicador é 1 no modelo simples.
+A Pedra no lago: a primeira onda é o gasto; as seguintes, menores, são o consumo.
+E Propensão de 0,8: multiplicador de 5.
+E Governo toma empréstimo, juro sobe, empresa adia fábrica: crowding out.
+N Pedra no lago.|Multiplicador.|Pedra=Gasto inicial;Ondas=Rodadas de consumo;Margem que absorve=Poupança, tributo e importação|O lago volta ao normal; a dívida fica.
+D k = 1 ÷ (1 − c).
+D Fiscal +: IS à direita, i sobe.
+D Monetária +: LM à direita, i cai.
+D Câmbio fixo: fiscal. Flutuante: monetária.
+D Hiato negativo: ociosidade.
+R Propensão a consumir de 0,75 e gasto extra de 200. Efeito no modelo simples?|**k:** 1 ÷ 0,25 = 4.|**Conta:** 4 × 200.|**Resultado:** 800.|**Conclusão:** produto sobe 800, se não houver alta de juros nem limite de capacidade.
+X Dizer que fiscal expansionista reduz juros.|Eleva, na IS-LM comum.
+X Usar o mesmo multiplicador para tributo e gasto.|O do tributo é menor.
+X Achar que Phillips vale para sempre.|É de curto prazo.
+Q Com suas palavras: o que é crowding out?
+V O que desloca a IS?|Gasto, tributo, investimento e consumo autônomos.
+V Quando a política monetária não funciona?|Na armadilha da liquidez.
+V O que é política contracíclica?|A que suaviza o ciclo.
+F CONC: Macroeconomia: IS-LM, ciclos e política fiscal.
+@ECON-11|Planos de estabilização no Brasil|De 1986 a 1994|Por que o Real deu certo
+O Ordenar os planos e apontar a medida marcante de cada um.
+S Em 1986 o governo congelou preços; em 1994, não. Só o segundo venceu a inflação. Qual foi a diferença?
+Z O congelamento parava o relógio, mas não tirava a causa. A inflação era **inercial**: todos reajustavam hoje pelo que subiu ontem.
+Z O Real alinhou os preços antes, com a **URV**, e só depois trocou a moeda.
+M **Cruzado (fev/1986, Sarney):** nova moeda, congelamento, gatilho salarial, abono. Faltou produto e surgiu ágio.
+M **Bresser (1987):** congelamento temporário, sem mudar a moeda, URP para salários, tentativa de ajuste fiscal.
+M **Verão (jan/1989):** cruzado novo, congelamento, juro alto, fim de indexadores.
+M **Collor I (mar/1990):** volta do cruzeiro, **bloqueio** de aplicações e depósitos acima de um limite, abertura comercial, privatização.
+M **Collor II (1991):** novo congelamento, fim do overnight, criação da TR.
+M **Real (1993–94, Itamar; Fernando Henrique na Fazenda):** 1. ajuste fiscal (Fundo Social de Emergência); 2. URV; 3. Real em 1º de julho de 1994, com âncora cambial e juro alto.
+M **Depois de 1999:** câmbio flutuante, metas de inflação e superávit primário: o tripé.
+P Planos **heterodoxos** congelam; **ortodoxos** cortam gasto e moeda. O Real não congelou preços.
+P URV era unidade de conta, e não moeda em circulação.
+A Trocar a roda com o carro andando: a URV igualou a velocidade de todos antes da troca.
+E Gado sumiu em 1986: congelamento e desabastecimento.
+E Poupança retida: Collor I.
+N A escada rolante.|Inflação inercial.|Todos subindo juntos=Reajuste por inércia;Parar a escada de repente=Congelamento;Alinhar o passo antes=URV|Escada para com botão; preço, só com confiança.
+D 1986 Cruzado; 1987 Bresser; 1989 Verão.
+D 1990 Collor I; 1991 Collor II.
+D 1994: Real, com URV antes.
+D Bloqueio de ativos: Collor I.
+D Tripé: desde 1999.
+R Uma medida criou unidade de conta diária, sem congelar, e virou moeda em julho. Qual plano?|**Unidade diária:** URV.|**Congelamento:** não.|**Moeda em julho de 1994:** real.|**Conclusão:** Plano Real.
+X Dizer que o Real congelou preços.|Não congelou.
+X Pôr o bloqueio no Plano Verão.|Foi no Collor I.
+X Tratar a URV como cédula.|Era só referência.
+Q Com suas palavras: o que é inflação inercial?
+V Qual moeda veio com o Plano Verão?|O cruzado novo.
+V O que a âncora cambial fez?|Segurou preços com dólar estável e importação.
+V Qual o tripé de 1999?|Metas de inflação, câmbio flutuante e superávit primário.
+F CONC: História econômica do Brasil, planos de estabilização.
+@ECON-12|Resultado fiscal, dívida e regras|Primário, nominal e o teto que cresce|Gastou menos e a dívida subiu
+O Calcular os resultados fiscais e aplicar o regime fiscal sustentável.
+S O governo gastou menos do que arrecadou e mesmo assim a dívida cresceu. Como?
+Z Por causa dos **juros**. O **resultado primário** não conta juros; o **nominal** conta.
+Z Primário positivo de 20 e juros de 50: nominal **negativo** de 30, e a dívida cresce.
+M **Primário:** receitas e despesas não financeiras. **Nominal:** primário − juros nominais. **Operacional:** desconta só os juros reais.
+M **Acima da linha:** receitas menos despesas (Tesouro). **Abaixo da linha:** variação da dívida (Banco Central).
+M **Dívida bruta x líquida:** a líquida desconta os créditos do governo.
+M **Dívida/PIB** cresce se juro real supera o crescimento e o primário não compensa. Primário que estabiliza ≈ (r − g) × dívida.
+M **Regime fiscal sustentável (LC 200/2023):** despesa real cresce até **70%** do aumento real da receita, ou **50%** se a meta anterior não foi cumprida; sempre entre **0,6% e 2,5%** ao ano.
+M **Meta de primário** com intervalo de 0,25 ponto do PIB, na LDO.
+M **LRF:** limites de pessoal, regra de renúncia, relatórios. **Regra de ouro:** operações de crédito não superam despesas de capital, salvo autorização por maioria absoluta.
+M **Reforço recente:** com déficit primário, a partir de 2025, há travas a novos benefícios tributários e ao crescimento de despesa com pessoal.
+P Venda de estatal reduz dívida, mas não melhora o primário recorrente.
+P Emissão de dívida não é receita primária.
+A Você gasta menos que o salário (primário), mas o juro do cartão antigo faz a fatura crescer (nominal).
+E Receita real cresce 4%: teto de 2,8%, limitado a 2,5%.
+E Receita real cai: despesa ainda pode crescer 0,6%.
+N O cartão de crédito.|Os resultados.|Salário menos contas=Primário;Juros do cartão=Juros da dívida;Saldo final=Nominal|O cartão corta seu limite; o governo rola a dívida.
+D Nominal = primário − juros.
+D LC 200: 70% ou 50% da alta da receita.
+D Faixa: 0,6% a 2,5% reais.
+D Intervalo da meta: 0,25 ponto do PIB.
+D Regra de ouro: crédito ≤ despesa de capital.
+R Meta cumprida e receita real com alta de 3%. Quanto pode crescer a despesa?|**Percentual:** 70%.|**Conta:** 0,7 × 3% = 2,1%.|**Faixa:** entre 0,6% e 2,5%.|**Conclusão:** 2,1% reais.
+X Incluir juros no primário.|Entram só no nominal.
+X Aplicar 70% se a meta falhou.|Cai para 50%.
+X Achar que superávit primário sempre reduz a dívida.|Depende dos juros e do crescimento.
+Q Com suas palavras: por que se olha o resultado sem juros?
+V O que é resultado operacional?|O que considera juros reais.
+V Qual o teto de alta da despesa?|2,5% reais ao ano.
+V O que é abaixo da linha?|Medir pela variação da dívida.
+F LC200: Arts. 2º a 6º.
+F CF: Art. 167, III.
+F CONC: Resultados fiscais e dívida pública.

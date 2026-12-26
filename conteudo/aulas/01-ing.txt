@@ -1,0 +1,169 @@
+@ING-01|Vocabulário: descobrir a palavra pelo texto|Ler sem dicionário, com pistas do próprio trecho|Falso amigo à vista
+O Descobrir o sentido de palavras desconhecidas pelo contexto e reconhecer os falsos amigos mais cobrados.
+S O texto da prova diz: “Eventually, the importer paid the duty”. Você marcaria que ele pagou “eventualmente”?
+Z Quase nunca a banca pede o sentido solto da palavra. Ela pergunta o sentido **naquela frase**. A resposta está nas palavras vizinhas.
+Z Comece pelo que você conhece: quem faz, o que faz, o resultado. A palavra estranha costuma ter um lugar lógico no meio disso.
+Z **Falso amigo** é a palavra parecida com o português, mas com outro sentido. “Eventually” é “por fim”, e não “eventualmente”.
+M **Pista de contraste:** depois de “but”, “however” e “while” vem o oposto. “He is not lazy; on the contrary, he is diligent”: diligent é o contrário de preguiçoso.
+M **Pista de exemplo:** “such as” e “like” mostram casos. “Levies, such as taxes and fees”: levies são cobranças.
+M **Pista de definição:** vírgulas, travessões e “that is” costumam explicar o termo logo depois.
+M **Formação de palavras:** un-, in-, dis- negam; re- repete; -less é “sem” (paperless); -ful é “cheio de” (useful); -er faz o agente (taxpayer).
+M **Verbo com partícula** muda de sentido: carry out (executar), set up (criar), give up (desistir), figure out (entender), put off (adiar).
+M **Palavras da Receita:** duty (tributo aduaneiro), revenue (receita), tax return (declaração), refund (restituição), withholding (retenção na fonte), customs (aduana), goods (mercadorias), to levy (cobrar), evasion (sonegação).
+P Troque a palavra pela alternativa e releia a frase inteira. Se o texto continuar fazendo sentido, é essa.
+P A banca oferece o sentido mais comum da palavra como isca: “change” pode ser “troco”, “duty” pode ser “imposto”, “charge” pode ser “cobrar”.
+P “Actually” é “na verdade”; “currently” é “atualmente”. É a dupla mais cobrada.
+A Imagine um quebra-cabeça com uma peça faltando. As peças em volta mostram o formato e a cor da que falta. As palavras vizinhas fazem o mesmo.
+E “The company failed to pretend otherwise”: pretend é fingir, e não pretender (intend).
+E “They attended the hearing”: attend é comparecer; “atender” é answer ou assist.
+E “The policy was scrapped after protests”: se houve protesto e algo aconteceu com a política, scrapped é “abandonada”.
+N Entrar numa conversa pela metade.|Entender pelo contexto.|O que já foi dito=Frases anteriores;O tom de quem fala=Palavras positivas ou negativas;A reação dos outros=O resultado contado no texto|Na conversa você pode perguntar; na prova, só o texto responde.
+D Actually = na verdade. Currently = atualmente.
+D Eventually = por fim. Pretend = fingir. Attend = comparecer.
+D Assume = supor. Resume = retomar. Realize = perceber.
+D Fabric = tecido. Lecture = palestra. Exquisite = refinado.
+D Duty = tributo ou dever. Revenue = receita. Refund = restituição.
+R “Despite the hefty fine, the firm kept its prices low.” O que é “hefty”?|**Conheço:** a empresa foi multada (fine) e manteve preços baixos.|**Contraste:** “despite” mostra que manter os preços era difícil.|**Lógica:** só seria difícil se a multa fosse grande.|**Conclusão:** hefty = pesada, alta.
+X Traduzir pela aparência.|Confira o sentido na frase; falsos amigos enganam.
+X Parar na palavra desconhecida.|Siga até o ponto final; a pista costuma vir depois.
+X Escolher o sentido mais comum.|Vale o sentido daquele trecho.
+Q Com suas palavras: como você descobriria o sentido de uma palavra nova sem dicionário?
+V O que significa “eventually”?|Por fim, finalmente.
+V Que tipo de pista “however” dá?|Contraste: o que vem depois se opõe ao anterior.
+V O que é “tax return”?|Declaração de imposto.
+V E “refund”?|Restituição, reembolso.
+F CONC: Vocabulário e falsos amigos.
+@ING-02|Gramática que muda o sentido do texto|Tempos verbais, modais, voz passiva, condicionais e comparativos|Must ou might?
+O Reconhecer as estruturas que alteram o sentido da frase e usá-las para eliminar alternativas.
+S “The refund may be delayed” e “The refund must be delayed”. Uma palavra mudou. O que muda para o contribuinte?
+Z Na prova, gramática serve para **entender**. A pergunta costuma ser: o que essa forma quer dizer aqui?
+Z O tempo verbal diz **quando**. O modal diz **com que força**: pode, deve, precisa, talvez.
+Z No exemplo, “may” diz que o atraso é possível; “must” diz que é obrigatório.
+M **Present perfect** (has/have + particípio): passado que interessa agora. “Pix has changed payments”: mudou, e o efeito continua.
+M **Simple past:** fato encerrado, com data. “It started in 2020.”
+M **Past perfect** (had + particípio): o passado do passado. “The ship had left when we arrived.”
+M **Modais:** must (obrigação ou dedução forte), should (conselho), may/might (possibilidade), can (capacidade ou permissão), have to (necessidade). **Mustn’t** proíbe; **don’t have to** dispensa.
+M **Voz passiva** (be + particípio): interessa o que sofreu a ação. “Goods are inspected by officers.”
+M **Condicionais:** real (if + presente, will); hipotética (if + passado, would); irreal no passado (if + had, would have). “Should you need help” é o mesmo que “if you need help”.
+M **Comparação:** -er/more... than; the -est/the most; as... as. “The more, the better” mostra proporção.
+P “Mustn’t” e “don’t have to” são opostos: um proíbe, o outro libera. A banca troca os dois.
+P Nos pronomes relativos, who é de pessoa, which é de coisa, whose indica posse, where é de lugar.
+P “Used to” é hábito passado; “be used to” é estar acostumado.
+A Pense nos modais como um botão de volume da certeza: might é baixo, may é um pouco mais, should é médio, must é o máximo.
+E “If I were you, I would file the return today”: conselho por hipótese.
+E “The document whose number is missing was returned”: o documento cujo número falta.
+E “You don’t have to print it”: não precisa imprimir, mas pode.
+N Os sinais de trânsito.|A força dos modais.|Placa de parada obrigatória=must;Placa de proibido=mustn’t;Placa de aconselhamento=should;Pista livre=can|A placa tem um sentido só; o modal pode ter mais de um, conforme a frase.
+D Has/have + particípio: passado ligado ao presente.
+D Had + particípio: antes de outro passado.
+D Mustn’t: proibido. Don’t have to: não é necessário.
+D Be + particípio: voz passiva.
+D If + passado simples, would: hipótese.
+R “Had the invoice been issued, the goods would have been released.” As mercadorias foram liberadas?|**Reconheça a forma:** “Had the invoice been issued” é “if the invoice had been issued”.|**Tipo:** condicional irreal no passado.|**Sentido:** a nota não foi emitida.|**Conclusão:** as mercadorias não foram liberadas.
+X Ler “mustn’t” como “não precisa”.|É proibição.
+X Achar que toda frase com “had” indica posse.|“Had” + particípio é o past perfect.
+X Traduzir “should” sempre como “deveria”.|No início da frase, com inversão, equivale a “se”.
+Q Com suas palavras: qual a diferença entre “has worked” e “worked”?
+V O que “might” indica?|Possibilidade, com pouca certeza.
+V Como se faz a passiva?|Verbo be + particípio.
+V “Whose” indica o quê?|Posse: cujo.
+V O que quer dizer “as cheap as”?|Tão barato quanto.
+F CONC: Estruturas gramaticais em contexto.
+@ING-03|Ideia principal: o que o texto quer dizer|Separar o tema, a tese e os detalhes|Qual o melhor título?
+O Identificar a ideia principal de um texto e distinguir as ideias secundárias que a sustentam.
+S Um texto fala de um cachorro farejador, cita o preço de máquinas e conta onze apreensões. Qual é o assunto: cães, máquinas ou apreensões?
+Z **Tema** é o assunto. **Ideia principal** é o que o autor diz sobre ele. **Ideias secundárias** são exemplos, números e explicações.
+Z Teste: se você apagar uma frase e o texto continuar com o mesmo recado, ela era secundária.
+Z No exemplo, tudo gira em torno do trabalho da cadela; preço e número só apoiam.
+M **Onde procurar:** primeira frase, última frase e a virada depois de “but”, “yet” e “however”. É ali que o autor costuma se posicionar.
+M **Palavra repetida** (ou seus sinônimos) mostra o tema.
+M **Função do texto:** informar, explicar, criticar, convencer, anunciar. Pergunta com “purpose” pede isso.
+M **Título ideal** cobre o texto inteiro: nem estreito (só um parágrafo) nem largo (assunto que o texto não trata).
+M **Parágrafo** também tem ideia central: em geral a primeira frase, que os exemplos detalham.
+P Elimine primeiro a alternativa verdadeira, porém pequena: ela aparece no texto, mas é detalhe.
+P Elimine a que exagera com always, never, all, only, se o texto não for tão longe.
+P Pergunta “the text is mainly about” quer o assunto; “the author argues that” quer a opinião.
+A É como contar um filme em uma frase para um amigo. Você não começa pela cor do carro; diz o que acontece.
+E Texto sobre anistia de tributos com ganho agora e perda depois: a ideia principal está na perda, anunciada por “yet”.
+E E-mail interno que muda a forma de pedir reembolso: o propósito é avisar um novo procedimento.
+N Uma árvore.|A organização das ideias.|Tronco=Ideia principal;Galhos=Ideias secundárias;Folhas=Exemplos e números|Nem todo texto tem o tronco no começo; às vezes a tese só aparece no fim.
+D Main idea: ideia principal.
+D Supporting details: ideias que sustentam.
+D Purpose: finalidade do texto.
+D Mainly about: assunto central.
+D Best title: o que cobre o texto inteiro.
+R “Tolls are unpopular. Still, cities that adopted them saw traffic fall by a fifth.” Qual é a ideia principal?|**Primeira frase:** pedágios são malvistos.|**Virada:** “still” (mesmo assim) anuncia o ponto do autor.|**Dado:** o trânsito caiu um quinto.|**Conclusão:** embora impopulares, os pedágios funcionam.
+X Marcar um detalhe verdadeiro.|A resposta precisa cobrir o texto inteiro.
+X Marcar uma ideia maior que o texto.|Se o texto fala de um porto, não vale “o comércio mundial”.
+X Ignorar o “but”.|A tese costuma vir depois da virada.
+Q Com suas palavras: como você saberia se uma frase é detalhe ou ideia principal?
+V O que perguntar para achar a ideia principal?|O que o autor diz sobre o assunto, no texto inteiro.
+V Quais palavras anunciam a virada?|But, yet, however, still.
+V Qual o defeito do título estreito?|Cobre só uma parte do texto.
+F CONC: Compreensão global de textos.
+@ING-04|O que está escrito e o que se conclui|Informação explícita, implícita e inferência|Está no texto ou na minha cabeça?
+O Localizar informações explícitas e fazer inferências que o texto autoriza.
+S “Only two of the ten boxes were still sealed when the officers arrived.” Alguém mexeu nas caixas? O texto diz isso?
+Z **Explícito** é o que está escrito, com essas ou outras palavras. **Implícito** é o que não está escrito, mas o texto garante.
+Z **Inferir** é tirar uma conclusão com prova no texto. **Adivinhar** é concluir com o que você já pensa sobre o assunto.
+Z No exemplo: se só duas estavam lacradas, oito tinham sido abertas. Isso é inferência. Quem abriu, o texto não diz.
+M **Perguntas de explícito:** “according to the text”, “the text states”. Volte ao trecho e compare palavra por palavra.
+M **Perguntas de implícito:** “it can be inferred”, “the text implies”, “suggests”. A resposta não estará copiada.
+M **Pistas de implícito:** still (ainda), already (já), only (só), even (até), again (de novo), no longer (não mais). “They stopped smuggling” implica que antes contrabandeavam.
+M **Tom:** aspas de ironia, exageros e perguntas retóricas mostram a posição do autor.
+M **Paráfrase:** a alternativa certa costuma dizer o mesmo com outras palavras; a errada copia palavras do texto e muda a relação entre elas.
+P Desconfie da alternativa que é verdade no mundo, mas não está apoiada no texto.
+P A inferência certa costuma ser modesta. “May”, “some” e “likely” são mais seguros que “always”.
+P “Hardly”, “seldom” e “barely” têm sentido negativo, mesmo sem “not”.
+A Pense num detetive: ele só acusa com prova. Pegada na lama autoriza dizer que alguém passou; não autoriza dizer o nome.
+E “Even small shops now issue electronic invoices”: “even” implica que não se esperava isso das pequenas.
+E “He no longer works at the port”: ele trabalhava antes.
+N Uma radiografia.|Ler o implícito.|A pele=O que está escrito;Os ossos=O que o texto garante sem dizer;O palpite de quem não é médico=Opinião sem prova no texto|O osso está sempre lá; já o implícito depende de como a frase foi escrita.
+D According to: informação explícita.
+D Infer, imply, suggest: informação implícita.
+D Still, already, no longer: pistas de tempo escondido.
+D Hardly, barely, seldom: ideia negativa.
+D Likely, unlikely: provável, improvável.
+R “Importers with clean records rarely wait.” O que se infere sobre os outros?|**Explícito:** quem tem bom histórico quase não espera.|**Contraste implícito:** a frase separa um grupo.|**Limite:** não diz quanto tempo os outros esperam.|**Conclusão:** quem tem histórico ruim tende a esperar mais.
+X Usar conhecimento próprio.|Só vale o que o texto permite.
+X Marcar a que repete palavras do texto.|Confira se a relação entre elas é a mesma.
+X Ler “hardly” como “duramente”.|É “quase não”.
+Q Com suas palavras: qual a diferença entre inferir e adivinhar?
+V O que “no longer” permite concluir?|Que antes era assim.
+V Como a banca pergunta o implícito?|Com infer, imply ou suggest.
+V O que “rarely” quer dizer?|Raramente.
+F CONC: Informações explícitas, implícitas e inferência.
+@ING-05|Como as ideias se ligam|Conectivos, referência e comparação entre textos|A quem “it” se refere?
+O Reconhecer a relação entre partes de um texto e entre dois textos, usando conectivos e palavras de referência.
+S Dois textos falam do mesmo imposto. Um traz dados a favor; o outro diz que ele pesa nos pobres. Eles discordam dos dados ou do valor da medida?
+Z **Conectivos** são placas: mostram se a próxima ideia soma, opõe, explica ou conclui.
+Z **Palavras de referência** (it, they, this, such, those, which) evitam repetição. Para saber a que se referem, volte ao termo anterior que combina em número e sentido.
+Z Entre dois textos, pergunte: falam do mesmo tema? Concordam? Um completa, critica ou exemplifica o outro?
+M **Oposição:** but, however, yet, nevertheless, on the other hand, whereas, while.
+M **Concessão:** although, though, even though, despite, in spite of. “Despite” pede nome; “although” pede oração.
+M **Causa e efeito:** because, since, as, due to; therefore, thus, hence, so, as a result.
+M **Soma e exemplo:** moreover, furthermore, besides, in addition; for instance, such as.
+M **Condição e finalidade:** unless (a menos que), provided that (desde que), as long as (contanto que); in order to, so that.
+M **“Since” e “while” têm dois sentidos:** since é “desde” ou “já que”; while é “enquanto” ou “ao passo que”.
+M **“The former... the latter”:** o primeiro e o último dos dois citados.
+P Troca de conectivo só vale dentro da mesma família. However não troca por therefore.
+P Em pergunta de referência, coloque o termo escolhido no lugar do pronome e releia.
+P Em dois textos, a banca separa **opor-se** de **tratar de outro aspecto**. Não chame de contradição o que é complemento.
+A Conectivos são como setas na estrada: siga em frente (and), retorno (but), saída (so), desvio com condição (unless).
+E “Unless you pay by Friday, the discount is lost”: a menos que pague até sexta, perde o desconto.
+E “Brazil and Chile signed; the latter ratified first”: quem ratificou primeiro foi o Chile.
+N Uma conversa entre dois amigos.|A relação entre dois textos.|Concordar e somar=Complemento;Discordar com motivo=Oposição;Contar um caso parecido=Exemplo;Avisar um problema=Ressalva|Amigos respondem um ao outro; os textos da prova podem nem saber um do outro.
+D However, yet, nevertheless: oposição.
+D Although, despite: concessão.
+D Therefore, thus, hence: conclusão.
+D Unless: a menos que.
+D The former e the latter: o primeiro e o último citados.
+R “Audits cost money, but they pay for themselves.” A que se refere “they” e qual a relação?|**Candidatos no plural:** audits.|**Teste:** “audits pay for themselves” faz sentido.|**Conectivo:** “but” opõe custo e retorno.|**Conclusão:** “they” são as auditorias, e a relação é de oposição.
+X Ligar o pronome ao termo mais próximo sem testar.|Confira número e sentido.
+X Ler “since” sempre como “desde”.|Pode ser “já que”.
+X Usar “despite” como “apesar de que” com oração.|Despite pede nome ou -ing.
+Q Com suas palavras: como você decide se dois textos se opõem ou se completam?
+V O que “unless” significa?|A menos que.
+V Qual a diferença entre although e despite?|Although pede oração; despite, nome ou -ing.
+V O que “hence” introduz?|Conclusão ou consequência.
+F CONC: Coesão, conectivos e relações entre textos.

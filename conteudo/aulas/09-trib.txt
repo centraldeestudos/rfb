@@ -1,0 +1,278 @@
+@TRIB-10|Responsabilidade tributária|Quando outra pessoa paga|Comprei a loja e a dívida veio junto
+O Decidir quem responde na sucessão, na atuação de terceiros e nas infrações.
+S Você comprou uma padaria em funcionamento e continuou o negócio. O antigo dono devia tributos. A conta é sua?
+Z Pode ser. **Contribuinte** tem relação direta com o fato gerador. **Responsável** é quem a lei escolhe para pagar no lugar ou junto.
+Z Na compra do estabelecimento, depende do que o vendedor fez depois. Se parou, você responde **integralmente**. Se voltou a atuar em até seis meses, responde **depois** dele.
+M **Imóvel (art. 130):** o comprador assume, salvo prova de quitação no título. Em leilão, a dívida recai sobre o **preço**; edital não pode mudar isso (STJ, Tema 1.134).
+M **Bens móveis (131):** adquirente e remitente. **Herança:** sucessor até o quinhão; espólio até a abertura da sucessão.
+M **Empresas (132):** a que resulta de fusão, incorporação ou transformação responde. A cisão segue a mesma lógica, segundo o STJ.
+M **Compra em falência ou recuperação (133, § 1º):** sem sucessão, salvo parente, sócio ou agente do devedor.
+M **Terceiros (134):** pais, tutores, administradores, tabeliães, sócios em liquidação de pessoas: só se impossível cobrar do contribuinte e por ato seu. Multa: só a de mora.
+M **Pessoal (135):** ato com **excesso de poderes ou infração** de lei, contrato ou estatuto. Só não pagar não basta (Súmula 430 do STJ).
+M **Dissolução irregular** presumida: fechou sem avisar (Súmula 435).
+M **Infrações (136):** independe da intenção, salvo lei em contrário.
+M **Denúncia espontânea (138):** antes de fiscalização, com pagamento e juros. Desde a **LC nº 236/2026**, exclui também a multa de mora.
+M **Substituição:** para trás (diferimento) e para a frente, com devolução se o fato não ocorrer ou ocorrer a menor.
+P “Responde integralmente” x “subsidiariamente”: olhe se o alienante continuou ou voltou em seis meses.
+P Denúncia espontânea não alcança obrigação acessória autônoma (STJ).
+A Comprar carro com multa: a dívida acompanha o bem, a menos que haja recibo de quitação.
+E Sócio que nunca administrou: não responde pelo art. 135.
+E Arrematante de imóvel com IPTU antigo: recebe livre, a dívida sai do preço.
+N Um carro usado.|Sucessão.|Multa antiga=Tributo anterior;Recibo de quitação=Certidão;Leilão=Dívida paga pelo preço|No carro só há uma dívida; na empresa, todas até a data.
+D Art. 130: imóvel. Leilão: sobre o preço.
+D Art. 133: seis meses.
+D Art. 135: ato irregular.
+D Súmulas 430 e 435 do STJ.
+D Art. 138: exclui também a multa de mora (LC 236/2026).
+R Beta comprou loja de Alfa, que quatro meses depois abriu outro comércio. Como Beta responde?|**Beta continuou?** Sim.|**Alfa voltou em até seis meses?** Sim.|**Regra:** art. 133, II.|**Conclusão:** subsidiariamente.
+X Cobrar do sócio pelo simples não pagamento.|É preciso ato irregular.
+X Transferir a dívida ao arrematante.|Vai para o preço.
+X Dizer que toda responsabilidade é solidária.|Pode ser subsidiária, pessoal ou solidária.
+Q Com suas palavras: qual a diferença entre contribuinte e responsável?
+V O que presume a dissolução irregular?|Fechar sem comunicar o endereço fiscal.
+V Até onde responde o herdeiro?|Até o quinhão recebido.
+V O que exige a denúncia espontânea?|Confissão antes da fiscalização, com tributo e juros.
+F CTN: Arts. 128 a 138.
+F STF: STJ, Súmulas 430 e 435 e Tema 1.134.
+@TRIB-11|Crédito tributário e lançamento|Transformar o fato em cobrança|A lei mudou depois
+O Escolher a lei aplicável, classificar o lançamento e contar a decadência.
+S O fato ocorreu em 2024 com alíquota de 10%. Em 2025, ela caiu para 5%. O fisco lança em 2026. Qual usa?
+Z **10%.** O lançamento usa a lei **da data do fato gerador**, mesmo que já mudada.
+Z A obrigação nasce com o fato gerador; o **crédito** se constitui pelo **lançamento**, ato privativo da autoridade, vinculado e obrigatório.
+M **Lei nova de procedimento** (mais poderes de fiscalizar) vale na hora. **Multa menor** retroage se o caso não estiver definitivamente julgado.
+M **De ofício:** o fisco faz (IPTU, IPVA, autos). **Por declaração:** contribuinte informa, fisco calcula. **Por homologação:** contribuinte calcula e paga antes (IR, IBS, CBS, ICMS).
+M **Declaração com débito** já constitui o crédito (Súmula 436 do STJ).
+M **Alterar o lançamento (145):** impugnação, recurso de ofício ou revisão de ofício (149).
+M **Erro de fato** permite rever; **mudança de critério jurídico** só vale para fatos futuros (146).
+M **Arbitramento (148):** se declarações não merecem fé, com direito de contestar.
+M **Decadência:** 5 anos. Regra geral (173, I): do primeiro dia do ano seguinte. Homologação com pagamento, sem dolo: do **fato gerador**, regra que a LC 236/2026 deixou expressa.
+M **Multa de ofício (LC 236/2026):** tetos no art. 113-A e reduções por pagamento e regularidade no art. 142.
+P Sem pagamento, ou com dolo, fraude ou simulação: regra do art. 173, I.
+P Moeda estrangeira: câmbio do dia do fato gerador.
+A A foto do dia: o lançamento revela uma imagem que já aconteceu, com a luz daquele dia.
+E Fiscal deixou de lançar: responde, porque a atividade é vinculada.
+E Carnê de IPTU: ofício.
+N Revelar uma foto.|O lançamento.|Momento do clique=Fato gerador;Revelação=Lançamento;Luz do dia=Lei da época|A foto não muda; o lançamento pode ser revisto nos casos da lei.
+D Art. 142: privativo, vinculado e obrigatório.
+D Art. 144: lei do fato gerador.
+D Art. 146: critério novo só para o futuro.
+D Art. 150: homologação. Art. 173: decadência geral.
+D Decadência: 5 anos antes do lançamento.
+R IPTU de fato gerador em 01/01/2021. Até quando lançar?|**Tipo:** ofício.|**Início:** primeiro dia do exercício seguinte ao que poderia lançar: 01/01/2022.|**Mais 5 anos.**|**Conclusão:** até 31/12/2026.
+X Usar a alíquota da data do lançamento.|Usa-se a do fato gerador.
+X Revisar por mudança de interpretação.|Só para fatos futuros.
+X Dizer que o contribuinte lança.|Ele antecipa o pagamento; o lançamento é do fisco.
+Q Com suas palavras: por que a lei antiga ainda se aplica?
+V Quando a multa menor retroage?|Se o caso não está definitivamente julgado.
+V O que é lançamento por homologação?|O contribuinte paga antes e o fisco confirma.
+V O que a decadência extingue?|O direito de lançar.
+F CTN: Arts. 113-A, 139 a 150 e 173.
+F LC236: Mudanças de 2026.
+@TRIB-12|Suspensão, extinção e exclusão do crédito|Parar, acabar ou nem nascer|Parcelei a dívida
+O Classificar cada causa e contar prazos de prescrição e restituição.
+S Você parcelou a dívida. Ela acabou?
+Z Não. Ficou **suspensa**: o fisco não pode cobrar enquanto você cumpre. Só **extingue** quando termina de pagar.
+Z **Suspender** é pausar. **Extinguir** é acabar. **Excluir** é impedir que se constitua: isenção e anistia.
+M **Suspendem (151):** moratória, depósito **integral** em dinheiro, reclamações e recursos administrativos, liminar em mandado de segurança, liminar ou tutela em outras ações, parcelamento. A LC 236/2026 acrescentou hipóteses ligadas à **arbitragem especial, mediação e transação**, nos termos da lei.
+M **Extinguem (156):** pagamento, compensação, transação, remissão, prescrição e decadência, conversão do depósito em renda, homologação, consignação, decisão administrativa ou judicial definitiva, dação em **imóveis**; e, desde 2026, a sentença arbitral favorável, nos termos do CTN.
+M **Excluem (175):** isenção (tributo) e anistia (infração).
+M **Remissão x anistia:** uma perdoa o crédito; a outra, a penalidade.
+M **Prescrição:** 5 anos da constituição definitiva. **Interrompem (174, § 1º):** despacho do juiz que ordena a citação, **protesto** extrajudicial da dívida ativa ou judicial, ato que constitua em mora, reconhecimento da dívida.
+M **Restituição:** 5 anos do **pagamento**. Negada, ação anulatória em **2 anos**.
+M **Tributo indireto (166):** só restitui a quem provar que suportou o peso ou tiver autorização.
+M **Compensação:** depende de lei; crédito em disputa judicial só após o trânsito em julgado (170-A).
+P Suspender a exigibilidade não dispensa as obrigações acessórias.
+P Mnemônico não salva: **moratória** suspende, **remissão** extingue, **anistia** exclui.
+A Suspender é apertar pausa, extinguir é acabar o filme, excluir é não deixar o filme começar.
+E Depósito de metade do valor: não suspende.
+E Pagou a mais em 15/03/2023: pede até 15/03/2028.
+N Um filme.|As três causas.|Pausa=Suspensão;Fim=Extinção;Sessão cancelada=Exclusão|O filme pausado pode voltar a qualquer hora; a cobrança só volta se a causa acabar.
+D 151: suspende. 156: extingue. 175: exclui.
+D Decadência antes do lançamento; prescrição depois.
+D 168: 5 anos do pagamento.
+D 169: 2 anos.
+D 170-A: trânsito em julgado.
+R Crédito constituído em 10/05/2022; protesto da dívida em 10/05/2026. Quando prescreve?|**Prazo inicial:** até 10/05/2027.|**Protesto:** interrompe, e o prazo recomeça.|**Mais 5 anos** de 10/05/2026.|**Conclusão:** 10/05/2031, sem nova causa.
+X Dizer que parcelamento extingue.|Suspende.
+X Chamar isenção de extinção.|É exclusão.
+X Contar restituição da decisão que mudou a tese.|Conta-se do pagamento.
+Q Com suas palavras: qual a diferença entre isenção e remissão?
+V O que interrompe a prescrição?|Citação ordenada, protesto, constituição em mora e reconhecimento da dívida.
+V O depósito parcial suspende?|Não; precisa ser integral e em dinheiro.
+V Qual o prazo após negar a restituição?|Dois anos.
+F CTN: Arts. 151 a 182.
+F LC236: Arbitragem, mediação e protesto.
+@TRIB-13|Garantias, privilégios e fiscalização|A força do crédito e os limites do fisco|Vendi a casa depois da dívida
+O Aplicar a ordem de preferência, a fraude à execução e as regras de sigilo e certidão.
+S A dívida foi inscrita em janeiro. Em março, o devedor vendeu a única casa que tinha para alugar. A venda vale contra o fisco?
+Z Em regra, não: vender depois da **inscrição em dívida ativa** se presume **fraude**, salvo se ele guardou bens que bastem.
+Z O crédito tributário tem **garantias** (todos os bens respondem) e **privilégios** (recebe antes de outros).
+M **Preferência fora da falência (186):** só perde para créditos trabalhistas e de acidente do trabalho.
+M **Na falência:** antes vêm os extraconcursais, os trabalhistas (até 150 salários mínimos por credor) e os com garantia real até o valor do bem. A **multa** fica perto do fim: só ganha dos subordinados.
+M **Entre União, Estados e Municípios** não há mais ordem de preferência (STF, ADPF 357).
+M **Indisponibilidade (185-A):** citado, não paga nem indica bens e nada se acha: juiz comunica eletronicamente.
+M **Fiscalização:** livros exibidos obrigatoriamente; bancos, tabeliães e outros informam, respeitado o sigilo profissional.
+M **Sigilo fiscal (198):** proíbe revelar situação econômica. **Exceções:** ordem judicial, pedido administrativo com processo aberto, troca entre fiscos. **Pode divulgar:** representação penal, dívida ativa, parcelamento e incentivo a pessoa jurídica.
+M **Dívida ativa:** presunção **relativa** de certeza e liquidez. Erro na certidão corrige-se até a decisão de primeira instância.
+M **Certidões:** negativa (205) e positiva com efeito de negativa (206): não vencido, com penhora ou suspenso.
+P A fraude conta da **inscrição**, e não da citação.
+P Bem absolutamente impenhorável fica de fora.
+A É a fila do banco: o crédito tributário tem senha preferencial, mas gestantes e idosos (trabalhistas) passam antes.
+E Dívida parcelada: certidão positiva com efeito de negativa.
+E Servidor publica lista da dívida ativa: permitido.
+N Fila do banco.|Preferência.|Senha preferencial=Crédito tributário;Quem passa antes=Trabalhista;Última cadeira=Multa na falência|Na fila todos são atendidos; na falência, o dinheiro acaba.
+D 185: fraude após a inscrição.
+D 186: abaixo dos trabalhistas.
+D Falência: multa quase no fim.
+D 198: sigilo e exceções.
+D 206: vale como negativa.
+R Falência com R$ 300 mil para trabalhista de 200 mil, tributo de 80 mil e multa tributária de 50 mil. Quem recebe?|**Trabalhista (dentro do limite):** 200.|**Tributo:** 80.|**Sobra:** 20.|**Conclusão:** 20 mil para créditos seguintes, na ordem da lei, até chegar à multa.
+X Contar a fraude da citação.|Conta-se da inscrição.
+X Dizer que divulgar dívida ativa viola o sigilo.|O CTN permite.
+X Pôr a União antes dos Estados.|Essa ordem caiu.
+Q Com suas palavras: por que o trabalhador recebe antes do fisco?
+V Quando cabe certidão com efeito de negativa?|Crédito não vencido, garantido por penhora ou suspenso.
+V O que quebra a presunção da dívida ativa?|Prova inequívoca.
+V A multa tributária tem preferência na falência?|Só sobre os subordinados.
+F CTN: Arts. 183 a 208.
+F L11101: Arts. 83 e 84.
+F STF: ADPF 357.
+@TRIB-14|Código de Defesa do Contribuinte|LC nº 225/2026|Quem é devedor contumaz?
+O Listar direitos do contribuinte e aplicar o conceito de devedor contumaz.
+S Uma empresa atrasou um mês por queda nas vendas. Outra nunca paga e abre firma nova a cada ano. A lei trata as duas igual?
+Z Não. A LC 225/2026 protege o bom pagador e aperta o **devedor contumaz**, aquele de inadimplência **substancial, reiterada e injustificada**.
+Z Ela vale para União, Estados, Distrito Federal e Municípios como **normas gerais** da relação entre fisco e contribuinte.
+M **Direitos:** tratamento respeitoso, informação clara, acesso ao processo, decisão fundamentada, recorrer **ao menos uma vez**, não repetir documento já entregue, provar.
+M **Deveres:** declarar com boa-fé, guardar documentos, pagar em dia, cooperar.
+M **Fisco:** facilitar o cumprimento, reduzir litígio, presumir boa-fé, atuar conforme o risco.
+M **Contumaz federal, substancial:** ao menos **R$ 15 milhões** e mais de **100% do patrimônio conhecido**. **Reiterada:** quatro períodos seguidos ou seis alternados em doze meses. **Injustificada:** sem motivo objetivo.
+M **Procedimento:** notificação e **30 dias** para regularizar ou se defender, com efeito suspensivo em regra.
+M **Consequências:** perder benefícios fiscais, não licitar, não pedir recuperação judicial, ficar em cadastro, entre outras.
+M **Não contam:** créditos suspensos, em discussão séria ou com garantia, nos termos da lei.
+M **Programas federais:** **Confia**, **Sintonia** e **OEA**.
+P Um só requisito não basta: são os três.
+P Devedor eventual não é contumaz.
+A A escola separa o aluno que faltou por gripe do que nunca aparece; só o segundo é chamado à direção.
+E Fisco pede de novo o contrato social já entregue: a empresa pode se recusar.
+E Dívida parcelada: não entra na conta.
+N Faltas na escola.|Contumácia.|Faltar por gripe=Atraso justificado;Muitas faltas seguidas=Reiterada;Nunca aparecer=Contumaz;Ouvir antes de punir=Defesa em 30 dias|Na escola a pena é nota; aqui, atinge o negócio.
+D R$ 15 milhões e mais de 100% do patrimônio.
+D Quatro seguidos ou seis alternados em doze meses.
+D 30 dias para defesa.
+D Substancial + reiterada + injustificada.
+D Confia, Sintonia e OEA.
+R Dívida irregular de R$ 20 milhões, patrimônio de R$ 30 milhões, cinco períodos seguidos. É contumaz federal?|**R$ 15 milhões:** superou.|**Mais de 100% do patrimônio:** 20 < 30, não.|**Substancial:** falta uma condição.|**Conclusão:** não.
+X Declarar contumaz sem notificar.|Há prazo de defesa.
+X Somar crédito suspenso.|Ele fica fora.
+X Limitar a lei à União.|São normas gerais para todos.
+Q Com suas palavras: por que separar o devedor eventual do contumaz?
+V O que o Confia exige?|Governança tributária e relação cooperativa.
+V Cite uma consequência da contumácia.|Não poder participar de licitação.
+V O que faz a empresa com pedido repetido de documento?|Pode se eximir de entregar.
+F LC225: Arts. 2º a 21.
+@TRIB-15|Processo Administrativo Fiscal|Decreto nº 70.235/1972 com as regras de 2026|Recebi um auto de infração
+O Percorrer o processo do auto à decisão final e contar prazos em dias úteis.
+S Você recebeu um auto de infração em 15 de dezembro. O prazo corre no Natal?
+Z Não. De **20 de dezembro a 20 de janeiro** os prazos ficam **suspensos**. E agora se contam em **dias úteis**.
+Z Defesa em primeira instância: **impugnação**, em **20 dias úteis**. É ela que abre a fase de litígio.
+M **Caminho:** auto de infração ou notificação → impugnação → Delegacia de Julgamento (DRJ) → **recurso voluntário** ao Carf, 20 dias úteis → recurso especial à Câmara Superior, se houver divergência.
+M **Recurso de ofício:** a própria DRJ recorre quando cancela valor acima do limite.
+M **Início do procedimento:** ato escrito, apreensão ou início do despacho aduaneiro. Exclui a **espontaneidade**, por 60 dias, prorrogáveis.
+M **Auto:** qualificação, local, data e hora, fato, norma e penalidade, exigência, assinatura e matrícula.
+M **Intimação:** pessoal, postal ou eletrônica, sem ordem entre elas; edital se frustradas. Eletrônica: **15 dias** da entrega na caixa, ou a data da consulta, se antes.
+M **Prova documental** junto com a impugnação, salvo força maior, fato novo ou contraponto.
+M **Nulidade:** autoridade incompetente ou cerceamento de defesa. Outros defeitos se corrigem.
+M **Carf não afasta lei por inconstitucionalidade**, salvo decisão definitiva do STF e casos previstos.
+M **Empate:** voto de qualidade da Fazenda; se decidir contra o contribuinte, **caem as multas** e a representação penal.
+M **Consulta:** protege da autuação sobre o tema, se feita antes; instância única.
+P Impugnação e recurso **suspendem** a exigibilidade.
+P Ação judicial sobre o mesmo tema importa renúncia à via administrativa.
+A Multa de condomínio: você contesta ao síndico, depois à assembleia; enquanto isso, não paga.
+E Falta de assinatura do fiscal: defeito a examinar; incompetência: nulidade.
+E Fisco perdeu no Carf de forma definitiva: não vai ao Judiciário, em regra.
+N Multa de condomínio.|O processo fiscal.|Síndico=DRJ;Assembleia=Carf;Recesso de fim de ano=Suspensão de prazo|No condomínio decide o vizinho; no Carf, metade dos julgadores vem dos contribuintes.
+D Impugnação e recurso voluntário: 20 dias úteis.
+D Recesso: 20/12 a 20/01.
+D Intimação eletrônica: 15 dias.
+D Nulidade: incompetência e cerceamento.
+D Qualidade contra o contribuinte: sem multa.
+R Ciência em 15/12, terça-feira. Quantos dias úteis correm antes do recesso?|**Início:** primeiro dia útil seguinte, 16/12.|**Contam:** 16, 17 e 18.|**19/12:** sábado; em 20/12 suspende.|**Conclusão:** três dias; os outros 17 contam após 20/01.
+X Usar 30 dias corridos.|Hoje são 20 dias úteis.
+X Pedir ao Carf que anule lei inconstitucional.|Ele não pode, em regra.
+X Dizer que intimação eletrônica depende de leitura.|Vale após 15 dias.
+Q Com suas palavras: por que a impugnação é tão importante?
+V O que instaura a fase litigiosa?|A impugnação.
+V O que ocorre com a multa no voto de qualidade?|É excluída, se a decisão for contra o contribuinte.
+V Quando o auto é nulo?|Autoridade incompetente ou defesa cerceada.
+F D70235: Arts. 5º a 26-A, 33 a 37 e 46 a 59.
+@TRIB-16|Crimes tributários, cautelar fiscal e falência|Quando a dívida vira crime|Dever não é crime
+O Separar inadimplência de crime e aplicar a cautelar fiscal e as regras da falência.
+S Uma empresa declarou o imposto certo e não pagou. Outra escondeu vendas. Quem cometeu crime?
+Z Em regra, só a segunda. **Dever tributo declarado não é crime**; fraudar para não pagar, sim.
+Z A Lei 8.137/1990 tem crimes do **particular** (arts. 1º e 2º) e do **funcionário** (art. 3º).
+M **Art. 1º (material):** suprimir ou reduzir tributo por omissão, fraude, nota falsa. Reclusão de 2 a 5 anos e multa. Exige **lançamento definitivo** nos incisos I a IV (Súmula Vinculante 24).
+M **Art. 2º (formal):** declaração falsa, **não recolher tributo descontado ou cobrado de terceiro**, entre outros. Detenção de 6 meses a 2 anos e multa.
+M **ICMS próprio declarado:** crime se houver **contumácia e dolo de apropriação** (STF, RHC 163.334).
+M **Art. 3º:** extraviar documento, exigir ou aceitar vantagem para não lançar, patrocinar interesse privado.
+M **Pagamento integral** extingue a punibilidade; **parcelamento** antes do recebimento da denúncia a suspende.
+M **Representação fiscal** para o Ministério Público: depois da decisão administrativa final.
+M **Medida cautelar fiscal (Lei 8.397/1992):** torna bens **indisponíveis**. Casos: esconder bens, dívida acima de **30% do patrimônio**, entre outros. Ajuizar a execução em **60 dias** da decisão administrativa final, se preparatória.
+M **Falência:** o crédito tributário não se sujeita à habilitação comum; tributo de fato gerador posterior é extraconcursal; multa perto do fim da ordem.
+M **Lei 4.729/1965 (sonegação):** em grande parte absorvida pela Lei 8.137.
+P Art. 1º depende de resultado; art. 2º, não.
+P Exigir vantagem para não lançar: art. 3º, e não concussão comum.
+A Esquecer de devolver o livro é atraso; arrancar a etiqueta para ficar com ele é fraude.
+E Empresa retém IR do empregado e não repassa: art. 2º, II.
+E Devedor transfere imóveis a parente: cautelar fiscal.
+N Livro da biblioteca.|Dívida e crime.|Atrasar=Inadimplência;Arrancar a etiqueta=Fraude;Ficar com o livro do colega=Apropriação|A biblioteca só cobra multa; o Estado pode processar.
+D Art. 1º: reclusão de 2 a 5 anos.
+D Art. 2º: detenção de 6 meses a 2 anos.
+D Art. 3º: funcionário.
+D SV 24: lançamento definitivo.
+D Cautelar: 30% do patrimônio e 60 dias.
+R Fisco apurou venda sem nota; o recurso ainda corre no Carf. Já cabe denúncia pelo art. 1º?|**Crime:** material.|**Exigência:** lançamento definitivo.|**Situação:** recurso pendente.|**Conclusão:** ainda não.
+X Chamar todo atraso de crime.|É preciso fraude ou apropriação.
+X Exigir lançamento definitivo no art. 2º.|A súmula trata do art. 1º, I a IV.
+X Dizer que a cautelar vende os bens.|Só os torna indisponíveis.
+Q Com suas palavras: por que esperar o fim do processo administrativo?
+V O que faz o pagamento integral?|Extingue a punibilidade.
+V O que é crime formal?|O que se consuma sem o resultado.
+V Qual o efeito da cautelar fiscal?|Indisponibilidade dos bens até o valor da dívida.
+F L8137: Arts. 1º a 3º.
+F L8397: Arts. 1º a 4º, 11 e 12.
+F STF: Súmula Vinculante 24 e RHC 163.334.
+@TRIB-17|Planejamento tributário|Pagar menos dentro da lei|O casamento que durou uma semana
+O Diferenciar elisão, evasão e elusão e aplicar o art. 116 do CTN.
+S Dois estranhos abrem empresa hoje, um entra com imóvel e o outro com dinheiro. Amanhã fecham: o imóvel fica com quem pôs o dinheiro. É sociedade?
+Z Só no papel. Queriam **comprar e vender** sem pagar ITBI. É **simulação**.
+Z **Elisão:** caminho lícito, antes do fato gerador. **Evasão:** esconder ou fraudar, em geral depois. **Elusão:** forma lícita na aparência, artificial na substância.
+M **Exemplo de elisão:** escolher lucro presumido, usar incentivo previsto, reorganizar com motivo real.
+M **Art. 116, parágrafo único:** a autoridade pode desconsiderar ato praticado para **dissimular** o fato gerador, conforme procedimento de lei ordinária.
+M **STF, ADI 2.446:** a norma é válida e **não** proíbe o planejamento lícito.
+M **Simulação (149, VII):** permite revisão de ofício.
+M **Abuso de forma, abuso de direito, fraude à lei, falta de propósito negocial:** critérios usados em julgamentos, com debate.
+M **Substância sobre a forma:** o que ocorreu de verdade pesa mais que o nome dado.
+M **Limite do intérprete:** analogia não cria tributo (108, § 1º); isenção se interpreta literalmente (111).
+M **Interpretação econômica:** não pode ampliar a cobrança sem lei.
+M **Consequência da evasão:** tributo, juros, multa qualificada e, se for o caso, crime.
+P Momento ajuda, mas não basta: ato anterior ao fato também pode ser simulado.
+P Economizar tributo, por si, não é ilícito.
+A Pegar rua sem pedágio é escolha; cobrir a placa para passar é fraude; dizer que é ambulância sem ser é simulação.
+E Vender sem nota: evasão.
+E Dividir empresa em cinco de fachada para ficar no Simples: abuso ou simulação.
+N O pedágio.|O planejamento.|Rua alternativa=Elisão;Placa coberta=Evasão;Sirene falsa=Simulação|A rua é livre; no tributo, a fronteira às vezes só se define no julgamento.
+D Elisão: lícita. Evasão: ilícita.
+D Art. 116, parágrafo único: dissimulação.
+D ADI 2.446: norma válida.
+D Art. 108, § 1º: analogia não cria tributo.
+D Art. 149, VII: dolo, fraude ou simulação.
+R Empresa muda a sede para outro Município com imposto menor, com equipe e operação reais. Pode?|**Momento:** antes dos fatos geradores.|**Forma:** lícita.|**Substância:** mudança verdadeira.|**Conclusão:** elisão. Se fosse só uma placa em sala vazia, seria simulação.
+X Chamar toda economia de evasão.|A elisão é permitida.
+X Dizer que o art. 116 proíbe planejar.|O STF disse o contrário.
+X Cobrar tributo por semelhança econômica.|É preciso lei.
+Q Com suas palavras: como saber se um negócio é real ou só aparência?
+V O que é elusão?|Uso artificial de forma lícita para fugir do tributo.
+V O que é propósito negocial?|Motivo econômico além de pagar menos.
+V O que o fisco faz na simulação?|Revê o lançamento e aplica multa.
+F CTN: Arts. 108, 111, 116 e 149.
+F STF: ADI 2.446.

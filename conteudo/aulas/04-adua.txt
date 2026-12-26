@@ -1,0 +1,446 @@
+@ADUA-01|Território aduaneiro, portos e recintos|Onde a aduana manda e por onde a carga entra|O galpão no meio do Estado
+O Distinguir zona primária e secundária, alfandegamento e recintos, e explicar a precedência da autoridade aduaneira.
+S Um galpão em Goiás, longe de qualquer porto, guarda mercadoria importada. A aduana tem poder ali?
+Z O **território aduaneiro** é todo o território nacional. A aduana atua no país inteiro, e não só na fronteira.
+Z **Zona primária** é onde a carga chega: porto, aeroporto e ponto de fronteira alfandegados. **Zona secundária** é todo o resto, inclusive águas territoriais e espaço aéreo.
+Z O galpão de Goiás está na zona secundária e também pode ser fiscalizado.
+M **Alfandegar** é autorizar o local a receber veículos, mercadorias e viajantes do exterior. Entrada e saída só podem ocorrer por local alfandegado, com exceções do regulamento.
+M **Recinto alfandegado** pode ficar nas duas zonas. O **porto seco** é recinto de uso público, em geral no interior, para movimentar, guardar e despachar carga.
+M **Zona de vigilância aduaneira:** faixa demarcada pelo Ministro da Fazenda na orla ou na fronteira, com exigências especiais. Atravessou parte do Município, vale para o Município todo.
+M **Precedência:** na zona primária, a autoridade aduaneira vem antes das demais, que devem ajudar quando requisitadas.
+M **Poderes do fiscal:** entrar em veículos e locais com mercadoria, exigir papéis e livros e pedir força pública.
+M **Quem administra o recinto** mantém as condições exigidas (segurança, câmeras, balança), sob pena de sanção.
+P “Porto” não basta: precisa ser **alfandegado**.
+P Zona secundária não é “fora do controle”; é a parte restante do território.
+A Pense num prédio: a portaria é a zona primária, os corredores e apartamentos são a zona secundária. O porteiro manda na portaria, mas a administração alcança o prédio todo.
+E Área terrestre de aeroporto alfandegado: zona primária.
+E Porto seco em cidade do interior: recinto alfandegado na zona secundária.
+N Um prédio.|As zonas aduaneiras.|Portaria=Zona primária;Resto do prédio=Zona secundária;Portaria autorizada a receber encomendas=Alfandegamento|No prédio só moram pessoas; na aduana, o controle recai sobre carga, veículo e viajante.
+D Território aduaneiro: todo o território nacional.
+D Zona primária: porto, aeroporto e fronteira alfandegados.
+D Zona secundária: o restante, com águas territoriais e espaço aéreo.
+D Porto seco: recinto alfandegado de uso público.
+D Precedência da aduana: na zona primária.
+R Um caminhão traz carga estrangeira para um porto ainda não alfandegado. Pode?|**Regra:** entrada só por local alfandegado.|**Situação:** o porto não tem o ato de alfandegamento.|**Exceção:** depende de previsão no regulamento, como carga transportada por linha própria ou autorização especial.|**Conclusão:** em regra, não pode.
+X Limitar o território aduaneiro à fronteira.|É todo o território nacional.
+X Dizer que recinto alfandegado só existe em porto.|Pode estar na zona primária ou na secundária.
+X Demarcar a vigilância só em parte do Município.|Alcança o Município todo.
+Q Com suas palavras: o que muda em um porto depois do alfandegamento?
+V O que é zona secundária?|Todo o território que não é zona primária.
+V Quem tem precedência na zona primária?|A autoridade aduaneira.
+V O que é porto seco?|Recinto alfandegado de uso público para carga sob controle aduaneiro.
+F D6759: Arts. 2º a 25.
+@ADUA-02|Controle de veículos, carga e manifesto|Do navio ao armazém, tudo precisa bater|Faltou um volume
+O Descrever o controle de veículos e cargas e dizer o que acontece quando a carga não bate ou fica abandonada.
+S O navio declarou 100 caixas; desceram 98. Quem percebe a falta e como?
+Z O controle do veículo começa quando ele **entra** no território aduaneiro e só termina quando **sai**.
+Z A carga vem descrita em dois papéis: o **conhecimento de carga**, de cada remessa, e o **manifesto**, que reúne tudo o que o veículo traz.
+Z A **conferência final do manifesto** compara o que foi declarado com o que desceu. É ali que se nota a falta das duas caixas.
+M **Se manifesto e conhecimento divergem**, vale o conhecimento. A correção do manifesto se faz por ele.
+M **Falta** pode ser extravio; **sobra** é acréscimo. As duas têm consequência para quem transportou ou guardou.
+M **Provisões de bordo** (alimentos, peças) têm lista própria e devem ser compatíveis com a viagem. O excesso pode ser perdido.
+M **O veículo responde** pelos débitos ligados às suas operações e pode ser impedido de sair até pagar ou garantir.
+M **Aproximação de embarcações** é proibida sem autorização; socorro e casos previstos são exceção.
+M **Abandono:** 90 dias da descarga na zona primária sem iniciar o despacho; 45 dias após esgotar o prazo em recinto da zona secundária; 45 dias da chegada, para bagagem.
+P Entrada por local não alfandegado é possível em caso justificado, com autorização do titular da unidade.
+P Veículo militar só escapa do controle se **não** levar mercadoria comercial.
+P Abandono não é só “esquecer”: é não iniciar o despacho no prazo.
+A É como uma mudança: a lista de cada caixa é o conhecimento; a lista do caminhão é o manifesto; a contagem na porta da casa nova é a conferência final.
+E Ônibus internacional desviado por ponte interditada: entra com autorização.
+E Mala do viajante esquecida 45 dias na aduana: abandonada.
+N Uma mudança.|Controle de carga.|Etiqueta da caixa=Conhecimento de carga;Lista do caminhão=Manifesto;Contagem na chegada=Conferência final|Na mudança, uma caixa a mais é sorte; na aduana, é infração.
+D Controle do veículo: do ingresso à saída.
+D Divergência: prevalece o conhecimento de carga.
+D Abandono na zona primária: 90 dias da descarga.
+D Bagagem: 45 dias da chegada.
+D Conferência final: manifesto x descarga.
+R Mercadoria descarregada em 1º de março, na zona primária, sem despacho. Quando fica abandonada?|**Prazo:** 90 dias da descarga.|**Contagem:** fora o dia 1º, são 30 dias em março, 30 em abril e 30 em maio.|**Fim:** 30 de maio.|**Conclusão:** depois de 30 de maio, considera-se abandonada.
+X Usar 45 dias para carga na zona primária.|São 90 dias da descarga.
+X Preferir o manifesto ao conhecimento.|O conhecimento prevalece.
+X Encerrar o controle na chegada ao porto.|Vai até a saída do veículo.
+Q Com suas palavras: para que serve a conferência final do manifesto?
+V O que é manifesto?|A relação de toda a carga do veículo.
+V Quando a bagagem é abandonada?|Após 45 dias da chegada sem início do despacho.
+V O veículo pode ficar retido por dívida?|Sim, até pagar ou garantir.
+F D6759: Arts. 26 a 68 e 642.
+@ADUA-03|Despacho de importação e de exportação|Da declaração à liberação da mercadoria|Canal vermelho
+O Ordenar as fases do despacho e diferenciar conferência, desembaraço e revisão aduaneira.
+S Chegou um contêiner. O importador registrou a declaração e o sistema escolheu o canal vermelho. O que acontece até a carga sair?
+Z **Despacho de importação** é o caminho que confere se o declarado é verdadeiro. Ele começa no **registro da declaração**.
+Z A carga cai num **canal**: verde (liberação automática), amarelo (documentos), vermelho (documentos e mercadoria), cinza (também o valor, por suspeita de fraude).
+Z Terminada a conferência, vem o **desembaraço**, que libera a mercadoria.
+M **Prazo para iniciar:** 90 dias da descarga na zona primária; 45 dias após esgotar o prazo em recinto da zona secundária; 90 dias do aviso, na remessa postal.
+M **Documentos:** conhecimento de carga (prova posse ou propriedade), fatura comercial, comprovantes de pagamento quando exigidos e outros previstos em acordos ou normas.
+M **Verificação da mercadoria:** feita por Auditor-Fiscal ou, sob sua supervisão, por Analista-Tributário. Pode ser por amostra, na presença do importador ou de representante.
+M **Exigência:** se falta algo, o despacho é interrompido até o cumprimento. Discordou? O fisco lança e o importador se defende.
+M **Desembaraço na importação** é ato de Auditor-Fiscal que registra a conclusão da conferência.
+M **Exportação:** a divergência que não impede a saída não segura a carga; a infração é apurada depois.
+M **Revisão aduaneira:** depois do desembaraço, em até **5 anos** do registro da declaração, o fisco pode refazer a conta.
+P Cancelar a declaração não apaga infração já cometida.
+P Desembaraço não é homologação: a revisão pode vir depois.
+P A Duimp está substituindo, aos poucos, a DI.
+A É o embarque do aeroporto ao contrário: você entrega o formulário (registro), passa ou não pela revista (canal), e ouve “pode ir” (desembaraço).
+E Mil caixas iguais, abertas cinco: verificação por amostra é válida.
+E Mercadoria proibida: devolução ou destruição, com custo do importador.
+N Passar pela revista.|Despacho de importação.|Entregar o formulário=Registro da declaração;Sinal luminoso=Canal;Abrir a mala=Verificação;“Pode ir”=Desembaraço|Na revista tudo termina na hora; na aduana, a revisão pode voltar em até cinco anos.
+D Início do despacho: registro da declaração.
+D Canais: verde, amarelo, vermelho e cinza.
+D Zona primária: 90 dias da descarga.
+D Revisão: 5 anos do registro.
+D Exportação: divergência não impeditiva não retém a carga.
+R Declaração registrada em 10/02/2025 e desembaraçada em 20/02/2025. Até quando cabe revisão?|**Marco:** registro da declaração, e não o desembaraço.|**Prazo:** 5 anos.|**Conta:** 10/02/2025 mais 5 anos.|**Conclusão:** até 10/02/2030.
+X Contar a revisão do desembaraço.|Conta-se do registro da declaração.
+X Achar que o canal verde encerra tudo.|Ainda cabe revisão.
+X Dizer que o Analista não verifica mercadoria.|Pode, sob supervisão do Auditor.
+Q Com suas palavras: qual a diferença entre desembaraço e revisão?
+V Quando começa o despacho?|No registro da declaração.
+V O que o canal amarelo exige?|Exame dos documentos.
+V O que o conhecimento de carga prova?|Posse ou propriedade da mercadoria.
+F D6759: Arts. 542 a 580, 591 e 638.
+@ADUA-04|Trânsito aduaneiro e admissão temporária|Levar sem pagar e trazer por um tempo|A máquina que vai embora
+O Reconhecer os dois regimes, seus prazos, condições e formas de extinção.
+S Um grupo traz instrumentos para três shows e vai embora. Outra carga chega em Santos e será despachada em Campinas. Alguém paga imposto na chegada?
+Z Os **regimes especiais** suspendem os tributos enquanto a mercadoria cumpre uma finalidade. Quem os usa assina **termo de responsabilidade**.
+Z **Admissão temporária:** o bem entra, fica por prazo certo e volta. É o caso dos instrumentos.
+Z **Trânsito aduaneiro:** a carga anda de um ponto a outro do território, sob controle, sem pagar ainda. É o caso de Santos a Campinas.
+M **Trânsito, modalidades:** da descarga ao local de outro despacho; passagem pelo país com destino ao exterior; entre recintos; exportação já conferida até o embarque, entre outras.
+M **Trânsito, quem pode:** importador, exportador, depositante, representante, transportador habilitado, operador multimodal e agente credenciado.
+M **Se a carga não chega,** o transportador responde pelos tributos, com valores da data do termo.
+M **Admissão, condições:** caráter temporário, sem cobertura cambial, bem adequado à finalidade, obrigação em termo e identificação do bem.
+M **Admissão, extinção:** reexportar, entregar à Fazenda, destruir sob controle, transferir para outro regime ou despachar para consumo.
+M **Utilização econômica:** bem que vai prestar serviço ou produzir paga tributos **proporcionais** ao tempo: 1% ao mês, em regra. Se depois for comprado, desconta-se o que já foi pago.
+M **Exportação temporária:** o bem brasileiro sai e volta no prazo, sem ser tratado como estrangeiro.
+P A prorrogação precisa ser pedida **antes** do vencimento.
+P Descumpriu o regime: tributos com juros e multa contados do registro da declaração de admissão.
+P Exposição e feira: suspensão total. Uso econômico: proporcional.
+A Admissão temporária é livro de biblioteca: leva, usa, devolve no prazo. Trânsito é o entregador com pacote lacrado: carrega, mas não pode abrir.
+E Automóvel de turista estrangeiro: admissão temporária.
+E Carga do Paraguai que cruza o Brasil até o porto: trânsito de passagem.
+N A biblioteca e o entregador.|Os dois regimes.|Livro com data de devolução=Admissão temporária;Renovar antes do prazo=Prorrogação;Pacote lacrado=Trânsito aduaneiro|O livro devolvido encerra tudo; na aduana, é preciso comprovar a extinção do regime.
+D Trânsito: suspensão no transporte de um ponto a outro.
+D Admissão: temporário, sem cobertura cambial.
+D Uso econômico: tributo proporcional, 1% ao mês em regra.
+D Descumprimento: multa de 10% do valor aduaneiro, além dos tributos.
+D Prorrogação: pedido antes do vencimento.
+R Máquina alugada por 20 meses, com tributos de R$ 100.000,00 na importação comum. Quanto se paga na admissão para uso econômico?|**Regra:** 1% por mês.|**Percentual:** 20 meses = 20%.|**Conta:** 20% de 100.000.|**Conclusão:** R$ 20.000,00; o restante fica suspenso.
+X Pedir prorrogação depois do vencimento.|O pedido não é conhecido.
+X Isentar o uso econômico.|Paga proporcionalmente ao tempo.
+X Culpar só o importador pela carga que sumiu no trânsito.|O transportador responde.
+Q Com suas palavras: qual a diferença entre levar sem pagar e trazer por um tempo?
+V O que é o termo de responsabilidade?|O documento em que o beneficiário assume os tributos suspensos.
+V Cite duas formas de extinguir a admissão.|Reexportação e despacho para consumo.
+V Quem responde se o trânsito não chega?|O transportador.
+F D6759: Arts. 307 a 379, 431 e 709.
+@ADUA-05|Entreposto, lojas francas e depósitos especiais|Guardar mercadoria sem pagar ainda|Cada depósito com seu dono
+O Diferenciar os regimes de armazenagem pela finalidade e pelo público de cada um.
+S Você quer trazer 50 máquinas e pagar os tributos só quando achar comprador. Existe um jeito legal?
+Z Sim: o **entreposto aduaneiro na importação**. A mercadoria fica em recinto alfandegado de uso público com os tributos suspensos.
+Z Há vários regimes parecidos. O que os separa é a pergunta: **para que serve o estoque?**
+M **Entreposto, prazo:** 1 ano, prorrogável até 2; em situação especial, até 3 anos.
+M **Entreposto na exportação:** regime **comum** (guarda com suspensão) e **extraordinário** (empresa comercial exportadora usa recinto próprio e já aproveita os benefícios da exportação).
+M **Loja franca:** vende a passageiro em viagem internacional, em porto, aeroporto ou cidade gêmea de fronteira.
+M **Depósito especial:** peças de reposição e manutenção de veículos, máquinas e equipamentos estrangeiros.
+M **Depósito afiançado (DAF):** materiais de manutenção de aeronave e embarcação de empresa estrangeira em operação internacional.
+M **Depósito alfandegado certificado (DAC):** mercadoria vendida ao exterior, guardada aqui e considerada exportada para todos os efeitos.
+M **Depósito franco:** guarda carga de país vizinho em recinto brasileiro, com base em acordo internacional.
+M **IBS e CBS** também ficam suspensos nesses regimes (LC 214/2025, arts. 85 e 87).
+P Especial = peças para manutenção. Afiançado = companhia estrangeira de transporte. Certificado = já vendida ao exterior. Franco = acordo com outro país.
+P Na loja franca, a suspensão vira isenção na venda ao passageiro.
+A São gavetas de um armário: todas guardam, mas cada uma tem etiqueta própria.
+E Paraguai guarda carga no porto de Paranaguá: depósito franco.
+E Companhia aérea estrangeira guarda peças no aeroporto: depósito afiançado.
+N Um armário de gavetas.|Os depósitos.|Gaveta “à espera de comprador”=Entreposto;Gaveta “peças”=Depósito especial;Gaveta “avião estrangeiro”=Depósito afiançado;Gaveta “já vendido lá fora”=DAC|No armário você troca de gaveta quando quer; no regime, a mudança precisa de autorização.
+D Entreposto: 1 ano, até 2; especial, até 3.
+D Loja franca: passageiro em viagem internacional.
+D DAF: empresa estrangeira de transporte.
+D DAC: exportada para todos os efeitos.
+D Depósito franco: exige acordo ou convênio internacional.
+R Fábrica vendeu turbinas a cliente estrangeiro, que pediu que ficassem no Brasil até o navio chegar. Qual regime?|**Já vendeu?** Sim, ao exterior.|**Onde fica?** No Brasil, sob controle.|**Efeito buscado:** considerar exportada.|**Conclusão:** depósito alfandegado certificado.
+X Confundir depósito especial com afiançado.|Especial: peças em geral. Afiançado: aeronave ou embarcação de empresa estrangeira.
+X Conceder depósito franco por pedido da empresa.|Exige acordo internacional.
+X Tratar o prazo do entreposto como livre.|Tem limite de 1, 2 ou 3 anos.
+Q Com suas palavras: por que o DAC considera exportada uma carga que ainda está aqui?
+V Onde fica a mercadoria no entreposto de importação?|Em recinto alfandegado de uso público, em regra.
+V Quem compra na loja franca?|Passageiro em viagem internacional.
+V Quais tributos ficam suspensos?|Os incidentes na importação, inclusive IBS e CBS.
+F D6759: Arts. 404 a 419 e 476 a 503.
+F LC214: Arts. 84 a 88.
+@ADUA-06|Drawback, Recof, Repetro e Reporto|Importar para produzir, exportar ou modernizar|O couro que volta como sapato
+O Escolher o regime certo para quem industrializa ou investe e separar as modalidades de drawback.
+S Uma fábrica importa couro, faz sapatos e exporta tudo. Faz sentido pagar imposto sobre o couro?
+Z O **drawback** existe para isto: não exportar tributo. O insumo que vira produto exportado não deve carregar o imposto da importação.
+Z **Suspensão:** não paga na entrada e se compromete a exportar. **Isenção:** já exportou e repõe o estoque sem pagar. **Restituição:** pagou, exportou e recebe de volta.
+M **Quem concede:** suspensão e isenção, a Secex. Restituição, a Receita Federal.
+M **Suspensão, prazo:** 1 ano, prorrogável por igual período; bem de capital de longa fabricação, até 5 anos.
+M **Não exportou?** Em 30 dias do prazo final: devolver ao exterior, destruir ou despachar para consumo com tributos e encargos.
+M **Recof:** empresa habilitada importa, com suspensão e controle informatizado, para industrializar. Pode vender parte no mercado interno, pagando o suspenso sobre os insumos.
+M **Repetro:** pesquisa e lavra de petróleo e gás. Combina exportação sem saída do território e admissão temporária.
+M **Reporto:** modernização e ampliação da estrutura portuária, com máquinas e equipamentos.
+M **IBS e CBS:** há suspensão no drawback, mas **não** se aplicam as modalidades de isenção e restituição (LC 214/2025, art. 91).
+P “Vou exportar” é suspensão; “já exportei” é isenção; “já paguei” é restituição.
+P Recof não é drawback: o foco é o controle contínuo de empresa habilitada.
+A Pense numa padaria que recebe a farinha sem pagar porque o pão irá para outra cidade (suspensão). Outra usou a farinha dela, vendeu fora e ganha um saco igual (isenção). A terceira pagou e pede o dinheiro de volta (restituição).
+E Tecido importado para camisas de exportação: drawback suspensão.
+E Guindaste para o porto: Reporto.
+N Três padarias.|As modalidades de drawback.|Recebe a farinha sem pagar=Suspensão;Repõe o saco usado=Isenção;Pede o dinheiro de volta=Restituição|A padaria combina com o fornecedor; no drawback, há ato concessório e prova da exportação.
+D Suspensão e isenção: Secex. Restituição: Receita Federal.
+D Prazo: 1 + 1 ano; até 5 anos para bem de capital.
+D Trinta dias para dar destino à sobra.
+D Repetro: petróleo e gás. Reporto: portos.
+D IBS e CBS: sem isenção nem restituição no drawback.
+R Empresa importou insumo para 1.000 peças e exportou 800. O que fazer com a sobra?|**Compromisso:** exportar 1.000.|**Falta:** insumo de 200 peças.|**Prazo:** 30 dias do fim do regime.|**Conclusão:** devolver, destruir ou despachar para consumo pagando os tributos.
+X Atribuir toda concessão à Receita.|Suspensão e isenção são da Secex.
+X Proibir venda interna no Recof.|É possível, com pagamento dos tributos suspensos.
+X Usar isenção para insumo que ainda será exportado.|Isso é suspensão.
+Q Com suas palavras: qual a diferença entre drawback suspensão e isenção?
+V O que é o drawback?|Incentivo que afasta tributos do insumo usado em produto exportado.
+V Para que serve o Repetro?|Pesquisa e lavra de petróleo e gás.
+V Quem concede a restituição?|A Receita Federal.
+F D6759: Arts. 383 a 403, 420 a 426, 458 a 475.
+F LC214: Arts. 90 e 91.
+@ADUA-07|Zona Franca de Manaus, ALC e ZPE|Áreas com regras próprias|O celular que saiu de Manaus
+O Explicar os benefícios e limites das áreas de tratamento especial.
+S Um celular montado em Manaus chega mais barato à loja de São Paulo. Ele pagou imposto de importação sobre as peças?
+Z A **Zona Franca de Manaus** é área de livre comércio com incentivos para criar um polo no interior da Amazônia.
+Z A mercadoria estrangeira entra com **isenção** para consumo interno, industrialização ou outros usos previstos. Ao sair para o resto do país, muda o tratamento: é a **internação**.
+Z O celular paga imposto de importação sobre os insumos estrangeiros, com **alíquota reduzida**, se cumpriu o processo produtivo básico.
+M **Fora da isenção:** armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria, com ressalvas do regulamento.
+M **Venda do resto do Brasil para Manaus** equivale a exportação para efeitos fiscais, menos para drawback.
+M **Exportação a partir de Manaus:** isenta do imposto de exportação, qualquer que seja a origem.
+M **Áreas de livre comércio (ALC):** fronteiras da Região Norte. Suspensão de II e IPI na entrada, que vira isenção no consumo interno e em outros usos listados.
+M **ZPE:** área para empresas voltadas à exportação, criada por **decreto**. Tratamento por 20 anos, prorrogável por até 20.
+M **Máquinas em ZPE:** suspensão que vira isenção após 5 anos. Insumos: suspensão; se o produto for vendido no Brasil, pagam-se os tributos.
+P Hoje a empresa em ZPE pode vender no mercado interno, pagando os tributos devidos.
+P ZFM e ALC não são a mesma coisa: a ZFM tem polo industrial com redução na internação.
+A É um parque com pulseira: dentro, tudo segue a regra da pulseira; ao sair com o brinquedo, passa-se no caixa.
+E Uísque importado para Manaus: sem isenção.
+E Fábrica em ZPE exporta e compra máquina: suspensão e, depois, isenção.
+N Um parque com pulseira.|As áreas especiais.|Usar o brinquedo lá dentro=Consumo na área;Caixa na saída=Internação;Desconto por montar no parque=Redução com processo produtivo básico|No parque a regra é uma só; aqui cada área tem a sua lei.
+D Internação: entrada da mercadoria da ZFM no resto do país.
+D Exceções da ZFM: armas, fumo, bebidas alcoólicas, automóveis e perfumaria.
+D ZPE: criada por decreto; 20 anos + até 20.
+D Máquinas em ZPE: isenção após 5 anos.
+D ALC: suspensão que vira isenção.
+R Loja de Manaus vende perfume francês importado a turista. Houve isenção na entrada?|**Regra:** isenção na entrada para consumo interno.|**Exceção:** produtos de perfumaria estão na lista.|**Produto:** perfume estrangeiro.|**Conclusão:** em regra, não há isenção.
+X Chamar a saída de Manaus de exportação.|É internação, dentro do mesmo país.
+X Dar drawback à venda para Manaus.|A equiparação à exportação não alcança o drawback.
+X Criar ZPE por portaria.|É por decreto.
+Q Com suas palavras: por que o produto de Manaus paga reduzido, e não zero, ao sair?
+V O que é processo produtivo básico?|O mínimo de etapas de fabricação exigido para o incentivo.
+V Quanto dura o tratamento de ZPE?|20 anos, prorrogável por até 20.
+V Onde ficam as ALC?|Em fronteiras da Região Norte.
+F D6759: Arts. 504 a 533.
+F L11508: Arts. 2º, 6º-A e 8º.
+@ADUA-08|Imposto de importação e valor aduaneiro|Base, contribuinte, responsáveis e isenções|Quanto vale a mercadoria
+O Calcular o valor aduaneiro e o imposto de importação e identificar contribuinte e responsáveis.
+S A mercadoria custou US$ 10.000,00, o frete, US$ 900,00 e o seguro, US$ 100,00. Sobre qual valor incide o imposto?
+Z O **imposto de importação (II)** incide sobre mercadoria estrangeira que **entra** no território aduaneiro. Para o cálculo, considera-se a data do **registro da declaração** para consumo.
+Z A base é o **valor aduaneiro**: preço pago mais frete, seguro e carga até o porto de descarga. No exemplo, US$ 11.000,00.
+M **Fora do valor aduaneiro:** transporte e seguro internos, tributos cobrados aqui e montagem posterior, se destacados. Juros de financiamento também, com contrato escrito e valor separado.
+M **Alíquota:** ad valorem (percentual) ou específica (valor por unidade). O Executivo altera nos limites da lei, com efeito imediato.
+M **Acordos:** vale a alíquota negociada, salvo se a regra geral for mais favorável.
+M **Contribuinte:** importador, destinatário de remessa postal e adquirente de mercadoria entrepostada.
+M **Responsáveis:** transportador e depositário. **Solidários:** adquirente na importação por conta e ordem, encomendante, representante do transportador estrangeiro, entre outros.
+M **Não incide:** mercadoria que chega por erro e é redirecionada, bem idêntico em reposição, carga devolvida por defeito, entre outros casos.
+M **Isenção vinculada:** ao destino do bem (exige comprovar o uso) ou à qualidade do importador (vender antes do prazo gera cobrança).
+M **Similar nacional:** isenção ou redução, em regra, só sem similar brasileiro e com transporte em navio de bandeira brasileira.
+P Amostra e presente também são tributáveis; “grátis” não é sinônimo de isento.
+P Produto brasileiro que volta é considerado estrangeiro, salvo exceções como devolução por defeito ou falta de pagamento.
+P Pena de perdimento aplicada afasta o imposto, salvo se a mercadoria não for achada, foi consumida ou revendida.
+A É pagar o prato pelo preço posto na mesa: comida mais entrega até a porta. O garçom que leva da porta à mesa não entra.
+E Alíquota específica: R$ 10,00 por quilo.
+E Peças exportadas e devolvidas por defeito: sem imposto na volta.
+N Compra com entrega.|Valor aduaneiro.|Preço do produto=Valor da transação;Entrega até a porta=Frete e seguro internacionais;Levar da porta ao quarto=Transporte interno, fora da base|Na loja o preço é o que você paga; na aduana, o valor pode ser contestado.
+D Base: valor aduaneiro (preço + frete + seguro + carga até a descarga).
+D Cálculo: legislação da data do registro da declaração.
+D Solidário: adquirente por conta e ordem.
+D II: sem anterioridade do exercício e sem noventena.
+D Similar nacional: barra a isenção.
+R Preço de US$ 10.000,00, frete de 900, seguro de 100, câmbio de R$ 5,00 e II de 20%. Qual o imposto?|**Valor aduaneiro:** 11.000 dólares.|**Em reais:** 55.000.|**Alíquota:** 20%.|**Conclusão:** R$ 11.000,00.
+X Somar o frete interno.|Só entra o custo até o porto de descarga.
+X Usar a data de chegada para a alíquota.|Vale a do registro da declaração.
+X Aplicar sempre o acordo.|Se a regra geral for melhor, ela prevalece.
+Q Com suas palavras: por que o frete internacional entra na base?
+V Quem é o contribuinte do II?|O importador, em regra.
+V O que é alíquota específica?|Valor fixo por unidade de medida.
+V O que é similar nacional?|Produto brasileiro que substitui o estrangeiro.
+F D6759: Arts. 69 a 132.
+F CF: Arts. 150, § 1º, e 153, I e § 1º.
+@ADUA-09|Outros tributos na importação|IPI, PIS, Cofins, CIDE, AFRMM, Siscomex, IBS e CBS|A conta em camadas
+O Montar a sequência de tributos da importação e apontar fato gerador e base de cada um.
+S Você já calculou o imposto de importação. Faltam mais seis cobranças. Em que ordem elas entram na conta?
+Z Os tributos se empilham: primeiro o **valor aduaneiro**, depois o **II**, depois o **IPI** e os demais, cada um com sua base.
+Z Alguns nascem no registro da declaração; outros, no desembaraço. Saber o momento resolve muita questão.
+M **IPI:** fato gerador no **desembaraço**. Base: valor aduaneiro + II + encargos cambiais.
+M **PIS e Cofins-Importação:** calculados no registro da declaração, sobre o valor aduaneiro. Acabam quando a CBS entra em cobrança, em 2027.
+M **Taxa do Siscomex:** devida no **registro** da declaração.
+M **AFRMM:** sobre o frete do transporte aquaviário; nasce no início da descarga em porto brasileiro. Financia a marinha mercante.
+M **CIDE-Combustíveis:** importação de gasolina, diesel, querosene, óleo combustível, gás liquefeito e álcool.
+M **IBS e CBS (LC 214/2025):** fato gerador na entrada do bem. Base: valor aduaneiro + II + Imposto Seletivo + taxa do Siscomex + AFRMM + CIDE + direitos de defesa comercial. **IPI, IBS e CBS ficam fora da base.**
+M **Contribuinte de IBS e CBS:** o importador, isto é, quem promove a entrada. Na importação por conta e ordem, considera-se o **adquirente**.
+M **Imposto Seletivo:** também incide na importação de bens da lista.
+P Direitos antidumping não são tributo, mas entram na base de IBS e CBS.
+P ICMS na importação é do Estado do destinatário e ainda existe na transição.
+P PIS e Cofins-Importação não levam o ICMS na base, conforme o STF.
+A É uma torre de blocos: cada bloco se apoia nos que estão embaixo. Trocar a ordem derruba a conta.
+E Valor aduaneiro de R$ 10.000,00 e II de 20%: base do IPI de R$ 12.000,00.
+E Frete aéreo: não há AFRMM.
+N Uma torre de blocos.|A ordem dos tributos.|Bloco de baixo=Valor aduaneiro;Segundo bloco=II;Terceiro=IPI;Bloco lateral=AFRMM, só no mar|Na torre todo bloco apoia o de cima; aqui, o IPI não entra na base de IBS e CBS.
+D IPI: desembaraço; base = valor aduaneiro + II.
+D Siscomex: registro da declaração.
+D AFRMM: frete aquaviário.
+D IBS e CBS: IPI fora da base.
+D PIS e Cofins-Importação: até a cobrança da CBS.
+R Valor aduaneiro de R$ 100.000,00; II de 10.000; Imposto Seletivo de 5.000; AFRMM de 2.000; IPI de 8.000. Base de IBS e CBS?|**Some:** 100.000 + 10.000 + 5.000 + 2.000.|**Total:** 117.000.|**IPI:** fica fora.|**Conclusão:** R$ 117.000,00.
+X Cobrar IPI no registro da declaração.|O fato gerador é o desembaraço.
+X Somar IPI na base da CBS.|A lei o exclui.
+X Cobrar AFRMM no frete aéreo.|Só no transporte aquaviário.
+Q Com suas palavras: por que a ordem dos tributos muda o total?
+V Qual a base do IPI na importação?|Valor aduaneiro mais II e encargos cambiais.
+V Quando se paga a taxa do Siscomex?|No registro da declaração.
+V Quem é contribuinte da CBS na importação por conta e ordem?|O adquirente.
+F D6759: Arts. 237 a 306.
+F LC214: Arts. 63 a 78 e 409.
+F L10893: Arts. 2º, 4º a 6º.
+@ADUA-10|Bagagem, remessas e extravio|Mala, encomenda e carga que sumiu|Passou da cota
+O Calcular o tributo da bagagem, distinguir os regimes simplificados e apurar a responsabilidade por extravio.
+S Você voltou de avião com compras de US$ 1.600,00 e declarou tudo. Quanto paga?
+Z **Bagagem** são bens de uso pessoal, presentes e compras que, pela quantidade, não indiquem comércio.
+Z Roupa e objetos de uso são isentos. Acima da **cota**, paga-se 50% sobre o excesso. A cota por via aérea e marítima é de US$ 1.000,00.
+Z No exemplo: 1.600 − 1.000 = 600; metade disso, **US$ 300,00**.
+M **Tributação especial (bagagem):** só imposto de importação, a 50% do excesso.
+M **Tributação simplificada (RTS):** remessas postais e encomendas aéreas internacionais.
+M **Remessa Conforme:** a empresa certificada informa preço e tributos no site. A Lei nº 15.502/2026 autorizou o Ministro da Fazenda a zerar o II até US$ 50,00; o ICMS é cobrado.
+M **Tributação unificada (RTU):** mercadorias do Paraguai, por terra, com pagamento único, por microempresa habilitada.
+M **Bagagem desacompanhada:** chega de 3 meses antes a 6 meses depois do viajante.
+M **Extravio:** falta de mercadoria que deveria estar ali. O responsável paga os tributos. Transportador e depositário respondem conforme quem tinha a carga; caso fortuito e força maior excluem, mas quem alega **prova**.
+M **Tripulante** tem isenção mais restrita que a do passageiro.
+P Não se pode declarar mala de outra pessoa como sua.
+P A cota é individual: casal não junta as duas para um só bem.
+P Dez celulares iguais “para uso próprio” não são bagagem.
+A A cota é o copo: o que cabe não paga; o que transborda paga metade.
+E Mudança de quem morou fora mais de um ano: bens usados, com isenção nas condições da norma.
+E Contêiner chegou lacrado e com peso certo, e faltou carga no armazém: responde o depositário.
+N Um copo com linha marcada.|A cota.|Água até a linha=Isento;Água que passa=Excesso;Metade do que passa=Imposto|O copo é um só; a cota muda conforme a via de entrada.
+D Bagagem: 50% sobre o que passa da cota.
+D RTS: remessas e encomendas.
+D RTU: Paraguai, via terrestre.
+D Desacompanhada: 3 meses antes a 6 depois.
+D Força maior: prova de quem alega.
+R Viajante traz US$ 1.250,00 em compras, por via aérea. Imposto?|**Cota:** 1.000.|**Excesso:** 250.|**Alíquota:** 50%.|**Conclusão:** US$ 125,00.
+X Cobrar 50% sobre o total.|Só sobre o excesso.
+X Somar IPI e outros tributos na bagagem.|No regime especial, só o II.
+X Presumir culpa do transportador sempre.|Responde quem tinha a carga sob guarda.
+Q Com suas palavras: o que faz uma compra deixar de ser bagagem?
+V Qual o imposto da bagagem acima da cota?|50% do excesso, só o II.
+V Quem define o II até US$ 50,00?|O Ministro da Fazenda, com base na lei de 2026.
+V O que é extravio?|Falta de mercadoria.
+F D6759: Arts. 98 a 102-B, 155 a 168 e 649 a 665.
+@ADUA-11|Infrações e penalidades|Perdimento, multas e sanções|Fundo falso
+O Associar cada infração à sua penalidade e aplicar as regras de responsabilidade.
+S Um caminhão traz eletrônicos em fundo falso. O dono do caminhão diz que não sabia. O que se perde?
+Z Infração aduaneira é descumprir norma, **com ou sem intenção**. A responsabilidade é, em regra, objetiva.
+Z As penas são quatro: **perdimento do veículo, perdimento da mercadoria, perdimento de moeda e multa**. Há ainda sanções administrativas a quem atua no comércio exterior.
+Z A mercadoria escondida é perdida. O caminhão só é perdido se ficar demonstrada a **responsabilidade do dono**.
+M **Perdimento da mercadoria (dano ao erário):** documento falso, ocultação, abandono, ocultação do real comprador por fraude, importação proibida, entre outras hipóteses do art. 689.
+M **Mercadoria não localizada, consumida ou revendida:** o perdimento vira **multa igual ao valor aduaneiro**.
+M **Moeda:** quem entra ou sai com mais de US$ 10 mil declara. Sem declaração, perde o **excesso**.
+M **Denúncia espontânea:** pagar antes da fiscalização exclui a multa, mas **não** o perdimento. Não é espontânea após o início do despacho ou de fiscalização.
+M **Multas frequentes:** 10% do valor aduaneiro por descumprir a admissão temporária; 1% por classificação errada; R$ 5.000,00 por embaraço à fiscalização.
+M **Multa de ofício:** 75% da diferença; 100% com sonegação, fraude ou conluio; 150% na reincidência.
+M **Multa de mora:** 0,33% por dia, até 20%.
+M **Sanções a intervenientes:** advertência, suspensão (até 12 meses) e cancelamento ou cassação.
+P Pena de perdimento não depende de o tributo ter sido pago.
+P Perdimento do veículo leva em conta também a proporção entre valor do veículo e da mercadoria.
+P Com a LC nº 236/2026, o CTN também afasta a multa de mora na denúncia espontânea.
+A É a diferença entre multa de trânsito e guincho: uma pesa no bolso; a outra leva o bem.
+E Entrou com US$ 14.000,00 sem declarar: perde US$ 4.000,00.
+E Agredir fiscal no serviço: cassação do registro.
+N Trânsito.|As penalidades.|Multa=Multa aduaneira;Guincho=Perdimento;Suspensão da carteira=Sanção ao interveniente|O carro guinchado volta após o pagamento; o bem perdido, não.
+D Responsabilidade: independe da intenção.
+D Moeda: declarar acima de US$ 10 mil.
+D Mercadoria não achada: multa do valor aduaneiro.
+D Multa de ofício: 75%, 100% ou 150%.
+D Mora: 0,33% ao dia, teto de 20%.
+R Tributo de R$ 10.000,00 pago com 30 dias de atraso, sem fiscalização. Multa de mora?|**Taxa:** 0,33% ao dia.|**Conta:** 30 × 0,33% = 9,9%.|**Teto:** 20%, não atingido.|**Conclusão:** R$ 990,00, mais juros; a denúncia espontânea pode afastá-la nos termos do CTN.
+X Exigir prova de intenção.|A regra é a responsabilidade objetiva.
+X Perder todo o dinheiro não declarado.|Só o que passa de US$ 10 mil.
+X Salvar do perdimento com denúncia espontânea.|Ela não alcança o perdimento.
+Q Com suas palavras: quando o dono do caminhão perde o veículo?
+V Qual a multa por embaraço?|R$ 5.000,00.
+V O que substitui o perdimento de mercadoria revendida?|Multa igual ao valor aduaneiro.
+V Quais são as sanções aos intervenientes?|Advertência, suspensão e cancelamento ou cassação.
+F D6759: Arts. 673 a 735-C e 746.
+F L14286: Art. 14.
+F CTN: Arts. 113-A e 138.
+@ADUA-12|Processos, defesa comercial e consulta|Como se aplica o perdimento e se protege a indústria|Preço baixo demais
+O Descrever o processo de perdimento e separar antidumping, medida compensatória e salvaguarda.
+S A Receita apreendeu a carga. O dono pode se defender? E quem perdeu mercado para um produto vendido abaixo do preço, pode reclamar?
+Z No **perdimento**, tudo começa com auto de infração e **termo de apreensão**. O autuado pode impugnar.
+Z Desde a Lei 14.651/2023, há **duas instâncias**: decidiu a primeira, cabe recurso à segunda.
+Z Já a **defesa comercial** protege a indústria de práticas desleais ou de surtos de importação.
+M **Destino da mercadoria perdida ou abandonada:** leilão, doação, incorporação a órgão público ou destruição.
+M **Termo de responsabilidade** (regimes especiais) é título líquido e certo: não pagou, vai para cobrança.
+M **Dumping:** exportar por preço menor que o praticado no mercado de origem. Margem = valor normal − preço de exportação.
+M **Direito antidumping** exige três provas: dumping, dano à indústria e nexo entre os dois. Dura até **5 anos**, com revisão.
+M **Medida compensatória** combate **subsídio** do governo estrangeiro.
+M **Salvaguarda** não supõe deslealdade: exige surto de importação e prejuízo **grave**. Provisória: até 200 dias.
+M **Cobrança dos direitos:** independe dos tributos; condiciona o despacho para consumo.
+M **Consulta:** o interessado pergunta como interpretar a norma. Solução em **instância única**, com divergência possível entre soluções.
+P Direito antidumping não é tributo nem pena; é não tributário.
+P Dumping sem dano não gera direito antidumping.
+A Perdimento é julgamento com apelação. Antidumping é o juiz do jogo que marca falta de quem vende abaixo do preço só para tirar o rival de campo.
+E Valor normal de US$ 100,00 e exportação a US$ 80,00: margem de US$ 20,00.
+E Governo estrangeiro paga parte do custo: medida compensatória.
+N Um jogo com árbitro.|A defesa comercial.|Falta desleal=Dumping;Ajuda proibida da torcida=Subsídio;Pausa pelo excesso de jogadores=Salvaguarda|No jogo a falta basta; aqui, é preciso provar o dano.
+D Perdimento: auto de infração + termo de apreensão; duas instâncias.
+D Destinação: leilão, doação, incorporação ou destruição.
+D Antidumping: até 5 anos.
+D Salvaguarda provisória: até 200 dias.
+D Consulta: instância única.
+R Produto custa US$ 50,00 na origem e chega a US$ 40,00. Margem absoluta e relativa?|**Absoluta:** 50 − 40 = 10.|**Relativa:** 10 ÷ 40.|**Percentual:** 25%.|**Conclusão:** US$ 10,00 e 25%.
+X Dizer que o perdimento tem instância única.|Desde 2023 há recurso.
+X Calcular a margem relativa sobre o valor normal.|Divide-se pelo preço de exportação.
+X Chamar salvaguarda de punição por deslealdade.|Ela reage a surto, sem deslealdade.
+Q Com suas palavras: qual a diferença entre antidumping e salvaguarda?
+V O que o subsídio gera?|Medida compensatória.
+V Quais as três provas do antidumping?|Dumping, dano e nexo.
+V Qual o prazo do direito antidumping?|Até cinco anos, com revisão possível.
+F D6759: Arts. 760 a 790 e 803 a 806.
+F DL1455: Arts. 23 a 30.
+F D8058: Prazos e requisitos.
+@ADUA-13|OEA, conformidade e facilitação|Quem cumpre anda mais rápido|O selo de confiança
+O Explicar o Programa OEA e os compromissos internacionais de facilitação do comércio.
+S Duas empresas importam o mesmo produto. Uma libera em horas; a outra, em dias. O que a primeira tem?
+Z Ela pode ser um **Operador Econômico Autorizado (OEA)**: interveniente certificado por ter baixo risco e cumprir as normas.
+Z A lógica é simples: a aduana gasta tempo com o risco. Quem prova ser confiável passa mais rápido.
+M **Adesão voluntária.** Podem participar importador, exportador, transportador, agente de carga, depositário, operador portuário e outros.
+M **Benefícios:** menos verificações, prioridade na liberação e, para certificados que cumpram as condições, **diferimento** do pagamento de tributos aduaneiros.
+M **Atrasou o tributo diferido?** Fica impedido de novo diferimento.
+M **LC nº 225/2026** trata do OEA e de outros programas: **Confia** (relacionamento cooperativo, grandes empresas) e **Sintonia** (classificação e estímulo à regularidade).
+M **Reconhecimento mútuo:** dois países aceitam a certificação um do outro.
+M **Acordo de Facilitação do Comércio (OMC):** publicar regras, dar **solução antecipada** (como classificar, por exemplo), separar liberação da garantia dos tributos, janela única, e **não introduzir** exigência de despachante.
+M **Convenção de Quioto Revisada (OMA):** simplifica regimes e garante direito de recorrer. **Marco SAFE:** segurança da cadeia logística.
+P OEA não dispensa a fiscalização; reduz a sua frequência.
+P Remessa Conforme é outro programa: comércio eletrônico internacional.
+P Site fora do Remessa Conforme: sem a alíquota zero até US$ 50,00.
+A É a fila rápida do aeroporto para passageiros já verificados: você ainda pode ser parado, mas passa mais vezes sem parar.
+E Importador pergunta antes a classificação do produto: solução antecipada.
+E OEA brasileiro reconhecido por outro país: acordo de reconhecimento mútuo.
+N A fila rápida do aeroporto.|O Programa OEA.|Cadastro e verificação=Certificação;Fila rápida=Menos conferência;Perder o cadastro=Exclusão do programa|Na fila você só ganha tempo; no OEA, também pode adiar o pagamento.
+D OEA: voluntário e baseado em risco.
+D LC 225/2026: Confia, Sintonia e OEA.
+D AFC: solução antecipada e janela única.
+D Quioto: simplificação e recurso.
+D SAFE: base internacional do OEA.
+R Um OEA habilitado deixou de pagar no prazo o tributo diferido. O que ocorre?|**Benefício:** pagar depois do desembaraço.|**Condição:** pagar no prazo.|**Fato:** houve atraso.|**Conclusão:** fica impedido de novo diferimento, além dos encargos.
+X Tratar a adesão como obrigatória.|É voluntária.
+X Dizer que o OEA nunca é conferido.|É conferido menos vezes.
+X Atribuir o AFC à OMA.|É da OMC.
+Q Com suas palavras: por que a aduana dá vantagem a quem cumpre as regras?
+V O que é solução antecipada?|Resposta oficial dada antes da importação.
+V Quais programas a LC 225 prevê, além do OEA?|Confia e Sintonia.
+V O que é janela única?|Um só ponto para entregar documentos e receber respostas.
+F LC225: Programas de conformidade.
+F TFA: Arts. 1, 3, 7 e 10.
+F SH: Quioto e SAFE.

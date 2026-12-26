@@ -1,0 +1,38 @@
+@PREV-24|Responsabilidade solidária, isenções e parcelamento|Quem mais pode ser cobrado e como pagar a prazo|A obra do vizinho
+O Identificar quem responde pela contribuição, quem está imune e as regras do parcelamento.
+S Você contrata uma construtora, e ela não paga a contribuição dos empregados da obra. A Receita pode cobrar de você?
+Z Pode. Na **construção civil**, o dono da obra responde junto com o construtor: é a **responsabilidade solidária**.
+Z **Solidária** quer dizer que a cobrança pode ir a qualquer um, pelo todo. Não há **benefício de ordem**: ninguém pode exigir que cobrem do outro primeiro.
+M **Construção civil (Lei 8.212, art. 30, VI):** proprietário, incorporador, dono da obra ou condômino respondem com o construtor e este com a subempreiteira. Podem **reter** valores como garantia.
+M **Fora da regra:** quem compra a unidade pronta de incorporador ou de quem comercializa imóveis (art. 30, VII).
+M **Grupo econômico (art. 30, IX):** as empresas do grupo respondem entre si.
+M **Cessão de mão de obra (art. 31):** o contratante **retém 11%** do valor bruto da nota. A cedente **compensa** com a contribuição da folha ou pede restituição.
+M **Casa popular (art. 30, VIII):** sem contribuição na obra residencial unifamiliar, de uso próprio, econômica e **sem mão de obra assalariada**.
+M **Administrador:** responde pessoalmente por ato com excesso de poder ou infração à lei (CTN, art. 135). Só deixar de pagar não basta (Súmula 430 do STJ). Fechar as portas sem avisar presume dissolução irregular (Súmula 435).
+M **Entidade beneficente:** a Constituição fala em isenção, mas é **imunidade** (art. 195, § 7º). Requisitos em **lei complementar**: LC 187/2021, nas áreas de saúde, educação e assistência social, com certificação.
+M **Certificação:** a primeira vale **três anos**. O superávit deve ser aplicado nos objetivos.
+M **Parcelamento comum (Lei 10.522/2002):** até **60 meses**. Rescinde com falta de **três parcelas**, seguidas ou não. **Suspende** a exigibilidade.
+M **Teto constitucional (art. 195, § 11):** contribuições da folha e dos segurados não podem ter moratória nem parcelamento acima de **60 meses**, nem remissão ou anistia acima do valor fixado em lei complementar.
+P Retenção de 11% é da **nota de serviço com cessão de mão de obra**; não é um tributo a mais, é antecipação.
+P A imunidade é da entidade certificada: não passa para a loja com CNPJ próprio que ela mantém.
+A Amigos que dividem a conta no bar: o garçom pode cobrar tudo de um só. Depois, eles se acertam.
+E Empresa do grupo não pagou: a Receita cobra da irmã, pelo todo.
+E Hospital filantrópico com certificação válida: imune à contribuição patronal.
+N A conta do bar.|Solidariedade.|Garçom=Receita;Qualquer amigo à mesa=Responsável solidário;Acerto entre eles=Direito de regresso|No bar a pessoa escolhe com quem senta; aqui, a lei diz quem responde.
+D Sem benefício de ordem.
+D Retenção: 11% da nota.
+D Parcelamento: até 60 meses.
+D Rescisão: três parcelas.
+D Certificação inicial: três anos.
+D Requisitos da imunidade: lei complementar.
+R Nota de R$ 50.000,00 por serviço de vigilância com cessão de mão de obra, sem deduções. Quanto reter e quanto pagar à empresa, só por esta regra?|**Alíquota:** 11%.|**Retenção:** 50.000 × 0,11 = 5.500.|**Pagamento:** 50.000 − 5.500.|**Conclusão:** retém R$ 5.500,00 e paga R$ 44.500,00.
+X Exigir que cobrem primeiro o construtor.|Na solidariedade não há ordem.
+X Achar que todo sócio paga a dívida da empresa.|É preciso ato com excesso ou infração, ou outra base legal.
+X Parcelar a contribuição da folha em 120 meses.|A Constituição limita a 60.
+Q Com suas palavras: por que a lei faz mais de uma pessoa responder?
+V O que é benefício de ordem?|Direito de exigir que cobrem antes o outro devedor.
+V Quem pode compensar os 11%?|A empresa cedente da mão de obra.
+V O parcelamento extingue o crédito?|Não, suspende a exigibilidade até o pagamento.
+F CF: Art. 195, §§ 7º e 11.
+F CTN: Arts. 124, 135 e 151, VI.
+F CONC: Lei nº 8.212/1991, arts. 30 e 31, Lei nº 10.522/2002 e LC nº 187/2021.

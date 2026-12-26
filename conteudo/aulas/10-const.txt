@@ -1,0 +1,277 @@
+@CONST-09|Estado e Constituição|O que são, como se classificam e se interpretam|A regra do jogo
+O Classificar a Constituição de 1988 e aplicar os métodos e princípios de interpretação.
+S Duas leis brigam entre si, e as duas brigam com a Constituição. Quem vence?
+Z A **Constituição**. Ela está no topo: é o princípio da **supremacia**. Lei que a contraria não vale.
+Z **Estado** é povo, território e governo soberano. **Constituição** é a norma que organiza o Estado e protege direitos.
+M **Sentidos:** sociológico (Lassalle: soma dos fatores reais de poder), político (Schmitt: decisão fundamental), jurídico (Kelsen: norma suprema).
+M **A de 1988 é:** promulgada, escrita, dogmática, analítica, **rígida**, formal, dirigente. Para parte da doutrina, super-rígida, pelas cláusulas pétreas.
+M **Rígida:** muda por processo mais difícil que o da lei. **Flexível:** muda como lei comum. **Semirrígida:** parte de cada (Brasil, 1824).
+M **Outorgada:** imposta (1824, 1937, 1967). **Promulgada:** 1891, 1934, 1946 e 1988.
+M **Princípios de interpretação:** unidade, máxima efetividade, concordância prática, força normativa, conformidade funcional, efeito integrador.
+M **Interpretação conforme:** entre sentidos possíveis, escolhe-se o que salva a lei. Não pode ir contra o texto claro.
+M **Forma e governo:** Estado federado, República, presidencialismo, democracia semidireta.
+M **Neoconstitucionalismo:** força normativa, princípios, centralidade dos direitos.
+P Preâmbulo não tem força normativa, segundo o STF.
+P Não há hierarquia entre normas constitucionais originárias.
+A É a regra do jogo de tabuleiro: pode haver combinados da casa, desde que não contrariem o manual.
+E Lei com dois sentidos, um deles compatível: aplica-se o compatível.
+E Liberdade de imprensa x honra: concordância prática.
+N O jogo de tabuleiro.|Supremacia.|Manual=Constituição;Combinado da casa=Lei;Mudar o manual com quase todos de acordo=Emenda|Na mesa os amigos relevam; no Direito, a norma contrária cai.
+D 1988: promulgada, escrita, analítica, rígida.
+D Lassalle, Schmitt, Kelsen: sociológico, político, jurídico.
+D Outorgadas: 1824, 1937 e 1967.
+D Elementos do Estado: povo, território e governo soberano.
+D Interpretação conforme: preserva a lei.
+R Uma Constituição só muda por 3/5 em dois turnos, e a lei, por maioria simples. Como se classifica quanto à mudança?|**Compare os processos:** o da Constituição é mais difícil.|**Conceito:** rigidez.|**Efeito:** permite controle das leis.|**Conclusão:** rígida.
+X Chamar 1988 de outorgada.|É promulgada.
+X Usar interpretação conforme contra texto claro.|O limite é a letra da norma.
+X Confundir forma de Estado com forma de governo.|Federação x República.
+Q Com suas palavras: por que a rigidez protege os direitos?
+V O que é concordância prática?|Harmonizar bens em conflito sem sacrificar um por inteiro.
+V Quem falou em fatores reais de poder?|Lassalle.
+V O preâmbulo obriga?|Não, segundo o STF.
+F CF: Preâmbulo, arts. 1º a 4º e 60.
+F CONC: Teoria do Estado e da Constituição.
+@CONST-10|Eficácia das normas e poder constituinte|Vale já ou espera a lei?|O direito que faltava regular
+O Classificar normas pela eficácia e distinguir os tipos de poder constituinte.
+S A Constituição diz que o servidor pode fazer greve “nos termos de lei específica”. Se a lei não vem, o direito some?
+Z Não. Toda norma tem algum efeito. Mas esta é de **eficácia limitada**: precisa da lei para render tudo.
+Z **Plena:** pronta para uso. **Contida:** pronta, mas a lei pode restringir. **Limitada:** depende da lei.
+M **Contida, exemplo:** profissão é livre, atendidas as qualificações da lei (art. 5º, XIII).
+M **Limitada:** de **princípio institutivo** (cria órgão) ou **programática** (metas, como erradicar a pobreza).
+M **Efeitos mínimos da limitada:** revoga o que contraria, barra lei contrária e orienta a interpretação.
+M **Remédio para a omissão:** mandado de injunção e ação direta por omissão. Na greve do servidor, o STF aplicou a lei da iniciativa privada.
+M **Originário:** inicial, ilimitado juridicamente, incondicionado. Sem direito adquirido contra ele.
+M **Derivado:** **reformador** (emenda), **revisor** (já usado, art. 3º do ADCT) e **decorrente** (Estados).
+M **Emenda (art. 60):** iniciativa de 1/3 da Câmara ou do Senado, Presidente ou mais da metade das Assembleias; **3/5, dois turnos, duas Casas**; sem sanção.
+M **Limites:** pétreas (federação, voto direto, secreto, universal e periódico, separação dos Poderes, direitos individuais); circunstanciais (intervenção, defesa, sítio); proposta rejeitada não volta na mesma sessão.
+M **Recepção:** lei antiga compatível continua; incompatível é revogada. **Repristinação** só expressa.
+P Contida nasce plena; a lei só **reduz**. Limitada nasce curta; a lei **amplia**.
+P Tratado de direitos humanos aprovado com rito de emenda vale como emenda.
+A Plena é lâmpada acesa; contida é lâmpada com dimmer; limitada é lâmpada esperando o fio.
+E “Brasília é a Capital Federal”: plena.
+E Cláusula pétrea pode ser ampliada, mas não abolida.
+N Três lâmpadas.|Eficácia.|Acesa=Plena;Com dimmer=Contida;Sem fio=Limitada|A lâmpada sem fio não faz nada; a norma limitada já impede lei contrária.
+D Emenda: 3/5, dois turnos, duas Casas.
+D Iniciativa: 1/3, Presidente ou mais da metade das Assembleias.
+D Não se emenda em intervenção, defesa ou sítio.
+D Originário: inicial e ilimitado.
+D Decorrente: Constituições estaduais.
+R Proposta de emenda acaba com o voto secreto. Pode ser votada?|**Tema:** voto secreto.|**Lista:** cláusula pétrea.|**Vedação:** nem deliberar proposta tendente a abolir.|**Conclusão:** não; parlamentar pode impetrar mandado de segurança.
+X Dizer que norma limitada não tem efeito.|Tem efeitos mínimos.
+X Mandar emenda à sanção.|As Mesas promulgam.
+X Dizer que lei anterior é inconstitucional.|É não recepcionada.
+Q Com suas palavras: qual a diferença entre contida e limitada?
+V O que é norma programática?|A que fixa metas ao Estado.
+V Quem exerce o poder decorrente?|Os Estados.
+V A emenda rejeitada volta quando?|Só na sessão legislativa seguinte.
+F CF: Arts. 5º, §§ 1º a 3º, 60 e ADCT, art. 3º.
+@CONST-11|Controle de constitucionalidade|Quem pode derrubar a lei|O juiz e o Supremo
+O Comparar o controle difuso e o concentrado e seus efeitos.
+S Você discute um tributo na Justiça e diz que a lei é inconstitucional. Qualquer juiz pode concordar?
+Z Pode, mas só **no seu caso**: é o controle **difuso**. Para tirar a lei de todos, é preciso o controle **concentrado**, no STF.
+Z **Vício formal:** erro no processo de fazer a lei. **Material:** conteúdo contrário à Constituição.
+M **Difuso:** qualquer juiz; efeito entre as partes; em regra, desde o início. No tribunal, **reserva de plenário** (art. 97, Súmula Vinculante 10). No STF, com **repercussão geral**.
+M **Senado** pode suspender a lei declarada inconstitucional no difuso (52, X).
+M **ADI:** lei federal ou estadual. **ADC:** só federal, com controvérsia. **ADO:** omissão. **ADPF:** preceito fundamental; alcança lei municipal e anterior a 1988; é **subsidiária**.
+M **Legitimados (103):** Presidente, Mesas do Senado, da Câmara e de Assembleia, Governador, PGR, Conselho Federal da OAB, partido com representação no Congresso, confederação sindical ou entidade de classe nacional.
+M **Pertinência temática:** exigida de Governador, Mesa de Assembleia, confederação e entidade de classe.
+M **Efeitos:** para todos, **vinculantes** (não para o Legislativo ao legislar), em regra retroativos. **Modulação:** 2/3 dos ministros.
+M **Preventivo:** comissões, veto. **Repressivo:** Judiciário e, por exceção, Congresso (susta decreto que exorbita).
+M **Estadual:** Tribunal de Justiça julga lei estadual e municipal diante da Constituição do Estado.
+P Lei municipal x Constituição Federal: cabe **ADPF** ou difuso, e não ADI no STF.
+P Desistência não se admite na ação direta.
+A O juiz troca a lâmpada da sua sala; o Supremo desliga a chave do prédio inteiro.
+E Turma do tribunal afasta lei sem levar ao plenário: viola a Súmula Vinculante 10.
+E STF fixa que a decisão vale só daqui para a frente: modulação.
+N A luz do prédio.|Os dois controles.|Sua sala=Entre as partes;Chave geral=Para todos;Desligar só amanhã=Modulação|A chave geral volta com um clique; a lei anulada, não.
+D ADI: federal e estadual. ADC: federal.
+D ADPF: municipal e anterior a 1988.
+D Modulação: 2/3.
+D Reserva de plenário: maioria absoluta.
+D Especial: Governador, Assembleia, confederação e entidade.
+R Governador da Bahia propõe ADI contra lei de São Paulo que prejudica empresas baianas. Pode?|**Legitimado?** Sim, Governador.|**Lei estadual?** Cabe ADI.|**Pertinência:** há interesse do seu Estado.|**Conclusão:** pode.
+X Propor ADI contra lei municipal no STF.|Use ADPF ou difuso.
+X Dar pertinência temática ao PGR.|É legitimado universal.
+X Dizer que o efeito vinculante impede nova lei.|O Legislativo pode legislar.
+Q Com suas palavras: por que o tribunal precisa do plenário?
+V O que é ADO?|Ação contra a falta de norma exigida pela Constituição.
+V Quantos votos para modular?|Dois terços.
+V Quem suspende a lei no difuso?|O Senado, se quiser.
+F CF: Arts. 52, X, 97, 102, 103 e 125, § 2º.
+F L9868: ADI, ADC, ADO e ADPF.
+@CONST-12|Legislativo, processo legislativo e TCU|Como nasce a lei e quem fiscaliza o dinheiro|Medida provisória
+O Percorrer o processo legislativo e aplicar as competências do TCU.
+S O Presidente editou uma medida provisória e o Congresso não votou. Ela dura quanto?
+Z **60 dias, prorrogáveis uma vez** por mais 60. O recesso não conta. Passou disso, perde a eficácia desde o começo.
+Z O **Congresso** tem duas Casas: Câmara (povo, voto proporcional) e Senado (Estados, três por Estado, oito anos).
+M **Lei ordinária:** maioria simples. **Complementar:** maioria absoluta, em matérias reservadas. **Emenda:** 3/5 em dois turnos.
+M **Sanção ou veto:** 15 dias úteis; silêncio é sanção. Veto por inconstitucionalidade ou interesse público; derruba-se por **maioria absoluta** de cada Casa, em sessão conjunta.
+M **Medida provisória:** relevância e urgência. **Não pode:** matéria de lei complementar, direito penal, processual, eleitoral, nacionalidade, orçamento (salvo crédito extraordinário), detenção de poupança. Tranca a pauta após 45 dias.
+M **Iniciativa privativa do Presidente:** cargos, regime de servidor, criação de ministérios. **Emenda parlamentar** não aumenta despesa nesses projetos.
+M **CPI:** 1/3 dos membros, fato determinado, prazo certo. Quebra sigilo bancário, mas não ordena interceptação telefônica nem prisão, salvo flagrante.
+M **Imunidades:** material (opinião, palavra e voto) e formal (prisão só em flagrante de crime inafiançável).
+M **TCU:** ajuda o Congresso. **Julga** contas de administradores; **aprecia** as do Presidente (parecer em 60 dias), que o Congresso julga.
+M **TCU também:** registra admissão e aposentadoria, multa, susta **ato**. **Contrato:** Congresso susta; se em 90 dias nada fizer, o Tribunal decide.
+M **Decisão com débito ou multa:** título executivo. **Composição:** nove ministros, 1/3 pelo Presidente, 2/3 pelo Congresso.
+M **EC 139:** os tribunais de contas são instituições **permanentes, essenciais ao controle externo**; é vedado extingui-los, criá-los ou instalá-los (art. 75).
+P MP rejeitada não volta na mesma sessão legislativa.
+P MP que aumenta imposto só vale no ano seguinte se virar lei até 31 de dezembro, com exceções.
+A O Congresso é o conselho da empresa; o TCU, a auditoria que lhe presta contas.
+E Presidente veta parte: pode vetar artigo, parágrafo, inciso ou alínea inteiros, não uma palavra.
+E Cidadão denuncia desvio ao TCU: pode.
+N Conselho e auditoria.|Congresso e TCU.|Conselho=Congresso;Auditoria=TCU;Parecer do balanço=Contas do Presidente|A auditoria é contratada; o TCU tem poderes próprios.
+D MP: 60 + 60 dias.
+D Veto cai: maioria absoluta.
+D CPI: 1/3, fato e prazo.
+D Contas: TCU julga gestores; Congresso, o Presidente.
+D Contrato: 90 dias.
+R Projeto recebido pelo Presidente numa segunda. Passaram 16 dias úteis sem resposta. O que houve?|**Prazo:** 15 dias úteis.|**Silêncio:** sanção tácita.|**Promulgação:** se ele não fizer em 48 horas, Presidente do Senado.|**Conclusão:** sancionado.
+X Dizer que o TCU julga as contas do Presidente.|Ele emite parecer.
+X Sustar contrato direto pelo TCU.|Primeiro o Congresso.
+X Usar MP para matéria de lei complementar.|É vedado.
+Q Com suas palavras: qual a diferença entre apreciar e julgar contas?
+V O que é sanção tácita?|Silêncio do Presidente por 15 dias úteis.
+V O que a CPI não pode?|Ordenar interceptação telefônica.
+V Quem compõe o TCU?|Nove ministros.
+F CF: Arts. 44 a 75.
+@CONST-13|Judiciário e funções essenciais|Quem julga o quê|STF ou STJ?
+O Distribuir competências e identificar garantias e órgãos.
+S Uma decisão contrariou a lei federal; outra, a Constituição. Para onde vai cada recurso?
+Z **Lei federal:** recurso **especial**, no STJ. **Constituição:** recurso **extraordinário**, no STF.
+Z O **STF** guarda a Constituição (11 ministros). O **STJ** unifica a lei federal (no mínimo 33).
+M **Garantias do juiz:** vitaliciedade (dois anos no 1º grau), inamovibilidade, irredutibilidade de subsídio.
+M **Vedações:** outro cargo, salvo um de professor; custas; atividade político-partidária; advogar no mesmo juízo antes de três anos do afastamento.
+M **STF, originária:** crimes comuns do Presidente, parlamentares e ministros; ações diretas; conflito entre União e Estados.
+M **STJ, originária:** crimes comuns de Governadores; homologa sentença estrangeira.
+M **Juiz federal (109):** causas da União, autarquias e **empresas públicas** federais. **Não** sociedade de economia mista. Fora: falência, acidente do trabalho, Eleitoral e Trabalho.
+M **Execução fiscal da União:** Justiça Federal.
+M **CNJ:** controla administração, finanças e deveres; não julga processos.
+M **Súmula vinculante:** STF, 2/3, após decisões reiteradas em matéria constitucional; descumprir gera **reclamação**.
+M **AGU** representa a União; a **Procuradoria-Geral da Fazenda Nacional** cobra a dívida ativa tributária.
+M **Defensoria:** necessitados, autonomia. **Advogado:** indispensável, inviolável no exercício, nos limites da lei.
+M **Quinto constitucional:** 1/5 dos TRFs e TJs vem do Ministério Público e da advocacia.
+P Banco do Brasil (economia mista): Justiça **Estadual**. Caixa (empresa pública): **Federal**.
+P Recurso extraordinário exige repercussão geral; especial, relevância, conforme regulação legal.
+A Dois árbitros de vídeo: um só olha o regulamento geral (STF); o outro, as regras do campeonato (STJ).
+E Governador acusado de crime comum: STJ.
+E Contribuinte contra a Receita: Justiça Federal.
+N Dois árbitros.|STF e STJ.|Regulamento geral=Constituição;Regras do campeonato=Lei federal;Lance decidido em campo=Instâncias comuns|No jogo é na hora; no processo, só depois das instâncias.
+D STF: 11. STJ: mínimo de 33.
+D RE: Constituição. REsp: lei federal.
+D 109: União, autarquia, empresa pública federal.
+D Vitaliciedade: dois anos.
+D Súmula vinculante: 2/3.
+R Ação contra o Banco do Brasil por cobrança indevida. Onde?|**Natureza:** sociedade de economia mista.|**Art. 109:** não a cita.|**Sem interesse da União.**|**Conclusão:** Justiça Estadual.
+X Mandar Governador ao STF.|Crime comum é no STJ.
+X Dizer que o CNJ reforma sentença.|Só controla administração e deveres.
+X Dar à AGU a dívida tributária.|É da Procuradoria da Fazenda.
+Q Com suas palavras: por que há dois tribunais no topo?
+V O que é o quinto constitucional?|Vagas para advogados e membros do Ministério Público.
+V O que garante a inamovibilidade?|O juiz não é removido sem motivo de interesse público.
+V Quem homologa sentença estrangeira?|O STJ.
+F CF: Arts. 92 a 126 e 131 a 135.
+@CONST-14|Estado de defesa, de sítio e Forças Armadas|Quando a normalidade acaba|Primeiro decreta ou primeiro pede?
+O Comparar as duas medidas e as regras das Forças Armadas.
+S Uma enchente enorme ameaça a ordem em uma região. O Presidente pode agir antes do Congresso?
+Z Sim: no **estado de defesa**, decreta e envia ao Congresso em **24 horas**. No **estado de sítio**, precisa pedir **autorização antes**.
+Z Defesa: **local** e menos grave. Sítio: **nacional**, ou quando a defesa não bastou, ou guerra.
+M **Ouvem-se** o Conselho da República e o de Defesa Nacional, sem obrigar.
+M **Defesa, prazo:** até 30 dias, prorrogável **uma** vez. Congresso decide em 10 dias, por maioria absoluta.
+M **Defesa, medidas:** restringir reunião, sigilo de correspondência e de comunicação; usar bens públicos em calamidade. Prisão pelo executor até 10 dias, comunicada ao juiz.
+M **Sítio, casos:** comoção grave nacional ou ineficácia da defesa: 30 dias por vez, prorrogável. **Guerra ou agressão armada:** todo o tempo.
+M **Sítio, medidas (caso I):** ficar em local certo, detenção em prédio não comum, restrição a correspondência e imprensa, suspender reunião, busca em domicílio, intervir em serviços, requisitar bens.
+M **Controle:** cinco parlamentares acompanham. O Congresso continua funcionando. Abusos são punidos depois.
+M **Durante:** não se emenda a Constituição.
+M **Forças Armadas:** hierarquia e disciplina, sob o Presidente. Defendem a Pátria, os poderes e, por iniciativa de um deles, a lei e a ordem.
+M **Militar:** sem sindicato, sem greve; na ativa, sem partido. Punição disciplinar: sem habeas corpus quanto ao **mérito**.
+M **Serviço militar** obrigatório; mulheres e clérigos isentos em tempo de paz.
+P Preso no estado de defesa não pode ficar incomunicável.
+P As Forças Armadas não são poder moderador (STF).
+A Defesa é interditar um andar; sítio é evacuar o prédio e, por isso, precisa do aval do conselho antes.
+E Defesa prorrogada e ainda sem solução: sítio.
+E Reservista alega crença: serviço alternativo.
+N Emergência no prédio.|As medidas.|Interditar o andar=Defesa;Evacuar tudo=Sítio;Conselho avisado depois=24 horas;Conselho consultado antes=Autorização|No prédio decide o síndico; aqui há controle do Congresso.
+D Defesa: decreta, depois Congresso em 24 h.
+D Sítio: autorização prévia.
+D 30 + 30 dias na defesa.
+D Maioria absoluta nos dois.
+D Militar: greve e sindicato proibidos.
+R Defesa decretada em 1º de junho por 30 dias e prorrogada por 30. A crise continua. O que fazer?|**Prorrogações da defesa:** só uma.|**Medida ineficaz:** hipótese de sítio.|**Procedimento:** pedir autorização ao Congresso.|**Conclusão:** estado de sítio.
+X Decretar sítio e só avisar.|Precisa de autorização prévia.
+X Prorrogar a defesa sem limite.|Só uma vez.
+X Fechar o Congresso no sítio.|Ele permanece em funcionamento.
+Q Com suas palavras: por que o sítio exige autorização antes?
+V Quantos dias tem o Congresso para decidir sobre a defesa?|Dez.
+V Quem comanda as Forças Armadas?|O Presidente da República.
+V O militar pode fazer greve?|Não.
+F CF: Arts. 60, § 1º, e 136 a 143.
+@CONST-15|Tributação, repartição e orçamento|De onde vem, para onde vai e quem autoriza|Três leis do orçamento
+O Aplicar as regras de orçamento, repartição e finanças públicas.
+S O governo quer construir uma estrada em três anos. Em que lei isso precisa estar?
+Z No **plano plurianual (PPA)**, porque passa de um ano. Depois, na **LDO**, como prioridade, e na **LOA**, com o dinheiro.
+Z As três são de iniciativa do **Executivo** e votadas pelo Legislativo.
+M **PPA:** quatro anos, regionalizado. **LDO:** metas, orienta a LOA, muda a lei tributária se for o caso. **LOA:** fiscal, investimento das estatais e seguridade.
+M **Exclusividade:** a LOA só traz receita e despesa, com exceção de crédito suplementar e operação de crédito.
+M **Emendas à LOA:** compatíveis com PPA e LDO, com recurso de **anulação de despesa** (menos pessoal, dívida e transferências constitucionais). Emendas individuais e de bancada são impositivas, nos limites da CF.
+M **Vedações (167):** começar programa fora da LOA; gastar além do crédito; **regra de ouro**; vincular imposto (salvo saúde, educação, administração tributária e garantias); crédito ilimitado.
+M **Créditos:** suplementar (reforça), especial (cria), extraordinário (imprevisível e urgente, por MP).
+M **Repartição:** Estado recebe 20% do residual e o IR que retém. Município: IR que retém, 50% do ITR (100% se fiscaliza), 50% do IPVA, 25% do ICMS. Fundos: parte do IR e do IPI.
+M **Reforma (EC 132):** IBS, CBS e Imposto Seletivo; comitê gestor; transição até 2033.
+M **EC 143:** regras de responsabilidade nos arts. 164-B e 164-C: norma que cria despesa ou renúncia exige estimativa e compensação, sob pena de nulidade.
+M **Banco Central:** emite moeda; não empresta ao Tesouro; pode negociar títulos para regular a moeda.
+P Imposto não se vincula a despesa; taxa e contribuição, sim, têm destino.
+P Crédito extraordinário é o único por medida provisória.
+A PPA é o plano da casa própria; LDO, a lista do ano; LOA, o dinheiro separado no envelope.
+E Terremoto: crédito extraordinário.
+E Município retém IR do servidor: fica com ele.
+N Planejar a casa.|As três leis.|Projeto de quatro anos=PPA;Prioridades do ano=LDO;Envelope=LOA|A família muda de ideia; o orçamento exige nova lei.
+D PPA: quatro anos. LOA: um ano.
+D IPVA: 50% ao Município.
+D ICMS: 25% aos Municípios.
+D ITR: 50% ou 100%.
+D Regra de ouro: crédito ≤ despesa de capital.
+R A LOA previu 10 milhões para uma escola e faltaram 2. Qual crédito?|**Despesa já existe?** Sim.|**Falta dinheiro:** reforço.|**Nome:** suplementar.|**Conclusão:** crédito suplementar, com indicação de recurso.
+X Usar crédito especial para reforço.|Especial cria despesa nova.
+X Vincular IPVA a estradas.|Imposto não se vincula, em regra.
+X Dizer que o Banco Central financia o Tesouro.|É proibido.
+Q Com suas palavras: por que há três leis e não uma?
+V O que é exclusividade?|LOA só com receita e despesa, salvo exceções.
+V Qual parte do ITR vai ao Município que fiscaliza?|100%.
+V Quem propõe a LOA?|O Executivo.
+F CF: Arts. 145 a 169, com as EC nº 132/2023 e nº 143/2026.
+@CONST-16|Ordem econômica, disposições gerais e ADCT|Livre iniciativa com limites|O Estado pode ter empresa?
+O Aplicar os princípios da ordem econômica e a natureza do ADCT.
+S O governo quer abrir uma padaria para vender pão barato. Pode?
+Z Em regra, não. A economia é da **iniciativa privada**. O Estado só explora direto por **segurança nacional** ou **relevante interesse coletivo**, na forma da lei.
+Z **Fundamentos:** valorização do trabalho humano e livre iniciativa. **Fim:** existência digna, conforme a justiça social.
+M **Princípios (170):** soberania, propriedade privada, função social, livre concorrência, defesa do consumidor, do meio ambiente, redução de desigualdades, pleno emprego, tratamento favorecido a pequenas empresas.
+M **Exercício livre** de atividade, sem autorização, salvo lei.
+M **Estatal em concorrência:** regime das privadas, inclusive tributos; sem privilégio fiscal exclusivo (173, § 2º).
+M **Estado regulador (174):** fiscaliza, incentiva e planeja; o plano **obriga** o setor público e **indica** ao privado.
+M **Serviço público (175):** direto ou por concessão e permissão, **sempre com licitação**.
+M **Monopólio da União (177):** petróleo, gás, refino, transporte marítimo e nuclear; pode contratar empresas, menos em boa parte do nuclear.
+M **Política urbana:** plano diretor para cidades com mais de 20 mil habitantes; parcelamento compulsório, IPTU progressivo e desapropriação, nessa ordem.
+M **Reforma agrária:** imóvel que descumpre a função social; títulos da dívida agrária; pequena e média propriedade de quem não tem outra e a produtiva ficam fora.
+M **Sistema financeiro:** serve ao desenvolvimento e à coletividade.
+M **ADCT:** normas de transição, com valor constitucional; emendas podem alterá-las.
+P Lei reprime abuso de poder econômico; tamanho grande, por si, não é ilícito.
+P Usucapião não alcança bem público.
+A O Estado é o juiz do campeonato; só entra em campo em caso muito especial, e joga com as mesmas regras.
+E Empresa pública que vende seguro paga tributo como as demais.
+E Terreno vazio no centro: parcelar, IPTU progressivo, desapropriar.
+N O campeonato.|Ordem econômica.|Times=Empresas;Juiz=Estado regulador;Juiz que entra em campo=Estatal|Juiz não faz gol; a estatal pode ter lucro.
+D Fundamentos: trabalho e livre iniciativa.
+D 173: segurança nacional ou interesse coletivo relevante.
+D 174: obriga o público, indica ao privado.
+D 175: sempre por licitação.
+D ADCT: valor constitucional.
+R Lei isenta de imposto só a estatal que vende combustível ao lado de concorrentes. Vale?|**Atividade:** econômica em concorrência.|**Regra:** sem privilégio não extensivo.|**Texto:** art. 173, § 2º.|**Conclusão:** inconstitucional.
+X Tratar redução de desigualdade como fundamento.|É princípio.
+X Conceder serviço público sem licitação.|O texto diz “sempre”.
+X Dizer que o ADCT vale menos.|Tem valor constitucional.
+Q Com suas palavras: quando o Estado pode ser empresário?
+V O que vem depois do parcelamento compulsório?|IPTU progressivo no tempo.
+V O plano do governo obriga empresas?|Não; é indicativo.
+V Quem detém o monopólio do petróleo?|A União.
+F CF: Arts. 170 a 192 e ADCT.

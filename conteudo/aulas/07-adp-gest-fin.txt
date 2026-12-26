@@ -1,0 +1,406 @@
+@ADP-01|Três modelos de Administração Pública|Patrimonial, burocrático e gerencial|O cargo do primo
+O Comparar os modelos e situar as reformas brasileiras.
+S O prefeito nomeia o primo porque “a prefeitura é da família”. Que modelo é esse?
+Z É o **patrimonialismo**: o governante trata o público como seu.
+Z A **burocracia** veio combater isso, com regras, carreira, hierarquia e impessoalidade. O controle é prévio, sobre os **meios**.
+Z O **gerencialismo** aproveita a burocracia e muda o foco para **resultados**.
+M **Brasil:** DASP e reforma dos anos 1930 (burocrática); Decreto-Lei 200/1967 (descentralização, primeiros traços gerenciais); Plano Diretor de 1995, com Bresser-Pereira (gerencial).
+M **Quatro setores do Plano Diretor:** núcleo estratégico, atividades exclusivas, serviços não exclusivos e produção para o mercado.
+M **Disfunções da burocracia (Merton):** apego à regra, papelório, resistência à mudança.
+M **Três fases gerenciais:** gerencialismo puro (custo, eficiência), **consumerism** (qualidade, cliente) e **Public Service Orientation** (cidadania, equidade).
+M **Instrumentos:** contrato de gestão, agências, metas, indicadores.
+M **Novo Serviço Público e governança:** o cidadão participa e coproduz.
+M **Modelo societal:** conselhos e orçamento participativo.
+P Os modelos convivem; um não apagou o outro.
+P Gerencialismo não elimina concurso nem controle; muda a ênfase para depois, nos resultados.
+P Cliente recebe serviço; **cidadão** tem direitos e deveres.
+A É uma casa: no patrimonial, o dono faz o que quer; no burocrático, há regulamento para tudo; no gerencial, pergunta-se se a casa funciona.
+E Exigir três carimbos sem utilidade: disfunção burocrática.
+E Agência com meta e autonomia: gerencial.
+N Regras de uma casa.|Os modelos.|Casa é minha=Patrimonial;Regulamento na parede=Burocrático;Casa que funciona=Gerencial|Casa tem dono; o Estado, não.
+D Patrimonial: confusão entre público e privado.
+D Burocrático: controle dos meios.
+D Gerencial: controle dos resultados.
+D 1995: Plano Diretor, Bresser-Pereira.
+D Consumerism: qualidade e cliente.
+R Um órgão premia equipes que reduzem a fila, mantendo concurso e licitação. Modelo?|**Regra e carreira:** herança burocrática.|**Foco:** resultado para o usuário.|**Convivência:** possível.|**Conclusão:** gerencial, apoiado na burocracia.
+X Dizer que burocracia é sinônimo de lentidão.|Isso é disfunção.
+X Dizer que o gerencial acabou com a burocracia.|Ele a flexibiliza.
+X Pôr o DASP nos anos 1990.|É dos anos 1930.
+Q Com suas palavras: o que a burocracia corrigiu e o que ela piorou?
+V Quem formulou o Plano Diretor?|Bresser-Pereira.
+V O que é contrato de gestão?|Metas em troca de autonomia.
+V Qual a ênfase da PSO?|Cidadania e equidade.
+F CONC: Modelos de administração pública e reformas.
+@ADP-02|Governança pública|Quem dirige e quem executa|Avaliar, direcionar e monitorar
+O Distinguir governança de gestão e aplicar o Decreto nº 9.203/2017.
+S O comitê define prioridades e acompanha metas. A equipe faz o serviço. Quem governa?
+Z **Governança** define a direção e supervisiona: avaliar, direcionar, monitorar. **Gestão** planeja, executa e controla o dia a dia.
+Z O comitê faz governança; a equipe, gestão.
+M **Decreto 9.203/2017, conceito:** mecanismos de **liderança, estratégia e controle** para avaliar, direcionar e monitorar a gestão.
+M **Seis princípios:** capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, transparência.
+M **Valor público:** resultado que atende ao interesse da sociedade.
+M **Diretrizes:** foco no cidadão, simplificação, decisão por evidência, custo-benefício antes de criar política ou incentivo.
+M **Alta administração:** implanta e mantém a governança; gestão de riscos, controles e auditoria interna com foco em agregar valor.
+M **Integridade:** programa com comprometimento da alta administração, unidade responsável e análise de riscos.
+M **Agente-principal:** quem age sabe mais que quem manda; daí controle e transparência.
+M **Rede:** governo, empresas e sociedade cooperam.
+P Liderança, estratégia e controle são **mecanismos**; avaliar, direcionar e monitorar são **funções**.
+P **Governabilidade** é apoio político; **governança** é capacidade de fazer.
+A No navio, o capitão define o rumo e confere a rota; a tripulação faz o navio andar.
+E Exigir estudo de custos antes de criar incentivo fiscal: diretriz do decreto.
+E Conselho com sociedade civil: rede.
+N Um navio.|Governança e gestão.|Capitão=Governança;Tripulação=Gestão;Apoio dos passageiros=Governabilidade|O capitão tem comando único; no Estado, há vários controles.
+D Funções: avaliar, direcionar e monitorar.
+D Mecanismos: liderança, estratégia e controle.
+D Seis princípios do decreto.
+D Governabilidade: condições políticas.
+D Integridade: alta administração comprometida.
+R Órgão tem apoio do Congresso, mas não consegue implantar nada. O que falta?|**Apoio político:** existe.|**Isso é:** governabilidade.|**Falta:** capacidade de execução e direção.|**Conclusão:** governança.
+X Trocar mecanismo por função.|Estratégia é mecanismo; monitorar é função.
+X Confundir governança com governo.|Ela serve a qualquer organização.
+X Achar que risco é só da auditoria.|A alta administração responde.
+Q Com suas palavras: quem governa e quem gerencia no seu trabalho?
+V O que é valor público?|Resultado útil à sociedade.
+V O que é melhoria regulatória?|Fazer e rever normas com evidência e consulta.
+V O que causa o problema agente-principal?|Informação e interesses diferentes.
+F D9203: Arts. 2º a 6º e 17 a 19.
+@ADP-03|Transparência, accountability e controle social|Mostrar, explicar e responder|A planilha que ninguém entende
+O Classificar os tipos de accountability e aplicar os instrumentos de participação.
+S O órgão publicou o gasto em uma foto borrada. Cumpriu a transparência?
+Z Não de verdade. Transparência é informação **clara, acessível e reutilizável**.
+Z **Accountability** vai além: prestar contas **e** poder ser responsabilizado.
+M **Vertical:** cidadão sobre governo, sobretudo pelo voto. **Horizontal:** um órgão sobre outro (tribunal de contas, controladoria). **Societal:** imprensa e organizações.
+M **Transparência ativa:** publica sem pedido. **Passiva:** responde a pedido.
+M **LAI:** sem exigir motivo; prazo de 20 dias, prorrogável por 10; informação pessoal íntima, até 100 anos.
+M **Ouvidoria (Lei 13.460/2017):** recebe manifestações; não se pode exigir motivo; resposta em 30 dias, prorrogável uma vez.
+M **Conselhos de políticas públicas:** paritários em geral; podem ser deliberativos ou consultivos.
+M **Audiência e consulta pública:** ouvem a sociedade; em regra não obrigam a decisão, mas pedem resposta.
+M **Orçamento participativo:** população indica prioridades; a lei continua com o Legislativo.
+M **Denúncia ao TCU:** cidadão, partido, associação ou sindicato (CF, art. 74, § 2º).
+P Accountability sem punição possível é incompleta.
+P Controle social não substitui o institucional; os dois se somam.
+A Transparência é a vitrine; accountability é poder devolver o produto com defeito.
+E Reportagem força a revisão de um contrato: societal.
+E TCU julga contas: horizontal.
+N Loja com vitrine.|Transparência e accountability.|Vitrine limpa=Transparência;Nota fiscal=Prestação de contas;Troca do produto=Responsabilização|Na loja você escolhe outra; o Estado é um só.
+D Vertical: voto. Horizontal: órgãos. Societal: sociedade.
+D LAI: 20 + 10 dias.
+D Ouvidoria: 30 + 30 dias.
+D Motivo do pedido: não se exige.
+D Denúncia ao TCU: art. 74, § 2º.
+R Pedido de informação foi negado porque o cidadão não disse para que queria. Certo?|**Regra:** é vedado exigir motivo.|**Base:** LAI, art. 10, § 3º.|**Direito:** decisão fundamentada e recurso.|**Conclusão:** recusa ilegal.
+X Chamar voto de accountability horizontal.|É vertical.
+X Dizer que transparência é só publicar.|Precisa ser compreensível.
+X Dizer que a audiência pública decide.|Ela subsidia.
+Q Com suas palavras: qual a diferença entre transparência e accountability?
+V O que é transparência ativa?|Divulgar sem ser pedido.
+V Quem faz accountability societal?|Imprensa, organizações e movimentos.
+V Quem aprova o orçamento?|O Legislativo.
+F LAI: Arts. 3º, 8º, 10, 11 e 31.
+F L13460: Arts. 9º a 17.
+F CF: Art. 74, § 2º.
+@ADP-04|Governo digital e serviços ao usuário|Um login, um dado, menos papel|O documento que o governo já tem
+O Aplicar os princípios do governo digital e os direitos do usuário.
+S O órgão pede certidão que outro órgão federal já guarda. Você precisa levar?
+Z Não. Pela Lei nº 14.129/2021, não se exige prova de fato **já comprovado** nem documento que o governo pode consultar.
+Z Digitalizar não é pôr formulário na tela; é **simplificar** antes.
+M **Princípios:** simplificação, serviço digital acessível, plataforma única, dados compartilhados, transparência, proteção de dados, linguagem clara.
+M **Presencial continua**, conforme o serviço e o público.
+M **CPF ou CNPJ** como número suficiente de identificação nos serviços.
+M **Interoperabilidade:** sistemas conversam. **Dados abertos:** formato reutilizável. **Governo como plataforma:** infraestrutura para outros criarem serviços.
+M **Laboratórios de inovação:** testam soluções com usuários.
+M **Carta de Serviços:** o que é, requisitos, etapas, prazo máximo, forma de atendimento.
+M **Direitos do usuário (Lei 13.460/2017):** respeito, escolha do meio quando houver, acesso aos próprios dados, avaliação dos serviços ao menos anual.
+M **Acessibilidade e inclusão:** leitor de tela, contraste, canais alternativos.
+P Digital não elimina quem não tem internet: canal alternativo é obrigação.
+P Compartilhar dado entre órgãos respeita a LGPD.
+A É a receita guardada no sistema da farmácia: você não traz o papel de novo a cada compra.
+E Conta única para vários serviços: evita recadastro.
+E Site sem descrição de imagem: falha de acessibilidade.
+N Farmácia com cadastro.|Governo digital.|Cadastro único=Login único;Receita no sistema=Interoperabilidade;Balcão aberto=Atendimento presencial|A farmácia é uma empresa; o governo tem milhares de sistemas.
+D Lei 14.129/2021: governo digital.
+D Lei 13.460/2017: usuário.
+D Identificação: CPF ou CNPJ.
+D Carta de Serviços: requisitos, etapas e prazo.
+D Pesquisa de satisfação: ao menos anual.
+R Idoso sem celular procura o balcão, e o servidor diz “só pelo aplicativo”. Correto?|**Regra:** digital de preferência.|**Garantia:** atendimento presencial, conforme o caso.|**Público:** pessoa sem acesso.|**Conclusão:** deve haver alternativa.
+X Digitalizar mantendo etapa inútil.|Primeiro simplifique.
+X Exigir documento já entregue.|É vedado.
+X Achar que dado aberto inclui dado pessoal.|Há limites da LGPD.
+Q Com suas palavras: o que vem antes de digitalizar um serviço?
+V O que é interoperabilidade?|Sistemas trocarem dados.
+V O que traz a Carta de Serviços?|Serviços, requisitos, etapas e prazos.
+V Para que serve o login único?|Evitar vários cadastros.
+F L14129: Arts. 3º, 4º, 14 a 28 e 44.
+F L13460: Arts. 5º a 7º e 23.
+@ADP-05|Inovação em serviços públicos|Da ideia ao valor|Testar antes de gastar
+O Descrever as etapas da inovação e do redesenho de processos.
+S Uma equipe criou um aplicativo bonito que ninguém usa. Inovou?
+Z Não. **Inovar** é implementar algo novo ou melhorado que **gera valor**. Ideia sem uso é só ideia.
+Z O começo é entender o usuário, e não escolher a tecnologia.
+M **Design thinking:** empatia, definição, ideação, protótipo e teste. Pode ir e voltar.
+M **MVP:** versão simples para aprender rápido.
+M **Redesenho:** mapear o processo atual (**AS-IS**), achar gargalos, desenhar o futuro (**TO-BE**), testar, implantar, medir.
+M **Incremental:** melhora aos poucos. **Radical:** muda a lógica do serviço.
+M **Cocriação:** usuário constrói junto. **Aberta:** ideias de fora, como desafios e startups.
+M **Barreiras:** aversão ao risco, normas rígidas, cultura, falta de recursos. **Ajudam:** liderança, laboratório, teste controlado, tolerância a erro honesto.
+M **Tecnologia:** robô para tarefa repetitiva; inteligência artificial para triagem, com revisão humana.
+M **Medir:** tempo, custo, satisfação, resultado para o usuário.
+P Automatizar processo ruim só o torna ruim mais rápido.
+P Indicador de esforço (reuniões, telas) não prova valor.
+A É cozinhar para visitas: pergunte o que gostam, faça uma porção, provem, ajuste; só depois faça a panela grande.
+E Certidão que levava dez dias e sai na hora: inovação com valor.
+E Piloto em uma unidade: teste controlado.
+N Cozinhar para visitas.|Design thinking.|Perguntar o gosto=Empatia;Porção de prova=Protótipo;Provar=Teste;Panela cheia=Escala|A visita prova uma vez; o serviço precisa de melhoria contínua.
+D Inovação: novo ou melhorado + implantado + valor.
+D Etapas: empatia, definição, ideação, protótipo e teste.
+D AS-IS: atual. TO-BE: futuro.
+D MVP: aprender cedo.
+D Barreira principal: aversão ao risco.
+R Antes de digitalizar, a equipe notou três conferências iguais do mesmo dado. O que fazer?|**AS-IS:** três conferências.|**Valor:** só uma agrega.|**TO-BE:** eliminar duas.|**Conclusão:** simplificar e depois digitalizar.
+X Começar pela tecnologia.|Comece pelo problema.
+X Chamar toda novidade de inovação.|Precisa gerar valor.
+X Lançar para todos sem teste.|Use protótipo ou piloto.
+Q Com suas palavras: por que testar pequeno economiza dinheiro público?
+V O que é MVP?|Versão mínima para testar com usuários.
+V O que é cocriação?|Construir com o usuário.
+V O que se faz na empatia?|Observar e ouvir.
+F CONC: Inovação, design thinking e redesenho de processos.
+F L14129: Laboratórios de inovação, arts. 44 e 45.
+@ADP-06|Ciclo de políticas públicas|Da agenda à avaliação|Produto não é impacto
+O Ordenar as fases e distinguir produto, resultado e impacto.
+S O programa formou mil alunos, mas ninguém conseguiu emprego. Deu certo?
+Z Entregou o **produto** (alunos formados), mas não o **resultado** (emprego e renda).
+Z O ciclo tem cinco fases: **agenda, formulação, implementação, monitoramento e avaliação**. Na vida real, elas se misturam.
+M **Agenda:** problema que ganha atenção. **Formulação:** objetivos, alternativas, custos. **Implementação:** execução, com burocratas de nível de rua.
+M **Monitoramento:** contínuo. **Avaliação:** pontual, julga mérito e efeito. Pode ser ex ante, durante ou ex post.
+M **Modelo lógico:** insumo → atividade → produto → resultado → impacto.
+M **Avaliação de impacto:** compara com o **contrafactual**, o que teria ocorrido sem a política.
+M **Tipos (Lowi):** distributiva, redistributiva, regulatória e constitutiva.
+M **Top-down:** de cima para baixo. **Bottom-up:** considera quem executa e quem recebe.
+M **Focalização:** erro de inclusão (atende quem não precisa) e de exclusão (deixa de fora quem precisa).
+M **Eficiência** (meios), **eficácia** (meta), **efetividade** (efeito na realidade).
+P Monitorar não é avaliar.
+P Comparar antes e depois não prova impacto: outras causas podem ter agido.
+A É um tratamento: diagnóstico, escolha do remédio, uso, acompanhamento e exame final.
+E Bolsa a famílias pobres: redistributiva.
+E Lei de trânsito: regulatória.
+N Um tratamento.|O ciclo.|Queixa=Agenda;Escolha do remédio=Formulação;Tomar=Implementação;Medir a febre=Monitoramento;Exame final=Avaliação|O paciente é um; a política atinge muita gente diferente.
+D Cinco fases do ciclo.
+D Produto: entrega. Resultado: efeito direto. Impacto: mudança ampla.
+D Contrafactual: o que ocorreria sem a política.
+D Lowi: quatro tipos.
+D Inclusão x exclusão: erros de focalização.
+R Curso reduziu a evasão em 5 pontos; em escolas iguais sem o curso, caiu 3. Qual o efeito?|**Com a política:** 5.|**Contrafactual estimado:** 3.|**Diferença:** 2.|**Conclusão:** 2 pontos atribuíveis ao curso.
+X Medir sucesso só por entregas.|Olhe resultados.
+X Pôr avaliação só no fim.|Há avaliação ex ante.
+X Achar que a agenda inclui todo problema.|Só o que ganha atenção.
+Q Com suas palavras: qual a diferença entre produto e resultado?
+V O que é efetividade?|Mudança real produzida.
+V O que é política redistributiva?|A que transfere renda ou recursos entre grupos.
+V O que é monitoramento?|Acompanhamento contínuo da execução.
+F CONC: Ciclo de políticas públicas, modelo lógico e avaliação.
+@GEST-09|Teorias da administração|Cada uma olhou para um pedaço|O cronômetro e a conversa
+O Associar cada teoria ao seu foco e aos seus autores.
+S Uma fábrica cronometra gestos; outra melhora o clima entre colegas. As duas querem produzir mais. Quem são os pais dessas ideias?
+Z **Taylor** olhou a **tarefa**: tempos, movimentos, incentivo por produção. **Fayol** olhou a **estrutura**: funções e princípios.
+Z **Mayo**, em Hawthorne, percebeu as **pessoas**: grupo, atenção e pertencimento influem na produção.
+M **Fayol:** prever, organizar, comandar, coordenar e controlar. Quatorze princípios, como unidade de comando.
+M **Ford:** linha de montagem e produção em massa.
+M **Weber (burocracia):** normas, hierarquia, impessoalidade, mérito.
+M **Comportamental:** motivação e decisão. Maslow, McGregor (teorias X e Y), Simon (racionalidade limitada).
+M **Estruturalista:** une formal e informal e olha o ambiente.
+M **Sistêmica (Bertalanffy, Katz e Kahn):** sistema aberto, entradas, processo, saídas, retorno, homeostase, entropia, equifinalidade.
+M **Contingencial:** não há um melhor jeito único. Ambiente estável: mecânica; instável: orgânica (Burns e Stalker). Estratégia define estrutura (Chandler); tecnologia importa (Woodward).
+M **Neoclássica (Drucker):** administração por objetivos.
+P Taylor: ênfase na tarefa. Fayol e Weber: estrutura. Mayo: pessoas. Sistêmica: ambiente e interação.
+P “Tudo depende” é contingencial.
+A São cegos ao redor do elefante: um pegou a pata, outro a tromba. A visão completa junta as partes.
+E Mudar a estrutura porque o mercado mudou: contingencial.
+E Remuneração por peça: Taylor.
+N O elefante e os cegos.|As teorias.|Pata=Tarefa;Tromba=Estrutura;Orelha=Pessoas;Elefante na floresta=Ambiente|O elefante não muda; a organização, sim.
+D Taylor: tarefa. Fayol: estrutura.
+D Mayo: relações humanas.
+D Weber: burocracia.
+D Sistema aberto: troca com o ambiente.
+D Contingência: se o ambiente muda, a forma muda.
+R Startup em mercado instável, com poucas regras e equipes flexíveis. Qual estrutura e teoria?|**Ambiente:** instável.|**Estrutura:** flexível.|**Nome:** orgânica.|**Conclusão:** teoria contingencial, Burns e Stalker.
+X Dar a Fayol o estudo de tempos.|É de Taylor.
+X Dizer que Hawthorne provou a importância da luz.|Destacou o fator social.
+X Dizer que a sistêmica vê a empresa fechada.|É sistema aberto.
+Q Com suas palavras: por que não existe uma única melhor forma de administrar?
+V O que é homeostase?|Equilíbrio do sistema.
+V O que diz a teoria Y?|Pessoas podem gostar de trabalhar e se dirigir.
+V Quem defendeu a administração por objetivos?|Drucker.
+F CONC: Teorias da administração.
+@GEST-10|Planejar, organizar, dirigir e controlar|As funções e os níveis de planejamento|Aonde ir e como chegar
+O Aplicar as quatro funções e os três níveis de planejamento.
+S A diretoria decide “ser referência em cinco anos”; o gerente planeja o ano; o chefe faz a escala da semana. São o mesmo tipo de plano?
+Z Não. **Estratégico:** toda a organização, longo prazo. **Tático:** uma área, médio prazo. **Operacional:** tarefa, curto prazo.
+Z As funções formam um ciclo: **planejar, organizar, dirigir e controlar**.
+M **Planejar:** objetivos e caminhos. **Organizar:** dividir tarefas, autoridade e recursos. **Dirigir:** liderar, comunicar, motivar. **Controlar:** medir, comparar, corrigir.
+M **Missão:** por que existe. **Visão:** aonde quer chegar. **Valores:** como age.
+M **SWOT:** forças e fraquezas (internas), oportunidades e ameaças (externas).
+M **BSC:** finanças, clientes, processos internos, aprendizado e crescimento.
+M **Metas SMART:** específica, mensurável, atingível, relevante e com prazo.
+M **OKR:** objetivo inspirador e resultados-chave medidos.
+M **Porter:** cinco forças; estratégias de custo, diferenciação e foco.
+M **Controle:** preventivo, simultâneo e posterior. **PDCA:** planejar, fazer, verificar, agir.
+P Interno você controla; externo, não. Concorrente novo é ameaça, e não fraqueza.
+P Prazo sozinho não define o nível; olhe a **abrangência**.
+A Viagem de carro: destino (estratégico), rota do dia (tático), próxima curva (operacional); o painel é o controle.
+E Servidores experientes: força.
+E Nova lei que amplia o serviço: oportunidade ou ameaça.
+N Viagem de carro.|Os níveis.|Destino=Estratégico;Trecho do dia=Tático;Curva à frente=Operacional;Painel=Controle|Na viagem um dirige; na organização, todos participam.
+D Funções: PODC.
+D SWOT: interno (S, W), externo (O, T).
+D BSC: quatro perspectivas.
+D Controle: antes, durante e depois.
+D Visão: futuro. Missão: razão de ser.
+R Meta “melhorar o atendimento”. Como torná-la SMART?|**Específica:** reduzir espera no balcão.|**Mensurável:** de 40 para 20 minutos.|**Prazo:** até dezembro.|**Conclusão:** “Reduzir a espera no balcão de 40 para 20 minutos até dezembro”.
+X Pôr ameaça como fator interno.|É externa.
+X Confundir missão com visão.|Uma é presente; a outra, futuro.
+X Deixar o controle só para o fim.|Há controle prévio e simultâneo.
+Q Com suas palavras: qual a diferença entre plano tático e operacional?
+V Quais as perspectivas do BSC?|Finanças, clientes, processos e aprendizado.
+V O que é PDCA?|Ciclo de melhoria contínua.
+V O que é fraqueza na SWOT?|Ponto interno negativo.
+F CONC: Funções administrativas e planejamento.
+@GEST-11|Gestão de pessoas|Quantidade, competência e desempenho|A avaliação que ninguém leva a sério
+O Planejar pessoal, mapear competências e evitar erros de avaliação.
+S O chefe deu nota dez a todos “para não ter briga”. O que há de errado?
+Z É o erro de **leniência**. Avaliar serve para **desenvolver**, e nota igual para todos não ajuda ninguém.
+Z Gestão de pessoas é ter **gente suficiente**, com a **competência certa**, no **lugar certo**.
+M **Planejamento da força de trabalho:** comparar o que se tem com o que se precisará e tratar a diferença.
+M **Competência (CHA):** conhecimento (saber), habilidade (saber fazer) e atitude (querer fazer).
+M **Lacuna de competência:** necessária − atual. Fecha-se com treinamento, seleção ou movimentação.
+M **Desempenho é ciclo:** combinar metas, acompanhar, dar retorno, avaliar e desenvolver.
+M **Avaliação 360 graus:** chefe, pares, subordinados e a própria pessoa.
+M **Erros:** halo (um ponto contamina tudo), leniência, severidade, tendência central, recenticidade, viés de semelhança.
+M **Treinamento** foca o cargo atual; **desenvolvimento**, o futuro. Kirkpatrick: reação, aprendizado, comportamento e resultado.
+M **Setor público:** concurso, estabilidade, plano de desenvolvimento, limite legal de remuneração.
+P Competência só conta quando aparece no trabalho.
+P Halo é generalizar; central é dar nota média a todos.
+A Time de futebol: não basta ter onze; precisa de goleiro, treino e conversa no intervalo.
+E Analista sabe a norma e não sabe usar o sistema: falta habilidade.
+E Lembrar só do último mês: recenticidade.
+N Um time.|Gestão de pessoas.|Elenco=Força de trabalho;Posição=Competência;Treino=Capacitação;Conversa no intervalo=Retorno|O técnico troca jogador; o órgão precisa seguir a lei.
+D CHA: conhecimento, habilidade e atitude.
+D Lacuna: necessário − atual.
+D Halo, leniência, severidade, central, recente.
+D 360 graus: várias fontes.
+D Kirkpatrick: quatro níveis.
+R Equipe precisa de nível 4 em análise de dados e tem nível 2. O que fazer?|**Necessário:** 4.|**Atual:** 2.|**Lacuna:** 2.|**Conclusão:** capacitar com prática e medir de novo; se não bastar, movimentar alguém com a competência.
+X Usar avaliação só para punir.|Serve ao desenvolvimento.
+X Tratar conhecimento como competência completa.|Faltam habilidade e atitude.
+X Dar retorno uma vez por ano.|É contínuo.
+Q Com suas palavras: o que é uma lacuna de competência?
+V O que é efeito halo?|Um traço influencia toda a nota.
+V Qual a diferença entre treinar e desenvolver?|Presente e futuro.
+V Quem avalia no modelo 360?|Várias pessoas ao redor.
+F CONC: Gestão de pessoas por competências e desempenho.
+@GEST-12|Gestão de riscos|Pensar antes no que pode dar errado|Aceitar, reduzir, transferir ou evitar
+O Percorrer o processo de gestão de riscos e escolher a resposta adequada.
+S O sistema pode cair no último dia do prazo. A chance é baixa, mas o estrago, enorme. Vale a pena agir?
+Z Sim, provavelmente. Risco se mede por **probabilidade e impacto**. Impacto enorme pesa mesmo com chance baixa.
+Z **Risco** é o efeito da incerteza nos objetivos. Pode até ser oportunidade.
+M **Processo (ISO 31000):** contexto, identificação, análise, avaliação, tratamento; e, o tempo todo, comunicação, monitoramento e registro.
+M **Inerente:** antes dos controles. **Residual:** depois deles.
+M **Apetite:** quanto risco se aceita. **Tolerância:** variação admitida.
+M **Respostas:** evitar, reduzir (mitigar), compartilhar ou transferir, aceitar.
+M **Matriz:** cruza probabilidade e impacto e mostra a prioridade.
+M **Três linhas:** gestão (dona do risco), áreas de risco e conformidade, auditoria interna.
+M **COSO:** ambiente, avaliação de riscos, atividades de controle, informação e monitoramento.
+M **Proprietário do risco:** quem tem autoridade para tratá-lo.
+P Seguro **transfere** o custo, não elimina o risco.
+P Controle que custa mais que o prejuízo não compensa.
+P Causa, evento e consequência são coisas diferentes: fio velho, incêndio, perda de arquivos.
+A Guarda-chuva: olhar o céu (identificar), pensar na roupa (impacto), levar ou não (tratar).
+E Cópia de segurança diária: reduz o impacto.
+E Desistir de projeto perigoso: evitar.
+N O guarda-chuva.|O processo.|Olhar o céu=Identificar;Chance de chuva=Probabilidade;Roupa importante=Impacto;Levar o guarda-chuva=Tratar|A chuva não depende de você; vários riscos dependem.
+D Risco = probabilidade × impacto.
+D Inerente − efeito dos controles = residual.
+D Quatro respostas.
+D Três linhas: gestão, risco e conformidade, auditoria interna.
+D ISO 31000: comunicação e monitoramento permanentes.
+R Risco com probabilidade 4 e impacto 5; o controle reduz a probabilidade a 2. Níveis?|**Inerente:** 4 × 5 = 20.|**Após o controle:** 2 × 5.|**Residual:** 10.|**Conclusão:** compare 10 com o apetite; se passar, trate mais.
+X Achar que risco zero é a meta.|A meta é nível aceitável.
+X Pôr a auditoria como dona do risco.|O dono é a gestão.
+X Confundir causa com risco.|A causa provoca o evento.
+Q Com suas palavras: quando faz sentido aceitar um risco?
+V O que é risco residual?|O que resta após os controles.
+V O que é transferir?|Passar parte do impacto a outro, como no seguro.
+V O que é apetite a risco?|O nível que a organização aceita.
+F CONC: ISO 31000, COSO e modelo de três linhas.
+F D9203: Art. 17.
+@FIN-01|Para que serve o governo na economia|Funções alocativa, distributiva e estabilizadora|Praça, bolsa e juros
+O Classificar ações do governo nas três funções fiscais.
+S O governo constrói uma praça, paga benefício a famílias pobres e corta gasto para segurar preços. São a mesma função?
+Z Não. A praça é **alocativa**: oferece o que o mercado não oferece bem. O benefício é **distributivo**. O corte é **estabilizador**.
+Z A divisão é de **Richard Musgrave**.
+M **Alocativa:** bens públicos, infraestrutura, correção de externalidades.
+M **Bem público puro:** não rival (meu uso não tira o seu) e não excludente (não dá para barrar quem não paga). Gera o **carona**.
+M **Bem meritório:** poderia ser privado, mas a sociedade quer que todos tenham, como educação e vacina.
+M **Distributiva:** imposto progressivo, transferência, gasto social.
+M **Estabilizadora:** emprego, preços e crescimento, por política fiscal e monetária.
+M **Falhas de mercado:** bens públicos, externalidades, poder de mercado, informação assimétrica, mercados incompletos.
+M **Falhas de governo:** também existem: grupos de interesse, burocracia, informação ruim.
+M **Estabilizador automático:** imposto progressivo e seguro-desemprego agem sem nova lei.
+P Uma ação pode ter mais de uma função; marque a **principal** no enunciado.
+P Bem público não é sinônimo de bem oferecido pelo Estado: educação é rival e excludente.
+A Uma família: comprar a geladeira de uso comum (alocar), ajudar quem ganha menos (distribuir), segurar as contas no mês ruim (estabilizar).
+E Defesa nacional: bem público puro.
+E Imposto sobre poluição: alocativa.
+N Uma família.|As funções.|Geladeira comum=Alocativa;Ajuda ao filho=Distributiva;Segurar gastos=Estabilizadora|A família decide na mesa; o governo, no orçamento.
+D Musgrave: três funções.
+D Não rival + não excludente = bem público puro.
+D Carona: usa sem pagar.
+D Meritório: ex., vacina.
+D Automático: sem decisão nova.
+R Na recessão, a arrecadação do imposto progressivo cai e o seguro-desemprego sobe. Que função e que mecanismo?|**Objetivo:** segurar a renda.|**Função:** estabilizadora.|**Precisou de lei nova?** Não.|**Conclusão:** estabilizador automático.
+X Chamar saúde de bem público puro.|É meritório ou misto.
+X Pôr Bolsa na função alocativa.|É distributiva.
+X Achar que falha de mercado sempre justifica o Estado.|Há falhas de governo.
+Q Com suas palavras: por que o mercado não constrói farol para navios?
+V O que é efeito carona?|Usar sem contribuir.
+V Quem criou a classificação?|Musgrave.
+V O que é externalidade?|Efeito sobre terceiros, sem preço.
+F CONC: Finanças públicas e funções do Estado.
+@FIN-02|De onde vem o dinheiro do Estado|Ingressos, receitas e tributação|Empréstimo é receita?
+O Classificar receitas e avaliar tributos pela eficiência e pela justiça.
+S O governo pegou dinheiro emprestado e recebeu uma caução. Ficou mais rico?
+Z Não. **Ingresso** é todo dinheiro que entra. **Receita pública**, em sentido próprio, é o que fica e aumenta o patrimônio.
+Z A caução será devolvida: é **extraorçamentária**. O empréstimo entra no orçamento, mas gera dívida.
+M **Originária:** vem do patrimônio do Estado (aluguel, venda). **Derivada:** vem do poder de cobrar (tributo, multa).
+M **Correntes (Lei 4.320/1964):** tributária, contribuições, patrimonial, agropecuária, industrial, serviços, transferências correntes. **De capital:** empréstimos, venda de bens, amortização recebida, transferências de capital.
+M **Etapas:** previsão, lançamento, arrecadação e recolhimento.
+M **Princípios da tributação:** neutralidade, equidade, simplicidade, eficiência, transparência.
+M **Equidade:** **benefício** (paga quem usa) e **capacidade de pagamento**. Horizontal: iguais, tributo igual. Vertical: mais renda, mais tributo.
+M **Progressivo, proporcional, regressivo:** alíquota média que sobe, fica igual ou cai com a renda.
+M **Direto e indireto:** sobre renda e patrimônio; sobre consumo.
+M **Incidência econômica:** paga mais quem tem menos como fugir (o lado mais **inelástico**).
+M **Curva de Laffer:** alíquota alta demais pode reduzir a arrecadação.
+P Superávit do orçamento corrente é receita de capital, mas não é item da receita orçamentária.
+P Imposto sobre consumo tende a ser **regressivo**.
+P Extrafiscal: o objetivo principal é mudar comportamento.
+A Dinheiro emprestado enche a carteira, mas a fatura chega. Salário também enche, e é seu.
+E Aluguel de prédio público: originária e corrente.
+E Venda de prédio público: receita de capital.
+N A carteira.|Ingresso e receita.|Salário=Receita;Empréstimo=Ingresso com dívida;Dinheiro do amigo guardado=Caução|Na carteira tudo se mistura; no orçamento, há código para cada entrada.
+D Originária: patrimônio. Derivada: poder de império.
+D Capital: empréstimo e venda de bens.
+D Extraorçamentária: devolver depois.
+D Regressivo: pesa mais em quem ganha menos.
+D Ônus maior: lado mais inelástico.
+R Imposto de R$ 10,00 por item. Quem ganha R$ 1.000,00 e quem ganha R$ 10.000,00 compram um. É progressivo?|**Peso no primeiro:** 1%.|**No segundo:** 0,1%.|**Renda sobe, peso cai.**|**Conclusão:** regressivo.
+X Tratar caução como receita orçamentária.|É extraorçamentária.
+X Dizer que quem recolhe sempre suporta.|O peso depende das elasticidades.
+X Confundir proporcional com igual em reais.|É alíquota igual.
+Q Com suas palavras: por que o imposto sobre comida pesa mais no pobre?
+V O que é receita derivada?|A obtida pelo poder do Estado, como tributo.
+V O que mostra a curva de Laffer?|Relação entre alíquota e arrecadação.
+V Quais as etapas da receita?|Previsão, lançamento, arrecadação e recolhimento.
+F L4320: Arts. 3º, 9º a 11, 39 e 51 a 57.
+F CONC: Teoria da tributação.

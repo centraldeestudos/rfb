@@ -1,0 +1,422 @@
+@CONT-10|Estrutura conceitual e normas|O que torna a informação útil|Relevante e fiel
+O Aplicar as características qualitativas e os conceitos de ativo, passivo e resultado.
+S Um relatório perfeito chega com dois anos de atraso. Ainda serve?
+Z Pouco. Informação útil precisa ser **relevante** (muda decisões) e representar com **fidelidade** o que houve. Chegar a tempo **melhora** a utilidade.
+Z O objetivo dos relatórios é ajudar **investidores e credores** a decidir sobre dar recursos à entidade.
+M **Fundamentais:** relevância (valor preditivo e confirmatório; materialidade) e representação fidedigna (completa, neutra, sem erros).
+M **De melhoria:** comparabilidade, verificabilidade, tempestividade e compreensibilidade.
+M **Restrição:** o custo de gerar não pode superar o benefício.
+M **Premissa:** continuidade operacional.
+M **Ativo:** recurso econômico presente **controlado**, resultado de evento passado. **Passivo:** obrigação presente de transferir recurso econômico, resultado de evento passado.
+M **Essência sobre a forma:** o que ocorreu vale mais que o nome.
+M **Prudência:** cautela no julgamento, sem subavaliar de propósito.
+M **Mensuração:** custo histórico ou valor atual (justo, em uso, custo corrente).
+M **Entidade que reporta** pode não ter personalidade jurídica própria.
+M **Fontes:** Lei 6.404/1976, normas do CFC (NBC TG) e, para companhias abertas, da CVM. Padrão: IFRS.
+P Tempestividade é de melhoria, e não fundamental.
+P Propriedade não é exigida para ser ativo; **controle**, sim.
+A É previsão do tempo: precisa tratar da sua cidade (relevante), dizer a verdade (fiel) e chegar antes da chuva (tempestiva).
+E Material a prazo com juros embutidos: separa-se o juro (essência).
+E Prejuízo provável escondido: falta neutralidade.
+N Previsão do tempo.|Informação útil.|Fala da sua cidade=Relevante;Acerta=Fidedigna;Antes da chuva=Tempestiva;Fácil de ler=Compreensível|Previsão pode errar sem culpa; o balanço não pode omitir.
+D Fundamentais: relevância e representação fidedigna.
+D Melhoria: quatro características.
+D Ativo: controle. Passivo: obrigação presente.
+D Premissa: continuidade.
+D Usuários primários: investidores e credores.
+R Empresa usa há anos uma máquina que não é sua, com todos os riscos e benefícios. Ela a registra?|**Propriedade:** não tem.|**Controle do recurso:** tem.|**Princípio:** essência sobre a forma.|**Conclusão:** reconhece ativo, conforme a norma aplicável.
+X Pôr comparabilidade entre as fundamentais.|É de melhoria.
+X Exigir nota fiscal para haver ativo.|Exige controle.
+X Usar prudência para esconder lucro.|Fere a neutralidade.
+Q Com suas palavras: por que informação velha perde valor?
+V O que é materialidade?|Omissão ou erro capaz de influenciar decisões.
+V O que quer dizer neutra?|Sem viés.
+V Qual a premissa básica?|Continuidade operacional.
+F NBC: NBC TG Estrutura Conceitual e NBC TG 26.
+F L6404: Arts. 176 e 177.
+@CONT-11|Estoques e custo das mercadorias|PEPS, média e valor realizável|Qual saiu primeiro?
+O Calcular custo, estoque final e ajuste ao valor realizável líquido.
+S Você comprou 10 camisas a R$ 20,00 e 10 a R$ 30,00. Vendeu 12. Quanto custaram?
+Z Depende do critério. **PEPS** (primeiro que entra, primeiro que sai): 10 × 20 + 2 × 30 = **R$ 260,00**. **Média:** 12 × 25 = **R$ 300,00**.
+Z **CMV = estoque inicial + compras − estoque final.**
+M **UEPS** não é aceito pela norma nem pelo fisco.
+M **Preços em alta:** PEPS dá custo menor e lucro maior; média fica no meio.
+M **Custo de aquisição:** preço + frete + seguro + tributos **não recuperáveis** − descontos comerciais e abatimentos.
+M **Fora do custo:** desperdício anormal, armazenagem de produto pronto, vendas, administração geral, juros de compra a prazo.
+M **Mensuração:** o **menor** entre custo e **valor realizável líquido** (preço de venda − custos para terminar − despesas de venda).
+M **Reversão** da perda é possível, até o valor original.
+M **Custo específico:** itens únicos, como joias e obras.
+M **Permanente x periódico:** baixa a cada venda ou só na contagem.
+M **ICMS recuperável** sai do custo e vai para o ativo.
+P Desconto **comercial** reduz o custo; desconto **financeiro** (pagar antes) é receita financeira.
+P Frete de compra entra no custo; frete de venda é despesa.
+A Geladeira de casa: PEPS é comer primeiro o iogurte mais antigo.
+E Custo de 100, venda por 95, despesa de 10: leva-se a 85, perda de 15.
+E Estoque final maior: CMV menor e lucro maior.
+N A geladeira.|Critérios de custo.|Comer o mais antigo=PEPS;Misturar tudo na jarra=Média;Vender o vencido por menos=Valor realizável|Na geladeira importa a validade; na contabilidade, o valor.
+D CMV = EI + C − EF.
+D PEPS em alta: lucro maior.
+D Estoque: menor entre custo e VRL.
+D VRL = venda − conclusão − despesas de venda.
+D UEPS: vedado.
+R EI de 5.000, compras de 20.000, frete de 1.000, ICMS recuperável de 3.600, EF de 4.400. CMV?|**Compras líquidas:** 20.000 + 1.000 − 3.600 = 17.400.|**Disponível:** 5.000 + 17.400 = 22.400.|**Menos EF:** 4.400.|**Conclusão:** 18.000.
+X Pôr frete de venda no custo.|É despesa.
+X Deixar ICMS recuperável no estoque.|Vai para tributos a recuperar.
+X Subir o estoque quando o preço de venda sobe.|O teto é o custo.
+Q Com suas palavras: por que o critério muda o lucro?
+V O que é VRL?|O que sobra da venda após custos para vender.
+V Quais critérios a norma aceita?|PEPS, média ponderada e custo específico.
+V Desconto por pagar antes é o quê?|Receita financeira.
+F NBC: NBC TG 16.
+@CONT-12|Imobilizado, depreciação e intangível|O bem que se gasta com o uso|Desde quando depreciar?
+O Formar o custo do bem, calcular depreciação e diferenciar vida útil definida e indefinida.
+S A máquina chegou em março, ficou pronta em maio e só rodou em agosto. Quando começa a depreciar?
+Z Em **maio**: quando está **disponível para uso**, e não quando é ligada.
+Z **Custo** = preço + tributos não recuperáveis + gastos para deixar pronta + desmontagem futura. Depois, reparte-se pela **vida útil**.
+M **Valor depreciável** = custo − valor residual.
+M **Métodos:** linear, unidades produzidas, soma dos dígitos, saldos decrescentes. Escolhe-se o que reflete o uso.
+M **Rever** vida, residual e método ao menos **uma vez por ano**; mudança é **prospectiva**.
+M **Componentes** relevantes depreciam separados.
+M **Fora do custo:** treinamento, propaganda, abertura de loja, perdas iniciais, mudança de local.
+M **Gasto posterior:** manutenção é despesa; melhoria com benefício futuro entra no custo.
+M **Terreno** não deprecia, em regra. Bem **parado** continua depreciando, salvo totalmente depreciado ou mantido para venda.
+M **Exaustão:** recursos naturais. **Amortização:** intangível.
+M **Intangível:** identificável, controlado, com benefício futuro. **Pesquisa** é despesa; **desenvolvimento** vira ativo se cumprir seis critérios. Marca criada em casa **não** se registra.
+M **Vida indefinida:** não amortiza; teste anual. **Reavaliação** não é permitida no Brasil.
+M **Baixa:** ganho ou perda = valor líquido da venda − valor contábil.
+P Taxa fiscal não manda na contabilidade; usa-se a vida útil esperada.
+P Goodwill gerado internamente não é ativo.
+A Um tênis novo: gasta por ter sido posto em uso na rotina, não só nos dias de corrida.
+E Custo de 50.000, residual de 5.000, 5 anos: 9.000 por ano.
+E Software comprado: intangível amortizável.
+N Um tênis.|Depreciação.|Preço mais frete=Custo;Quanto vale usado no fim=Residual;Meses de uso=Vida útil|O tênis fura de repente; a depreciação é planejada.
+D Início: disponível para uso.
+D Depreciável = custo − residual.
+D Revisão: anual e prospectiva.
+D Pesquisa: despesa.
+D Ganho = venda − contábil.
+R Máquina de 120.000, residual de 20.000, 10 anos, vendida após 4 anos por 75.000. Resultado?|**Anual:** 100.000 ÷ 10 = 10.000.|**Acumulada:** 40.000.|**Contábil:** 80.000.|**Conclusão:** perda de 5.000.
+X Depreciar o custo todo com residual.|Subtraia o residual.
+X Parar de depreciar por ociosidade.|Continua.
+X Registrar marca própria.|Não se reconhece.
+Q Com suas palavras: por que pesquisa não vira ativo?
+V Quando começa a depreciação?|Quando o bem está disponível para uso.
+V O que é exaustão?|Perda de valor de recurso natural explorado.
+V Como tratar mudança de vida útil?|Para a frente.
+F NBC: NBC TG 04 e 27.
+@CONT-13|Provisões e contingências|Provável, possível ou remota|O processo trabalhista
+O Decidir entre registrar, divulgar ou nada fazer.
+S A empresa responde a três processos. O advogado diz: um deve perder, outro talvez, outro quase certo que ganha. O que vai ao balanço?
+Z Só o primeiro: **provável** e com valor estimável, registra-se **provisão**. O segundo, **possível**, vai para **nota explicativa**. O terceiro, **remoto**, nem isso.
+Z **Provisão** é um passivo de prazo ou valor **incerto**. **Contingência** é o que ainda depende de um fato futuro para se confirmar.
+M **Três requisitos da provisão:** obrigação presente de evento passado (legal ou **não formalizada**), saída provável, estimativa confiável.
+M **Provável:** mais sim do que não.
+M **Melhor estimativa:** um caso: o resultado mais provável; muitos casos: valor esperado (média ponderada).
+M **Valor presente** se o prazo for relevante; o aumento com o tempo é despesa financeira.
+M **Rever** a cada balanço; usar só para o fim original.
+M **Não se provisiona:** perda operacional **futura**, reparo futuro do próprio bem.
+M **Reestruturação:** só com plano detalhado e expectativa criada nos afetados.
+M **Contrato oneroso:** custo inevitável maior que o benefício.
+M **Ativo contingente:** não se registra; divulga-se se **provável**; registra-se quando **praticamente certo**.
+M **Reembolso** (seguro): ativo separado, se praticamente certo.
+P Salário e férias são passivos por competência (apropriação), com pouca incerteza.
+P Risco possível não é “registro pela metade”.
+A Previsão de chuva: 90%, leva guarda-chuva (registra); 40%, avisa em casa (divulga); 5%, sai tranquilo.
+E Garantia de mil aparelhos: valor esperado.
+E Multa que a empresa cobra e quase vai ganhar: ativo contingente, só nota.
+N Previsão de chuva.|Classificação da perda.|90%=Provisão;40%=Nota;5%=Nada|A chuva todos veem; no processo, depende de julgamento profissional.
+D Provável: registra. Possível: divulga. Remoto: nada.
+D Ativo: provável divulga; praticamente certo registra.
+D Obrigação não formalizada também conta.
+D Muitos casos: valor esperado.
+D Perda futura: não.
+R Mil produtos com garantia: 80% sem defeito, 15% com reparo de R$ 100,00, 5% com reparo de R$ 400,00. Provisão?|**Pequeno:** 150 × 100 = 15.000.|**Grande:** 50 × 400 = 20.000.|**Some.**|**Conclusão:** R$ 35.000,00.
+X Provisionar todo processo.|Só os prováveis e estimáveis.
+X Registrar ganho provável.|Só se praticamente certo.
+X Provisionar prejuízo do ano que vem.|Não há obrigação presente.
+Q Com suas palavras: por que tratamos perda e ganho de forma diferente?
+V O que é obrigação não formalizada?|Expectativa válida criada pela prática da empresa.
+V O que fazer com a perda possível?|Divulgar em nota.
+V Provisão é passivo?|Sim, com prazo ou valor incerto.
+F NBC: NBC TG 25.
+@CONT-14|Patrimônio líquido, reservas e dividendos|Para onde vai o lucro|Quanto fica e quanto sai
+O Calcular reservas e dividendos e classificar as contas do patrimônio líquido.
+S A companhia lucrou R$ 1 milhão. O dono pode sacar tudo?
+Z Não. A lei manda separar primeiro. **Reserva legal:** 5% do lucro, até chegar a **20% do capital**. Depois vêm outras reservas e o **dividendo obrigatório**.
+Z O **patrimônio líquido** é o que sobra para os sócios: ativo menos passivo. Ele nasce do que os sócios puseram e do lucro que ficou.
+M **Patrimônio líquido:** capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria (redutora) e prejuízos acumulados.
+M **Reservas de capital:** ágio na emissão de ações, partes beneficiárias, bônus de subscrição.
+M **Reservas de lucros:** legal, estatutária, contingências, incentivos fiscais, retenção, lucros a realizar, especial.
+M **Lucros acumulados** não pode ter saldo no balanço das S.A.: tudo é destinado.
+M **Dividendo obrigatório:** o do estatuto. Estatuto omisso: **metade** do lucro ajustado. Se depois criar regra, mínimo de 25%.
+M **Lucro ajustado (art. 202):** lucro − reserva legal − contingências (formação) + reversão.
+M **Reserva legal** só serve para compensar prejuízo ou aumentar capital.
+M **Limite:** reservas de lucros, salvo contingências, incentivos e lucros a realizar, não passam do capital.
+M **Prejuízo absorve:** lucros acumulados, reservas de lucros e, por último, a legal; depois, se for o caso, as de capital.
+M **Juros sobre capital próprio:** remuneram o sócio pela TJLP; dedutíveis no lucro real, nos limites; contabilmente, tratados como distribuição.
+M **Tesouraria:** ganho ou perda não passa pelo resultado.
+P Capital a realizar é redutora do capital.
+P Reserva legal pode deixar de ser feita se, com as de capital, passar de 30% do capital.
+A Salário do mês: primeiro a poupança obrigatória, depois as contas, e só então a mesada.
+E Bonificação em ações: muda a conta, não o total do patrimônio líquido.
+E Dividendo proposto acima do mínimo antes da aprovação: fica no patrimônio líquido.
+N O salário do mês.|Destinação do lucro.|Poupança=Reserva legal;Reforma prevista=Retenção;Mesada=Dividendo|A família decide; a S.A. segue lei e estatuto.
+D Legal: 5% até 20% do capital.
+D Omisso: 50% do lucro ajustado.
+D Ágio na emissão: reserva de capital.
+D Tesouraria: redutora.
+D S.A.: sem lucros acumulados no balanço.
+R Lucro de 400.000, capital de 1.000.000, legal já com 190.000. Quanto vai à reserva legal?|**5%:** 20.000.|**Teto:** 200.000.|**Falta:** 10.000.|**Conclusão:** só 10.000.
+X Calcular dividendo antes da reserva legal.|Primeiro a legal.
+X Lançar ágio como receita.|Vai para reserva de capital.
+X Usar a legal para pagar dividendo.|É vedado.
+Q Com suas palavras: por que a lei obriga a guardar parte do lucro?
+V O que são ações em tesouraria?|Ações da própria empresa, recompradas.
+V Qual o dividendo se o estatuto cala?|Metade do lucro ajustado.
+V JCP reduz imposto?|Pode reduzir, nos limites da lei.
+F L6404: Arts. 178, 182, 189 a 205.
+@CONT-15|DRA, DMPL, DFC e DVA|Quatro retratos além do balanço|Lucro sem dinheiro
+O Montar o fluxo de caixa e dizer o que cada demonstração mostra.
+S A empresa lucrou R$ 80 mil e está sem dinheiro. Como?
+Z Vendeu a prazo. O lucro segue a **competência**; o caixa, o **dinheiro**. Quem explica a diferença é a **DFC**.
+Z Além da DFC, há a **DMPL** (o que mudou no patrimônio líquido), a **DRA** (ganhos fora do resultado) e a **DVA** (riqueza criada e dividida).
+M **DFC, três grupos:** operacional (vendas, fornecedores, salários), investimento (compra e venda de imobilizado) e financiamento (empréstimos, ações, dividendos pagos).
+M **Direto:** lista entradas e saídas. **Indireto:** parte do lucro e ajusta.
+M **Ajustes do indireto:** some depreciação e perdas; tire ganhos na venda de ativo e equivalência; ativo operacional sobe, tira; passivo operacional sobe, soma.
+M **Juros e dividendos:** norma incentiva juros pagos e recebidos no operacional e dividendos pagos no financiamento, admitindo alternativa.
+M **Sem caixa:** compra financiada direto pelo vendedor vai para nota.
+M **DMPL:** movimento de cada conta do patrimônio líquido.
+M **DRA:** resultado + **outros resultados abrangentes** (conversão de investimento no exterior, certos títulos a valor justo, ganhos atuariais).
+M **DVA:** riqueza criada (receita − insumos de terceiros) e quem ficou com ela: pessoal, governo, terceiros (juros e aluguéis) e sócios. Obrigatória para companhia **aberta**.
+M **DFC dispensada:** companhia fechada com patrimônio líquido menor que R$ 2 milhões.
+P Venda de máquina: investimento, pelo valor **recebido**, e não pelo ganho.
+P Aumento de clientes diminui o caixa.
+A DFC é o extrato do banco; DRE é o combinado; DVA é a pizza repartida; DMPL é a história da poupança.
+E Empréstimo obtido: financiamento.
+E Depreciação: soma no indireto, porque não sai dinheiro.
+N Quatro papéis da casa.|As demonstrações.|Extrato=DFC;Pizza dividida=DVA;Histórico da poupança=DMPL|Extrato vem pronto do banco; a DFC é montada pela empresa.
+D DFC: operacional, investimento e financiamento.
+D Ativo sobe: caixa cai.
+D DVA: companhias abertas.
+D DRA: resultado + outros abrangentes.
+D Fechada com PL < R$ 2 milhões: sem DFC.
+R Lucro de 100, depreciação de 20, clientes +30, fornecedores +15. Caixa operacional?|**Some a depreciação:** 120.|**Clientes:** −30 = 90.|**Fornecedores:** +15.|**Conclusão:** 105.
+X Somar aumento de estoque.|Ele consome caixa.
+X Pôr juros na parte dos sócios na DVA.|São de terceiros.
+X Usar o ganho como entrada da venda.|Usa-se o recebido.
+Q Com suas palavras: por que lucro e caixa são diferentes?
+V Onde vai o pagamento de empréstimo?|Financiamento.
+V O que a DVA mostra?|Riqueza criada e distribuída.
+V O que é outro resultado abrangente?|Ganho ou perda fora do resultado do período.
+F NBC: NBC TG 03, 09 e 26.
+F L6404: Arts. 176, 186 e 188.
+@CONT-16|Instrumentos financeiros, debêntures e valor presente|O dinheiro no tempo|R$ 110 daqui a um ano
+O Classificar ativos financeiros e calcular valor presente e custo amortizado.
+S Você vendeu por R$ 110.000,00 para receber em um ano. À vista seria R$ 100.000,00. Qual é a receita de venda?
+Z **R$ 100.000,00.** Os outros R$ 10.000,00 são **juros**, ganhos ao longo do ano.
+Z É o **ajuste a valor presente**: separa a venda do financiamento.
+M **Ativo financeiro, duas perguntas:** qual o **modelo de negócio**? O fluxo é **só principal e juros**?
+M **Manter para receber + só principal e juros:** custo amortizado. **Receber e vender + só principal e juros:** valor justo em outros resultados abrangentes. **O resto:** valor justo no resultado.
+M **Ações:** valor justo no resultado, com opção irrevogável por outros resultados abrangentes.
+M **Perda de crédito esperada:** reconhece-se **antes** do calote. Três estágios; clientes: abordagem simples, com matriz por atraso.
+M **Taxa efetiva:** leva todos os fluxos ao valor inicial; saldo cresce por ela e cai com pagamentos.
+M **Custos de emissão de dívida:** reduzem o passivo e viram encargo pela taxa efetiva.
+M **Debênture:** título de dívida; pode ser conversível, com parte de passivo e parte de patrimônio líquido. Prêmio na emissão apropria-se no prazo.
+M **Partes beneficiárias:** participação de até 10% dos lucros; companhia aberta não emite.
+M **AVP:** longo prazo sempre; curto prazo, se relevante. **Desconto de duplicata:** passivo.
+M **Hedge:** protege de variação; contabilidade especial alinha os efeitos.
+P Custos de emitir **ações** reduzem o patrimônio líquido; de emitir **dívida**, o passivo.
+P AVP usa a taxa do dia da transação; não muda depois.
+A Um bolo hoje e um bolo daqui a um ano não valem igual: o tempo cobra uma fatia.
+E Título até o vencimento, só juros: custo amortizado.
+E Ação comprada para revender: valor justo no resultado.
+N O bolo no tempo.|Valor presente.|Bolo de hoje=Valor à vista;Fatia da espera=Juros;Receita da espera=Receita financeira|O bolo estraga; o dinheiro perde poder de compra.
+D VP = VF ÷ (1 + i)^n.
+D Custo amortizado: receber + só principal e juros.
+D Perda: esperada.
+D Custo de emissão: reduz o passivo.
+D Ações: valor justo.
+R Dívida de R$ 50.000,00 a 2% ao mês, sem pagamento. Saldo após dois meses?|**Mês 1:** 50.000 × 1,02 = 51.000.|**Mês 2:** 51.000 × 1,02.|**Resultado:** 52.020.|**Conclusão:** R$ 52.020,00.
+X Lançar 110 como venda.|Separe os juros.
+X Esperar o calote para reconhecer perda.|O modelo é de perda esperada.
+X Lançar custo de emissão como despesa imediata.|Apropria-se no prazo.
+Q Com suas palavras: por que separar venda e juros?
+V O que é taxa efetiva?|A que iguala os fluxos ao valor inicial.
+V O que são debêntures?|Títulos de dívida emitidos por companhias.
+V Quando o AVP vale no curto prazo?|Se for relevante.
+F NBC: NBC TG 08, 12, 39 e 48.
+F L6404: Arts. 46 a 52, 183 e 184.
+@CONT-17|Participações societárias e combinação de negócios|Coligada, controlada e goodwill|Comprei 30% da outra
+O Aplicar equivalência patrimonial, consolidação e cálculo do ágio.
+S Sua empresa tem 30% de outra, que lucrou R$ 200 mil e pagou R$ 50 mil de dividendos. Quanto muda o investimento?
+Z Sobe 30% de 200 = **60 mil** e desce 30% de 50 = **15 mil**. Muda **45 mil**. É a **equivalência patrimonial**.
+Z O dividendo não é receita: é parte do lucro já reconhecido.
+M **Influência significativa:** presume-se com **20% ou mais** dos votos, sem controle: **coligada**. **Controle:** poder, retornos variáveis e ligação entre os dois: **controlada**, consolida-se.
+M **Controle conjunto:** empreendimento em conjunto, equivalência.
+M **Sem influência:** instrumento financeiro, a valor justo.
+M **Lucro não realizado** entre as empresas: elimina-se até vender a terceiro.
+M **Ajuste da investida** em outros resultados abrangentes vai para o mesmo lugar na investidora.
+M **Consolidar:** somar linha a linha, eliminar saldos e transações internas, separar **não controladores** no patrimônio líquido.
+M **Combinação de negócios:** método de aquisição: ativos e passivos a **valor justo**.
+M **Goodwill** = pago + não controladores − valor justo líquido. Se negativo: **compra vantajosa**, ganho no resultado, após revisão.
+M **Goodwill** não amortiza; teste anual. **Gastos com advogado e consultor:** despesa.
+M **No individual:** o ágio fica no investimento; **no consolidado**, no intangível.
+P Mais-valia (valor justo − contábil) não é goodwill.
+P Prejuízo da investida reduz o investimento até zero; além disso, só se houver obrigação.
+A Você tem 30% de um food truck: se ele ganha, sua parte cresce; se ele te paga, sua parte volta ao tamanho.
+E 60% de votos: controlada, consolida.
+E Pagou 900 por líquido justo de 750: goodwill de 150.
+N O food truck.|Equivalência.|Sua fatia=Percentual;Lucro do dia=Resultado da investida;Dinheiro no bolso=Dividendo que reduz a fatia|No food truck a conta é no caderno; aqui há ajustes e eliminações.
+D Coligada: ≥ 20% (presunção).
+D Dividendo: reduz o investimento.
+D Goodwill: não amortiza.
+D Compra vantajosa: ganho.
+D Não controladores: no patrimônio líquido.
+R Compra de 80% por 900; não controladores a 200; valor justo líquido de 1.000. Goodwill?|**Some:** 900 + 200 = 1.100.|**Subtraia:** 1.000.|**Resultado:** 100.|**Conclusão:** goodwill de 100.
+X Lançar dividendo como receita na equivalência.|Reduz o investimento.
+X Somar só o percentual na consolidação.|Somam-se 100% e separam-se os não controladores.
+X Pôr honorários no custo da compra.|São despesa.
+Q Com suas palavras: por que o dividendo não é receita aqui?
+V O que é influência significativa?|Participar das decisões sem controlar.
+V Quando há compra vantajosa?|Pagamento menor que o valor justo líquido.
+V O que se elimina na consolidação?|Transações e saldos entre as empresas do grupo.
+F NBC: NBC TG 15, 18, 19 e 36.
+F L6404: Arts. 243 a 250.
+@CONT-18|Valor recuperável e valor justo|O ativo vale o que diz?|A máquina parada
+O Testar a perda, revertê-la quando possível e medir valor justo.
+S A máquina está no balanço por R$ 500 mil, mas ninguém pagaria mais de 450 por ela. O balanço está certo?
+Z Só se o **uso** dela gerar pelo menos 500. Compare com o **valor recuperável**: o **maior** entre vender e usar.
+Z Contábil maior que recuperável: **perda** no resultado.
+M **Valor em uso:** fluxos futuros trazidos a valor presente, sem financiamento e sem imposto de renda. **Valor líquido de venda:** justo − despesas para vender.
+M **Quando testar:** se houver **indício**; e todo ano para goodwill, vida indefinida e intangível em desenvolvimento.
+M **Indícios:** queda de valor, dano, obsolescência, mudança no mercado, juros maiores, uso pior que o esperado.
+M **Unidade geradora de caixa:** menor grupo com entradas independentes. A perda baixa **primeiro o goodwill**, depois os demais, em proporção.
+M **Reversão:** pode, até o valor que teria **sem** a perda, já com depreciação. **Goodwill nunca** reverte.
+M **Depois da perda:** depreciação sobre o novo valor.
+M **Valor justo (NBC TG 46):** preço de **saída**, em transação organizada, entre participantes do mercado, na data.
+M **Hierarquia:** nível 1, preço em mercado ativo de item idêntico; nível 2, dados observáveis; nível 3, não observáveis.
+M **Técnicas:** mercado, custo e renda.
+P Basta **um** dos dois valores superar o contábil para não haver perda.
+P Melhor uso (**highest and best use**) vale para ativo não financeiro.
+A Celular velho: vale o maior entre vender hoje e continuar usando.
+E Ação na bolsa: nível 1.
+E Laudo com projeção própria: nível 3.
+N Um celular.|Valor recuperável.|Preço de revenda=Valor líquido de venda;Utilidade para você=Valor em uso;O maior=Recuperável|O celular você estima no olho; a empresa documenta.
+D Recuperável = maior dos dois.
+D Goodwill: teste anual, sem reversão.
+D Ordem: goodwill e depois proporcional.
+D Níveis 1, 2 e 3.
+D Valor justo: preço de saída.
+R Unidade com goodwill de 40, máquina de 100 e prédio de 60; recuperável de 140. Como fica?|**Contábil:** 200. **Perda:** 60.|**Goodwill:** 40, zera.|**Restam 20:** máquina 100/160 = 12,5; prédio 7,5.|**Conclusão:** máquina 87,5 e prédio 52,5.
+X Usar o menor valor.|É o maior.
+X Reverter goodwill.|É vedado.
+X Incluir empréstimo no valor em uso.|Financiamento fica fora.
+Q Com suas palavras: por que usar o maior dos dois valores?
+V O que é unidade geradora de caixa?|Menor grupo que gera caixa por conta própria.
+V Qual o nível de uma cotação em bolsa?|Nível 1.
+V Até onde vai a reversão?|Até o valor que haveria sem a perda.
+F NBC: NBC TG 01 e 46.
+@CONT-19|Arrendamento, mantido para venda e propriedade para investimento|A finalidade decide a conta|A loja alugada entra no balanço
+O Reconhecer direito de uso, reclassificar ativos e avaliar imóvel de renda.
+S Uma rede alugou uma loja por cinco anos. O imóvel não é dela. Mesmo assim aparece no balanço?
+Z Aparece o **direito de uso** (ativo) e a **dívida** dos aluguéis (passivo), a valor presente.
+Z Sai a despesa de aluguel; entram **depreciação** e **juros**.
+M **Exceções do arrendatário:** prazo de até **12 meses** sem opção de compra e bem de **baixo valor**: despesa.
+M **Contrato é arrendamento** se dá o controle do uso de um bem identificado por um tempo.
+M **Direito de uso** = passivo inicial + pagamentos antecipados + custos diretos + desmontagem − incentivos.
+M **Arrendador:** separa **financeiro** (passa riscos e benefícios: vira recebível) e **operacional** (mantém o bem, receita de aluguel).
+M **Mantido para venda (NBC TG 31):** disponível já, venda **altamente provável**, em regra em até **1 ano**.
+M **Mensuração:** menor entre contábil e justo menos despesas de venda. **Para de depreciar.** Fica no circulante, separado.
+M **Operação descontinuada:** resultado em linha única.
+M **Propriedade para investimento (NBC TG 28):** terreno ou prédio para **renda ou valorização**. Custo ou valor justo.
+M **Valor justo:** variação no resultado, sem depreciação.
+M **Uso próprio:** imobilizado. **Para vender no negócio:** estoque.
+P Ativo que será abandonado não é mantido para venda.
+P Prédio alugado a empregado é uso próprio.
+A O mesmo apartamento: você mora (imobilizado), aluga (investimento) ou constrói para vender (estoque).
+E Copiadora barata alugada: despesa.
+E Fábrica à venda, com comprador e preço razoável: mantida para venda.
+N O apartamento.|A finalidade.|Morar=Imobilizado;Alugar=Propriedade para investimento;Vender já=Mantido para venda;Construir para vender=Estoque|A pessoa muda de ideia; a empresa precisa provar a mudança de uso.
+D Arrendatário: direito de uso + passivo.
+D Exceções: 12 meses e baixo valor.
+D Mantido para venda: não deprecia.
+D Um ano: prazo usual.
+D Investimento a valor justo: resultado.
+R Aluguéis de 3 parcelas anuais de 10.000, no fim de cada ano, a 10%. Passivo inicial?|**Ano 1:** 9.091.|**Ano 2:** 8.264.|**Ano 3:** 7.513.|**Conclusão:** cerca de 24.868.
+X Lançar todo aluguel como despesa.|Só nas exceções.
+X Continuar a depreciar o bem mantido para venda.|A depreciação para.
+X Chamar terreno da construtora de investimento.|É estoque.
+Q Com suas palavras: por que o aluguel longo parece uma dívida?
+V O que o arrendatário leva ao resultado?|Depreciação e juros.
+V Quando o arrendador registra recebível?|No arrendamento financeiro.
+V Onde vai a variação do valor justo do imóvel de renda?|Resultado.
+F NBC: NBC TG 06, 28 e 31.
+@CONT-20|Subvenções, políticas, estimativas e erros|Olhar para trás ou para a frente|Achei um erro antigo
+O Separar mudança de política, de estimativa e correção de erro e reconhecer subvenção.
+S Você descobriu que esqueceu uma despesa de dois anos atrás. Lança neste ano?
+Z Não, se for **material**: refaz a comparação, como se nunca tivesse errado. É a correção **retrospectiva**.
+Z Três casos: **política** (regra escolhida), **estimativa** (melhor palpite) e **erro** (falha com o que já se sabia).
+M **Política:** muda só se norma exigir ou se a informação ficar melhor. **Retrospectiva**, salvo regra de transição ou impraticável.
+M **Estimativa:** vida útil, perda com clientes. **Prospectiva:** do período em diante.
+M **Dúvida entre política e estimativa:** trate como estimativa.
+M **Erro:** ajusta saldos iniciais e reapresenta comparativos.
+M **Aplicar norma a evento novo** não é mudança de política.
+M **Eventos após o balanço (NBC TG 24):** condição **já existia** na data: ajusta. Surgiu **depois**: só nota. Dividendo declarado depois: não é passivo.
+M **Subvenção (NBC TG 07):** reconhece com segurança razoável de cumprir as condições e receber. Vai ao **resultado**, na mesma época da despesa que compensa.
+M **Para comprar máquina:** receita diferida ou redução do ativo, conforme a vida útil.
+M **Reserva de incentivos fiscais:** depois do resultado, a assembleia pode destinar.
+M **Imposto:** a Lei 14.789/2023 trocou a antiga exclusão por **crédito fiscal** para subvenção de investimento.
+P PEPS para média: política. Vida útil de 10 para 8 anos: estimativa.
+P Subvenção não vai direto ao patrimônio líquido.
+A Receita de família: mudar o modo de fazer (política), ajustar o sal (estimativa), descobrir que trocou sal por açúcar (erro).
+E Incêndio em janeiro: nota no balanço de dezembro.
+E Cliente já quebrado em dezembro, falência em fevereiro: ajusta.
+N A receita da família.|As três mudanças.|Novo modo de fazer=Política;Mais ou menos sal=Estimativa;Açúcar no lugar do sal=Erro|O bolo errado se joga fora; o balanço se reapresenta.
+D Política e erro: para trás.
+D Estimativa: para a frente.
+D Evento já existente: ajusta.
+D Subvenção: resultado.
+D Dúvida: estimativa.
+R Máquina de 100.000, 10 anos, sem residual. Após 4 anos, restam só 4 anos. Nova depreciação anual?|**Acumulada:** 40.000.|**Contábil:** 60.000.|**Vida restante:** 4 anos.|**Conclusão:** 15.000 por ano, sem mexer no passado.
+X Corrigir estimativa para trás.|É prospectiva.
+X Lançar erro material no resultado do ano.|Reapresente.
+X Registrar dividendo declarado em janeiro no passivo de dezembro.|Só nota.
+Q Com suas palavras: por que a estimativa não corrige o passado?
+V Quando se muda uma política?|Por exigência de norma ou para informação melhor.
+V Onde se reconhece a subvenção?|No resultado, ao longo do que ela compensa.
+V O que é evento que não ajusta?|O de condição surgida depois do balanço.
+F NBC: NBC TG 07, 23 e 24.
+@CONT-21|Análise das demonstrações|Índices que contam uma história|Paga as contas?
+O Calcular e interpretar liquidez, estrutura, rentabilidade e prazos.
+S Duas empresas têm R$ 300 mil a receber no ano. Uma deve 150; a outra, 400. Qual respira melhor?
+Z A primeira: **liquidez corrente** de 2,0. A segunda, 0,75.
+Z Índice sozinho diz pouco. Compare com **outros anos** e com o **setor**.
+M **Liquidez:** corrente = AC ÷ PC. Seca = (AC − estoques) ÷ PC. Imediata = disponível ÷ PC. Geral = (AC + realizável a longo prazo) ÷ (PC + PNC).
+M **Estrutura:** endividamento = capital de terceiros ÷ ativo (ou ÷ PL). Composição = PC ÷ dívida total. Imobilização do PL.
+M **Rentabilidade:** margem = lucro ÷ vendas. Giro = vendas ÷ ativo. **ROA = margem × giro.** ROE = lucro ÷ PL.
+M **Alavancagem financeira:** dívida ajuda se o ativo rende mais do que ela custa.
+M **Vertical:** cada conta sobre o total. **Horizontal:** evolução no tempo, com ano-base 100.
+M **Prazos:** estoques = estoque ÷ CMV × 360; clientes = clientes ÷ vendas × 360; fornecedores = fornecedores ÷ compras × 360.
+M **Ciclo operacional** = estoque + recebimento. **Financeiro** = operacional − pagamento.
+M **EBITDA:** lucro antes de juros, impostos, depreciação e amortização. Não é caixa.
+M **Capital de giro líquido** = AC − PC.
+P Pagar dívida de curto prazo à vista **aumenta** a liquidez corrente se ela for maior que 1 e **diminui** se for menor.
+P Liquidez alta demais pode ser dinheiro parado.
+A É um exame de sangue: um número fora do padrão pede contexto, e o histórico vale mais que um dia.
+E Comprar estoque a prazo com liquidez de 2: índice cai.
+E Margem de 10% e giro de 1,5: ROA de 15%.
+N Exame de sangue.|Os índices.|Açúcar no sangue=Liquidez;Pressão=Endividamento;Disposição=Rentabilidade;Exames antigos=Análise horizontal|O corpo tem faixa normal; a empresa depende do setor.
+D Corrente = AC ÷ PC.
+D Seca: sem estoques.
+D ROA = margem × giro.
+D Ciclo financeiro = estoque + recebimento − pagamento.
+D Vertical: participação. Horizontal: evolução.
+R AC de 300, estoques de 120, PC de 150, estocagem de 60 dias, recebimento de 45, pagamento de 40. Seca e ciclo financeiro?|**Seca:** 180 ÷ 150 = 1,2.|**Operacional:** 60 + 45 = 105.|**Financeiro:** 105 − 40.|**Conclusão:** 1,2 e 65 dias.
+X Chamar EBITDA de caixa.|Ignora capital de giro e investimento.
+X Comparar valor nominal de anos distantes.|Considere a inflação.
+X Achar que dívida é sempre ruim.|Pode elevar o retorno.
+Q Com suas palavras: por que uma empresa lucrativa pode quebrar?
+V O que mede a liquidez seca?|Pagar sem depender do estoque.
+V O que é giro do ativo?|Vendas para cada real de ativo.
+V O que é ciclo financeiro?|Dias entre pagar e receber.
+F CONC: Análise das demonstrações contábeis.

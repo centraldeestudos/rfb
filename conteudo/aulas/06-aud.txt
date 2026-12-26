@@ -1,0 +1,306 @@
+@AUD-01|O que é auditoria e quais normas a guiam|Risco, materialidade, ética e independência|Certeza absoluta?
+O Explicar o objetivo da auditoria, os componentes do risco e as exigências éticas.
+S O auditor deu opinião limpa e, meses depois, apareceu uma fraude. Isso prova que ele errou?
+Z Não necessariamente. A auditoria dá **segurança razoável**, alta, mas não absoluta. Há limites: amostras, julgamento e fraude escondida por conluio.
+Z O objetivo é **aumentar a confiança** de quem usa as demonstrações, por meio de uma opinião independente.
+Z Quem elabora as demonstrações e previne fraude é a **administração**. O auditor opina.
+M **Risco de auditoria** = risco de dar opinião errada. É função do **risco de distorção relevante** (inerente + controle) e do **risco de detecção**.
+M **Relação inversa:** risco inerente e de controle altos exigem risco de detecção baixo, com mais testes.
+M **Materialidade:** valor a partir do qual o erro muda a decisão do usuário. A **materialidade para execução** é menor, por segurança.
+M **Ceticismo profissional:** mente questionadora. **Julgamento profissional:** aplicar conhecimento e experiência.
+M **Princípios éticos:** integridade, objetividade, competência e zelo, sigilo e comportamento profissional.
+M **Independência:** de pensamento e na aparência.
+M **Triângulo da fraude:** pressão, oportunidade e racionalização. Fraude tem intenção; erro, não.
+M **Planejamento:** a estratégia global define alcance, época e direção; o plano detalha os testes.
+P Auditoria independente opina; auditoria interna ajuda a organização; auditoria fiscal verifica tributos.
+P O auditor usa especialista, mas a responsabilidade pela opinião continua só dele.
+P Detecção é o único componente do risco que o auditor controla.
+A Pense no exame médico de rotina: aumenta muito a confiança, mas não garante que nada existe.
+E Quem registra, recebe e baixa títulos: falta segregação de funções.
+E Patrimônio líquido negativo e caixa negativo: dúvida sobre a continuidade.
+N O exame de rotina.|A auditoria.|Sintomas da pessoa=Risco inerente;Hábitos de cuidado=Controles;Exame que não achou=Risco de detecção;Laudo=Relatório|O médico trata; o auditor independente apenas opina.
+D Segurança razoável: alta, não absoluta.
+D RA = risco de distorção relevante × risco de detecção.
+D Cinco princípios éticos.
+D Fraude: intencional. Erro: não.
+D Administração: elabora e controla. Auditor: opina.
+R Risco de auditoria desejado de 5%, inerente de 100% e controle de 50%. Qual a detecção aceitável?|**Fórmula:** RA = RI × RC × RD.|**Troque:** 5% = 100% × 50% × RD.|**Isole:** RD = 5% ÷ 50%.|**Conclusão:** 10%.
+X Prometer que não há fraude.|A segurança é razoável.
+X Dizer que o auditor diminui o risco inerente.|Ele só atua na detecção.
+X Achar que independência é só de fato.|A aparência também conta.
+Q Com suas palavras: por que controle fraco obriga a testar mais?
+V O que é materialidade?|O tamanho de erro que influencia o usuário.
+V Quais os lados do triângulo da fraude?|Pressão, oportunidade e racionalização.
+V Quem responde pelas demonstrações?|A administração.
+F NBCTA: NBC TA 200, 240, 300, 315, 320, 570 e 620; NBC PA 01.
+@AUD-02|Evidência, testes e papéis de trabalho|Como o auditor prova o que diz|Por onde começar o teste
+O Escolher o teste e a direção certos para cada risco e avaliar a qualidade da evidência.
+S A suspeita é de dívida que a empresa não registrou. Adianta examinar as dívidas registradas?
+Z Não. O que falta não está nos livros. Parte-se dos **documentos e pagamentos posteriores** para chegar aos registros.
+Z **Superavaliação** (existe mesmo?): do registro ao documento. **Subavaliação** (falta algo?): do documento ao registro.
+M **Testes de controle (observância):** o controle funciona? **Procedimentos substantivos:** o valor está certo? Estes se dividem em testes de detalhes e analíticos.
+M **Procedimentos:** inspeção, observação, confirmação externa, recálculo, reexecução, procedimento analítico e indagação.
+M **Indagação sozinha não basta.** Observação vale só para o momento observado.
+M **Confirmação positiva:** responde sempre. **Negativa:** responde só se discordar; dá menos segurança.
+M **Suficiência** é quantidade; **adequação** é qualidade (relevância e confiabilidade).
+M **Mais confiável:** fonte externa, obtida direto pelo auditor, em documento, original.
+M **Afirmações:** ocorrência, integridade, exatidão, corte, classificação, existência, direitos e obrigações, valorização.
+M **Documentação:** deve permitir que outro auditor experiente entenda o que foi feito, a evidência e a conclusão.
+P Mesmo com risco baixo, há procedimento substantivo em toda classe relevante.
+P Contagem de estoque prova existência, não propriedade.
+P Papéis de trabalho pertencem ao auditor e são sigilosos.
+A Para saber se um convidado faltou na lista, você olha para a sala, e não para a lista.
+E Conta de luz alta e produção declarada baixa: indício de produção omitida.
+E Banco responde direto ao auditor: evidência forte.
+N A lista de convidados.|A direção do teste.|Da lista à sala=Existência;Da sala à lista=Integridade;Perguntar ao convidado=Confirmação externa|Na festa todos podem ser vistos; na auditoria, usa-se amostra.
+D Registro → documento: superavaliação.
+D Documento → registro: omissão.
+D Suficiente = quantidade. Adequada = qualidade.
+D Positiva x negativa: a primeira é mais forte.
+D NBC TA 230: outro auditor deve entender.
+R Verificar se toda mercadoria expedida foi faturada. Qual a direção?|**Risco:** venda sem nota.|**Ponto de partida:** o que saiu, nos documentos de expedição.|**Chegada:** faturas.|**Conclusão:** da expedição para a fatura.
+X Procurar omissão dentro do próprio registro.|Parta de fora.
+X Aceitar só a palavra do gerente.|Indagação precisa de reforço.
+X Chamar recálculo de teste de controle.|Verifica exatidão; é substantivo, em regra.
+Q Com suas palavras: por que a direção do teste muda o que ele prova?
+V O que é reexecução?|O auditor refaz o controle ou procedimento.
+V O que a contagem de estoque prova?|A existência.
+V O que é evidência adequada?|A relevante e confiável.
+F NBCTA: NBC TA 230, 330, 500, 501, 505 e 520.
+@AUD-03|Amostragem em auditoria|Olhar parte e concluir sobre o todo|Quantas notas examinar?
+O Explicar quando usar amostras, os riscos envolvidos e o que muda o tamanho delas.
+S Há 40 mil notas. O auditor examina 200. Como ele pode falar das outras?
+Z **Amostragem** é aplicar o procedimento em menos de 100% dos itens, dando a **todos** a chance de serem escolhidos.
+Z O preço é o **risco de amostragem**: a parte pode não representar o todo.
+Z Com ferramentas de dados, às vezes dá para examinar os 40 mil. Aí não há amostra.
+M **Estatística:** seleção aleatória + avaliação por probabilidade. **Não estatística:** falta uma das duas.
+M **Risco que afeta a eficácia:** concluir que está bom quando não está. Leva a opinião errada. **Que afeta a eficiência:** concluir que está ruim quando está bom. Dá trabalho a mais.
+M **Seleção:** aleatória, sistemática (a cada n itens), por unidade monetária (valor maior, chance maior), ao acaso e em bloco (em geral inadequada).
+M **Estratificação:** separar por faixas reduz a variação e o tamanho da amostra.
+M **Aumenta a amostra:** mais risco, mais distorção esperada, mais segurança desejada. **Diminui:** distorção tolerável maior.
+M **População grande** quase não altera o tamanho.
+M **Projeção:** o erro achado é projetado para a população. **Anomalia:** erro comprovadamente isolado.
+P Item sorteado que não se aplica (cheque cancelado regularmente): troca-se por outro. Documento sumido: conta como erro ou exige alternativa.
+P Escolher só os itens grandes é seleção específica, não amostragem.
+A É provar a sopa com uma colher: basta mexer bem antes. O tamanho da panela importa pouco.
+E Notas de 10 em 10, com início sorteado: sistemática.
+E Só notas de dezembro: bloco.
+N Provar a sopa.|Amostragem.|Mexer a panela=Seleção sem viés;Colher=Amostra;Sal que faltou no fundo=Risco de amostragem|A sopa é igual por toda parte; a população contábil nem sempre.
+D Todas as unidades com chance de seleção.
+D Eficácia: opinião errada. Eficiência: trabalho a mais.
+D Distorção tolerável ≤ materialidade para execução.
+D Tolerável maior → amostra menor.
+D População grande: efeito pequeno.
+R Amostra de R$ 100.000,00 mostrou erro de R$ 2.000,00. A população é de R$ 1.000.000,00. Projeção pela proporção?|**Taxa:** 2.000 ÷ 100.000 = 2%.|**População:** 1.000.000.|**Conta:** 2% de 1.000.000.|**Conclusão:** R$ 20.000,00, a comparar com a distorção tolerável.
+X Dobrar a amostra porque a população dobrou.|O efeito é pequeno.
+X Ignorar documento não encontrado.|Trate como desvio, se não houver alternativa.
+X Chamar 100% de amostragem.|É exame integral.
+Q Com suas palavras: qual dos dois erros é pior para o auditor?
+V O que é distorção tolerável?|O limite de erro aceito para a população.
+V O que faz a estratificação?|Divide a população em grupos parecidos.
+V A seleção ao acaso serve à estatística?|Não.
+F NBCTA: NBC TA 530.
+@AUD-04|Relatório e tipos de opinião|Limpa, com ressalva, adversa ou sem opinião|Relevante e generalizado
+O Escolher o tipo de opinião e localizar cada informação no relatório.
+S A empresa não deixou o auditor ver o estoque, que é metade do ativo. Ele diz que está errado?
+Z Não pode: ele não sabe. Falta evidência. Se o efeito possível é relevante **e generalizado**, ele se **abstém** de opinar.
+Z São duas perguntas: há **erro** ou falta de **evidência**? O efeito é **generalizado**?
+M **Erro relevante, não generalizado:** com ressalva. **Erro generalizado:** adversa.
+M **Falta de evidência, não generalizada:** com ressalva. **Generalizada:** abstenção.
+M **Sem modificação:** demonstrações adequadas em todos os aspectos relevantes.
+M **Ênfase:** chama atenção para algo **já divulgado**. **Outros assuntos:** algo **não** divulgado nas demonstrações, útil para entender a auditoria. Nenhum modifica a opinião.
+M **Principais assuntos de auditoria (PAA):** escolhidos entre os comunicados à governança; obrigatórios em companhias listadas.
+M **Estrutura:** opinião primeiro, depois a base para opinião (onde se afirma a independência), continuidade se houver, PAA, outras informações, responsabilidades, assinatura e data.
+M **Continuidade:** incerteza divulgada: seção própria, opinião limpa. Não divulgada: ressalva ou adversa. Base de continuidade inadequada: adversa.
+P PAA não substitui ressalva.
+P Limitação imposta: primeiro pedir que a administração a retire.
+P Data do relatório: não antes de obter evidência suficiente.
+A Provar um prato: uma pitada de sal a mais é ressalva; prato estragado é adversa; não deixaram provar é abstenção.
+E Estoque com erro só em uma conta: com ressalva.
+E Controladas importantes fora da consolidação: em geral, adversa.
+N Provar um prato.|Os tipos de opinião.|Bom=Sem modificação;Sal a mais=Com ressalva;Estragado=Adversa;Não deixaram provar=Abstenção|O provador pode mudar de ideia; o relatório tem data e assinatura.
+D Erro: ressalva ou adversa.
+D Falta de evidência: ressalva ou abstenção.
+D Ênfase: já divulgado.
+D PAA: companhias listadas.
+D Independência: na base para opinião.
+R Processo judicial grande, bem explicado em nota. O auditor quer chamar a atenção. O que usa?|**Há erro?** Não.|**Falta evidência?** Não.|**Está divulgado?** Sim.|**Conclusão:** parágrafo de ênfase, com opinião sem modificação.
+X Usar ênfase no lugar de ressalva.|Se há erro, modifica-se a opinião.
+X Dar adversa por falta de evidência.|É ressalva ou abstenção.
+X Pôr a opinião no fim.|Ela abre o relatório.
+Q Com suas palavras: o que quer dizer “generalizado”?
+V Quando se abstém?|Falta de evidência com efeito possível relevante e generalizado.
+V O que é PAA?|Assunto que mais exigiu atenção do auditor.
+V Onde se declara a independência?|Na base para opinião.
+F NBCTA: NBC TA 560, 570, 700, 701, 705 e 706.
+@AUD-05|Fraudes no caixa, bancos, clientes e estoques|Dinheiro que aparece ou some|O caixa ficou negativo
+O Reconhecer fraudes no ativo circulante e as presunções de omissão de receita.
+S No dia 10 de março, o caixa da empresa mostrava saldo credor. Dá para gastar dinheiro que não se tem?
+Z Não. Se saiu mais do que entrou, houve entrada que **não foi registrada**. Daí a lei presumir **omissão de receita**.
+Z A presunção é **relativa**: a empresa pode provar o contrário, mas a prova é dela.
+M **Saldo credor de caixa:** some-se dia a dia, e não só no fim do mês.
+M **Suprimento de caixa pelo sócio:** exige provar **efetiva entrega** e **origem** do dinheiro. Faltou uma, cabe arbitrar a receita.
+M **Depósito bancário sem origem:** analisado **um a um**, sem as transferências entre contas da própria empresa.
+M **Kiting:** depósito em um banco registrado antes de lançar o saque em outro. Teste: transferências perto do fechamento.
+M **Lapping:** usar o recebimento de um cliente para cobrir o desvio de outro. Teste: confirmar saldos e comparar datas.
+M **Baixa fictícia de clientes:** dá como perdido o que foi recebido.
+M **Estoques:** auditoria por espécie compara entradas, saídas e saldo. Falta indica venda sem nota; sobra, compra sem nota. A diferença é avaliada pelo preço **médio**.
+M **Corte:** documentos logo antes e depois do fechamento.
+P Estoque final inflado reduz o custo e aumenta o lucro; reduzido, faz o contrário e adia imposto.
+P Suprimento de estranho ou de sócio só escapa com as **duas** provas.
+A É a carteira do filho: se a mesada é 100 e ele gastou 150, houve 50 de algum lugar.
+E Cliente “perdido” que segue comprando: baixa suspeita.
+E Compra omitida e venda registrada: caixa sem explicação.
+N A carteira do filho.|Presunção de omissão.|Mesada=Receita registrada;Gasto maior=Saldo credor;Explicação com recibo=Prova em contrário|O filho explica de boca; a empresa precisa de documento.
+D Saldo credor de caixa: presunção de receita omitida.
+D Suprimento: entrega + origem.
+D Depósitos: exame individualizado.
+D Kiting: entre bancos. Lapping: entre clientes.
+D Falta de estoque: venda; sobra: compra.
+R Estoque inicial de 100, compras de 500, vendas de 480 e contagem de 90 unidades. O que houve?|**Deveria restar:** 100 + 500 − 480 = 120.|**Há:** 90.|**Falta:** 30.|**Conclusão:** indício de 30 unidades vendidas sem nota, avaliadas pelo preço médio.
+X Aceitar só o recibo do sócio.|Precisa de origem e entrega.
+X Somar todos os depósitos.|Tire transferências próprias.
+X Tratar a presunção como absoluta.|Admite prova em contrário.
+Q Com suas palavras: por que o caixa não pode ficar credor?
+V O que é lapping?|Cobrir o desvio de um cliente com o pagamento de outro.
+V O que indica sobra de estoque?|Compra sem registro.
+V De quem é o ônus da prova?|Do contribuinte.
+F D9580: Arts. 293 a 299.
+F NBCTA: Testes sobre caixa, clientes e estoques.
+@AUD-06|Auditoria no ativo não circulante|Imobilizado, investimentos e intangíveis|Máquina que ninguém vê
+O Escolher testes para bens ocultos, vendas fictícias, depreciação e perdas.
+S Há uma máquina nova funcionando na fábrica e nenhum registro dela. O que isso sugere?
+Z É **ativo oculto**: existe e não está nos livros. Costuma indicar compra paga com dinheiro de receita omitida.
+Z O contrário também ocorre: bem registrado que não existe, ou venda que nunca aconteceu.
+M **Achar o oculto:** da inspeção física para os livros. **Achar o inexistente:** dos livros para o físico.
+M **Venda fictícia de imóvel:** conferir matrícula e crédito bancário.
+M **Custo do imobilizado:** preço, frete, instalação, tributos não recuperáveis, desmontagem futura. Fora: propaganda, treinamento, administração geral.
+M **Gasto do período x do ativo:** reparo comum é despesa; melhoria que gera benefício futuro é ativo. Lançar máquina como despesa reduz o lucro do ano.
+M **Terreno** é registrado separado e, em geral, não deprecia.
+M **Valor recuperável:** o maior entre valor em uso e valor justo menos despesas de venda. Contábil acima dele: perda.
+M **Intangível de vida indefinida:** não amortiza; teste ao menos anual.
+M **Equivalência patrimonial:** percentual sobre a variação do patrimônio da investida; excluída do lucro real.
+P Terreno comprado para construir e vender é estoque.
+P Fisco e auditoria independente têm receios opostos: um teme lucro menor; a outra, ativo inflado.
+A É conferir a mudança: da casa para a lista, descobre o que não foi listado; da lista para a casa, o que sumiu.
+E Depreciação de bem parado há anos e sem uso: exige rever vida útil e perda.
+E Ganho de equivalência: 30% de 200.000 = 60.000.
+N Conferir a mudança.|A direção do teste.|Casa→lista=Bem oculto;Lista→casa=Bem inexistente;Recibo=Matrícula e extrato|Na mudança você conhece os bens; na empresa, precisa de controle patrimonial.
+D Ativo oculto: indício de receita omitida.
+D Recuperável: maior entre uso e venda líquida.
+D Vida indefinida: teste anual.
+D Terreno: separado e sem depreciação.
+D Equivalência: % × variação do PL.
+R Valor contábil de R$ 500 mil, em uso de 420 mil e de venda líquido de 450 mil. Perda?|**Recuperável:** o maior, 450.|**Compare:** 500 > 450.|**Diferença:** 50.|**Conclusão:** perda de R$ 50 mil.
+X Usar o menor valor no teste.|Usa-se o maior.
+X Pôr treinamento no custo da máquina.|É despesa.
+X Amortizar marca de vida indefinida.|Só se testa a perda.
+Q Com suas palavras: por que um bem fora dos livros interessa ao fisco?
+V Como provar a venda de imóvel?|Matrícula e recebimento no banco.
+V O que é valor em uso?|Valor presente dos fluxos esperados do bem.
+V Terreno deprecia?|Em geral, não.
+F NBC: NBC TG 01, 04, 18, 27 e 28.
+F NBCTA: Testes no ativo não circulante.
+@AUD-07|Auditoria no passivo e no patrimônio líquido|Dívida que não existe e dívida que falta|A conta já paga
+O Diferenciar passivo fictício de passivo oculto e seus efeitos.
+S O balanço mostra uma duplicata que foi paga em outubro. Por que alguém deixaria a dívida lá?
+Z Porque pagou com dinheiro que não podia aparecer. É o **passivo fictício**, e a lei presume **omissão de receita**.
+Z Já o **passivo oculto** é a dívida real que ficou fora: melhora a imagem da empresa.
+M **Testar fictício:** pedir comprovantes, confirmar com o fornecedor, ver pagamentos.
+M **Testar oculto:** pagamentos **posteriores** ao balanço, notas não lançadas, processos judiciais.
+M **Compra não registrada com estoque contado:** custo e passivo menores, lucro maior.
+M **Aumento de capital em dinheiro pelo sócio:** comprovar origem e entrega.
+M **Provisão:** obrigação presente, saída provável e valor estimado. Férias e 13º se registram por competência.
+M **Desmontagem futura:** provisão a valor presente, somada ao custo do ativo.
+M **Dívida com cláusula descumprida** na data do balanço: vai ao circulante, salvo acordo anterior.
+M **Patrimônio líquido:** ágio na emissão de ações é reserva de capital; subvenção passa pelo resultado e pode ir à reserva de incentivos fiscais.
+P Fictício: superavalia passivo. Oculto: subavalia.
+P Ônus de provar que a dívida existe: do contribuinte.
+A Fictício é guardar boleto já pago fingindo que deve. Oculto é esconder na gaveta o boleto que chegou.
+E Fornecedor diz que recebeu em outubro: fictício.
+E Conta de luz de dezembro registrada em janeiro: passivo omitido.
+N Boletos em casa.|Os dois passivos.|Boleto pago na pilha de contas=Fictício;Boleto escondido=Oculto;Extrato do banco=Teste|Em casa é distração; na empresa, pode ser fraude.
+D Fictício: já pago ou inexistente; presume receita omitida.
+D Oculto: achado por pagamentos posteriores.
+D Reserva de capital: ágio na emissão.
+D Provisão: presente, provável e estimável.
+D Cláusula descumprida: circulante.
+R Fornecedores de R$ 80 mil; confirmados, R$ 50 mil; os outros 30 mil foram pagos antes do balanço. Efeito?|**Mantido sem existir:** 30 mil.|**Nome:** passivo fictício.|**Consequência:** presunção de omissão de receita.|**Conclusão:** R$ 30 mil, salvo prova em contrário.
+X Procurar dívida oculta na lista de fornecedores.|Olhe pagamentos posteriores.
+X Lançar ágio de ações como receita.|É reserva de capital.
+X Deixar férias para o pagamento.|Registram-se por competência.
+Q Com suas palavras: por que manter uma dívida paga nos livros?
+V Quem prova o passivo?|O contribuinte.
+V Onde vai o ágio na emissão?|Reserva de capital.
+V O que revela passivo oculto?|Pagamento após o balanço.
+F D9580: Presunções de omissão de receita.
+F NBC: NBC TG 07, 25 e 26.
+@AUD-08|Contas de resultado e lucro disfarçado|Receita de menos, despesa demais|A viagem do sócio
+O Testar receitas e despesas e identificar distribuição disfarçada de lucros.
+S A empresa pagou a viagem de férias do sócio e lançou como despesa. Qual o problema?
+Z A despesa não é **necessária** à atividade. Ela reduz o lucro tributável sem poder.
+Z O fisco procura **receita a menos** e **despesa a mais**. O auditor independente costuma temer o contrário: lucro inflado.
+M **Receita:** reconhece-se quando o controle passa ao cliente ou o serviço é executado. Testes: corte, sequência de notas, da expedição para a fatura.
+M **Receita antecipada:** faturar mercadoria que não saiu, sem pedido do cliente. Estorna-se.
+M **Adiar receita** de serviço já prestado reduz o tributo do ano.
+M **Despesas:** documento hábil, necessidade, período certo. Nota em duplicidade, fornecedor inexistente e bem do ativo lançado como despesa são achados comuns.
+M **Distribuição disfarçada de lucros (DDL):** negócio com **pessoa ligada** em condição de favor: vender por preço notoriamente menor, comprar por preço maior, perder sinal em favor dela, pagar aluguel ou juros acima do mercado.
+M **Pessoa ligada:** sócio ou acionista, administrador, cônjuge e parentes até o terceiro grau.
+M **Afasta a DDL:** provar interesse da empresa em condições estritamente comutativas.
+M **Valor de mercado sem mercado ativo:** negociações recentes ou laudo.
+P Preço “um pouco” diferente não basta: a lei fala em **notoriamente**.
+P Para efeito fiscal, documento bonito sem serviço prestado não prova a despesa.
+A É vender o carro da firma ao primo pela metade do preço: a firma perdeu, o primo ganhou, e isso é lucro entregue por outro nome.
+E Compra de terreno do sócio pelo dobro: DDL.
+E Mesma nota lançada em março e abril: despesa superavaliada.
+N O carro da firma.|Lucro disfarçado.|Primo=Pessoa ligada;Metade do preço=Valor notoriamente menor;Avaliação de mercado=Prova|Entre parentes é favor; na empresa, é base de imposto.
+D Fisco: receita de menos, despesa de mais.
+D Despesa dedutível: necessária, usual e normal.
+D DDL: pessoa ligada + favorecimento.
+D Defesa: condições comutativas.
+D Corte: expedição perto do fechamento.
+R Empresa vende ao diretor, por R$ 60 mil, veículo que vale R$ 150 mil. Qual o valor em discussão?|**Pessoa ligada?** Diretor, sim.|**Preço:** notoriamente inferior.|**Diferença:** 90 mil.|**Conclusão:** presume-se DDL de R$ 90 mil, salvo prova.
+X Aceitar despesa pessoal do sócio.|Falta necessidade.
+X Exigir que o beneficiário seja sócio.|Administrador e parente também contam.
+X Reconhecer venda sem entrega.|O controle não passou.
+Q Com suas palavras: por que o lucro se “disfarça” nesses negócios?
+V Quem é pessoa ligada?|Sócio, administrador e parentes, nos termos da regra.
+V O que o fisco teme na receita?|A subavaliação.
+V O que afasta a presunção?|Prova de interesse da empresa e condições de mercado.
+F D9580: Arts. 311, 528 e 529.
+F NBC: NBC TG 47.
+@AUD-09|Importação e sigilo bancário|Preço declarado, câmbio e LC 105|O banco pode falar?
+O Testar operações de importação e aplicar os requisitos da LC 105/2001.
+S O fiscal quer ver o extrato da empresa. Precisa de ordem do juiz?
+Z Não, se cumprir a lei. O STF considerou válido o acesso direto pelo fisco (Tema 225): o sigilo é **transferido**, não quebrado.
+Z Há dois requisitos do art. 6º: **processo ou procedimento fiscal em curso** e exame **indispensável**.
+M **Art. 5º:** bancos informam, de forma periódica, movimentações globais. Não inclui operações da administração pública direta e indireta.
+M **Art. 6º:** exame de documentos e contas no caso concreto. A autoridade declara que cumpriu as exigências.
+M **Dever de sigilo:** o resultado fica protegido; quem usa mal responde pessoalmente. Quebra ilegal é crime. Omitir ou atrasar informação sem motivo tem a mesma pena.
+M **Importação, subfaturamento:** declarar menos para pagar menos tributo. **Superfaturamento:** inflar custo aqui e mandar dinheiro para fora.
+M **Testes:** contrato de câmbio x declaração, preço de similares, frete e seguro, quem de fato pagou.
+M **Interposição fraudulenta:** empresa sem recursos importando para outro.
+M **Custo do importado:** preço, frete, seguro e tributos **não recuperáveis**.
+M **Empresas do mesmo grupo:** princípio arm’s length (Lei 14.596/2023).
+P Tribunal de Contas e polícia têm regras diferentes das do fisco.
+P Informação entre fiscos exige lei ou convênio e mantém o sigilo.
+A É a chave do cofre entregue de um guarda a outro: o cofre continua fechado para o resto do mundo.
+E Empresa recém-criada, sem capital, importa milhões: suspeita de interposição.
+E Pagamento maior que a fatura: indício de subfaturamento.
+N A chave do cofre.|A transferência do sigilo.|Banco=Primeiro guarda;Fisco=Segundo guarda;Vazamento=Crime e responsabilidade|O guarda abre quando quer; o fiscal, só com procedimento e necessidade.
+D LC 105, art. 6º: procedimento em curso + indispensável.
+D Tema 225 do STF: acesso constitucional.
+D Art. 5º, § 3º: administração pública fora.
+D Subfaturar: menos tributo. Superfaturar: enviar lucro.
+D Custo: só tributos não recuperáveis.
+R Fatura de US$ 20 mil e remessas ao fornecedor de US$ 35 mil pela mesma compra. Leitura?|**Declarado:** 20.|**Pago:** 35.|**Diferença:** 15 fora da declaração.|**Conclusão:** indício de subfaturamento de US$ 15 mil.
+X Exigir sempre ordem judicial.|A LC 105 permite o acesso direto, com requisitos.
+X Dizer que o sigilo acaba.|Ele passa ao fisco, que deve guardá-lo.
+X Incluir tributo recuperável no custo.|Vai para o ativo a recuperar.
+Q Com suas palavras: o que quer dizer “transferência” do sigilo?
+V Quais os dois requisitos do art. 6º?|Procedimento em curso e indispensabilidade.
+V Quem usa mal a informação responde como?|Pessoal e diretamente.
+V O que é subfaturamento?|Declarar preço menor que o real.
+F LC105: Arts. 5º, 6º, 8º, 10 e 11.
+F STF: Tema 225 da repercussão geral.
+F D6759: Valor aduaneiro e interposição.

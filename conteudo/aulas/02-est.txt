@@ -1,0 +1,135 @@
+@EST-10|Probabilidade condicional, independência e Bayes|Como uma informação nova muda a chance|O alerta quase sempre erra?
+O Calcular probabilidades quando já se sabe algo, reconhecer eventos independentes e aplicar o Teorema de Bayes.
+S Um sistema acerta 90% das fraudes e só alerta por engano em 20% das declarações corretas. Tocou o alerta. A chance de fraude é 90%?
+Z **Probabilidade condicional** é a chance de A quando já sabemos que B aconteceu. Escreve-se P(A|B), “A dado B”.
+Z Saber que B ocorreu encolhe o mundo: só contam os casos em que B é verdade.
+Z O jeito mais seguro na prova é **usar 100 ou 1.000 casos** e contar, em vez de decorar fórmula.
+M **Fórmula:** P(A|B) = P(A e B) ÷ P(B).
+M **Produto:** P(A e B) = P(B) × P(A|B).
+M **Independentes:** saber de um não muda o outro. Então P(A|B) = P(A) e P(A e B) = P(A) × P(B).
+M **Mutuamente exclusivos** não ocorrem juntos: P(A e B) = 0. Com chances positivas, são **dependentes**.
+M **Probabilidade total:** some os caminhos. Se 60% vêm de Ana, que erra 2%, e 40% de Bruno, que erra 5%, o erro total é 0,6 × 0,02 + 0,4 × 0,05 = 3,2%.
+M **Bayes** inverte a pergunta: do efeito para a causa. É o caminho desejado dividido pela soma de todos os caminhos.
+P “Dado que”, “sabendo que” e “entre os que” indicam condicional: o denominador muda.
+P P(A|B) é diferente de P(B|A). A banca oferece a invertida como distrator.
+P “Pelo menos um”: calcule 1 − P(nenhum).
+A Imagine uma sala com 100 pessoas. A informação nova manda sair quem não cumpre a condição. A probabilidade é calculada só com quem ficou.
+E Baralho: sabendo que a carta é figura (12), a chance de ser rei é 4/12 = 1/3.
+E Dois dados: saber que o primeiro deu 6 não muda o segundo. São independentes.
+N Uma peneira.|A condição.|Todos os grãos=Todos os casos;O que passou na peneira=Casos em que B ocorreu;Grãos bons entre os que passaram=A dado B|A peneira tira grãos para sempre; na probabilidade, só mudamos o grupo que olhamos.
+D P(A|B) = P(A e B) ÷ P(B).
+D Independentes: P(A e B) = P(A) × P(B).
+D Exclusivos: P(A e B) = 0.
+D P(A ou B) = P(A) + P(B) − P(A e B).
+D Bayes: caminho desejado ÷ soma dos caminhos.
+R De 100 declarações, 10 têm fraude. O alerta toca em 90% das fraudes e em 20% das corretas. Tocou. Qual a chance de fraude?|**Fraudes com alerta:** 90% de 10 = 9.|**Corretas com alerta:** 20% de 90 = 18.|**Total de alertas:** 27.|**Conclusão:** 9 ÷ 27 = 1/3, cerca de 33%.
+X Responder 90% porque o sistema acerta 90%.|Essa é a chance de alerta dada a fraude, e não o contrário.
+X Chamar eventos exclusivos de independentes.|Se um impede o outro, eles dependem.
+X Somar as probabilidades sem tirar a interseção.|Desconte P(A e B).
+Q Com suas palavras: por que um teste muito bom pode errar bastante quando o problema é raro?
+V O que muda na condicional?|O denominador: só contam os casos da condição.
+V Como testar independência?|Ver se P(A e B) é igual ao produto.
+V Para que serve Bayes?|Passar do resultado observado para a causa provável.
+F CONC: Probabilidade condicional e Teorema de Bayes.
+@EST-11|Poisson e exponencial: contar e esperar|Quantos chegam e quanto tempo falta|Já esperei muito, falta menos?
+O Calcular probabilidades com Poisson, relacionar a taxa ao tempo médio e aplicar a falta de memória da exponencial.
+S Chegam, em média, 2 caminhões por hora. Você já esperou meia hora sem nenhum. A chance de chegar um na próxima meia hora aumentou?
+Z **Poisson** conta **quantas vezes** algo ocorre num intervalo (hora, página, quilômetro), quando só sabemos a média.
+Z **Exponencial** mede **quanto tempo** se espera até a próxima ocorrência.
+Z As duas são o mesmo fenômeno visto de dois lados: número de chegadas e tempo entre elas.
+M **Poisson:** P(X = x) = e^(−λ) × λ^x ÷ x!, em que λ é a média no intervalo.
+M **Média = variância = λ.** É a marca da Poisson.
+M **Ajuste o intervalo:** 2 por hora são 4 em duas horas e 1 em meia hora. Faça isso antes de tudo.
+M **Exponencial:** média = 1/λ. Com 4 chegadas por hora, espera-se 15 minutos em média. O desvio-padrão também é 1/λ.
+M **P(T > t) = e^(−λt)** e P(T ≤ t) = 1 − e^(−λt).
+M **Falta de memória:** o tempo já esperado não muda a chance do que falta.
+M **Poisson no lugar da binomial:** quando n é grande e p é pequeno, com λ = n × p.
+P “Pelo menos um” em Poisson: 1 − e^(−λ).
+P A banca muda a unidade no meio da questão: taxa por hora, pergunta em minutos.
+P Exponencial é assimétrica: a média é maior que a mediana.
+A Poisson é contar quantos ônibus passaram. Exponencial é olhar o relógio entre um ônibus e outro.
+E Média de 3 processos por dia: em 5 dias, λ = 15.
+E Lâmpada com vida exponencial: se já durou 500 horas, a chance de durar mais 100 é a mesma de uma nova.
+N Gotas numa torneira que pinga.|Chegadas ao acaso.|Contar gotas em um minuto=Poisson;Medir o tempo entre gotas=Exponencial;Ritmo da torneira=λ|A torneira pode ter ritmo certo; na Poisson, as chegadas são aleatórias.
+D P(X = 0) = e^(−λ).
+D Média e variância da Poisson: λ.
+D Média da exponencial: 1/λ.
+D P(T > t) = e^(−λt).
+D Falta de memória: só a exponencial, entre as contínuas.
+R Média de 2 chamados por hora. Qual a chance de nenhum em 30 minutos? (e⁻¹ = 0,37)|**Ajuste a taxa:** 2 por hora = 1 em meia hora.|**Fórmula com x = 0:** P = e^(−1).|**Valor:** 0,37.|**Conclusão:** 37%.
+X Usar λ sem ajustar o intervalo.|Converta para o tempo da pergunta.
+X Dizer que a espera longa aumenta a chance.|A exponencial não tem memória.
+X Trocar λ por 1/λ.|λ é taxa; 1/λ é tempo médio.
+Q Com suas palavras: qual a diferença entre o que a Poisson e a exponencial medem?
+V Qual a variância de uma Poisson de média 4?|4.
+V Com 6 chegadas por hora, qual o tempo médio entre elas?|10 minutos.
+V O que é falta de memória?|O tempo já esperado não muda a probabilidade futura.
+F CONC: Distribuições de Poisson e exponencial.
+@EST-12|Valor-p, poder e os dois erros|Como um teste decide e como pode errar|Condenar inocente ou soltar culpado?
+O Interpretar o valor-p, distinguir os erros tipo I e tipo II e explicar o que aumenta o poder do teste.
+S Um teste deu valor-p de 0,03. O chefe conclui: “há 3% de chance de a hipótese nula ser verdadeira”. Ele está certo?
+Z A **hipótese nula (H0)** é o ponto de partida: “nada mudou”, “não há diferença”. O teste verifica se os dados são estranhos demais para ela.
+Z **Valor-p** é a chance de obter um resultado tão extremo quanto o observado, ou mais, **supondo H0 verdadeira**.
+Z Valor-p pequeno: os dados combinam mal com H0, e ela é rejeitada. O chefe errou: o valor-p não é a chance de H0 ser verdadeira.
+M **Regra:** valor-p ≤ α, rejeita H0. Valor-p > α, não rejeita. O α (nível de significância) é escolhido antes.
+M **Erro tipo I:** rejeitar H0 verdadeira. Sua chance é α.
+M **Erro tipo II:** não rejeitar H0 falsa. Sua chance é β.
+M **Poder = 1 − β:** chance de rejeitar H0 quando ela é falsa.
+M **O que aumenta o poder:** amostra maior, efeito maior, menos variabilidade, α maior.
+M **Bilateral x unilateral:** “diferente de” usa as duas caudas; “maior que” ou “menor que”, uma.
+M **Estatística z:** (média amostral − valor de H0) ÷ (σ ÷ √n).
+P Não rejeitar H0 **não prova** que ela é verdadeira; só faltou evidência.
+P Com a mesma amostra, reduzir α aumenta β. Só mais dados reduzem os dois.
+P Quem rejeita a 1% também rejeita a 5%. O contrário não vale.
+A Um julgamento: H0 é “inocente”. Condenar inocente é o tipo I; soltar culpado é o tipo II. O valor-p diz quão estranhas são as provas se a pessoa for inocente.
+E Valor-p de 0,03: rejeita a 5%, não rejeita a 1%.
+E Fiscalização que não acha a fraude que existia: erro tipo II.
+N Um alarme de incêndio.|Os erros do teste.|Tocar sem fogo=Erro tipo I;Não tocar com fogo=Erro tipo II;Tocar quando há fogo=Poder;Sensibilidade do alarme=α|O alarme é regulado uma vez; no teste, escolhemos α para cada estudo.
+D Valor-p ≤ α: rejeita H0.
+D α = P(erro tipo I).
+D β = P(erro tipo II).
+D Poder = 1 − β.
+D z = (x̄ − μ0) ÷ (σ/√n).
+R H0: μ = 50; n = 36; média 52; σ = 6. Teste bilateral a 5% (crítico 1,96).|**Erro padrão:** 6 ÷ √36 = 1.|**z:** (52 − 50) ÷ 1 = 2.|**Compare:** 2 > 1,96.|**Conclusão:** rejeita-se H0 a 5%.
+X Dizer que o valor-p é a chance de H0.|Ele é calculado supondo H0 verdadeira.
+X Dizer que “aceitamos H0”.|O correto é “não rejeitamos”.
+X Confundir α com β.|α é do inocente condenado; β, do culpado solto.
+Q Com suas palavras: por que aumentar a amostra ajuda a achar uma diferença real?
+V O que é erro tipo I?|Rejeitar H0 verdadeira.
+V O que é poder?|A chance de rejeitar H0 falsa.
+V Valor-p de 0,08 a 5%: decisão?|Não rejeita H0.
+F CONC: Testes de hipóteses.
+@EST-13|Regressão múltipla e logística|Prever números e prever “sim ou não”|Mais variáveis, melhor modelo?
+O Interpretar coeficientes da regressão múltipla, avaliar o ajuste e saber quando usar a regressão logística.
+S Você quer prever duas coisas: quanto uma empresa vai pagar e se ela vai atrasar. O mesmo modelo serve?
+Z **Regressão múltipla** usa várias informações (faturamento, setor, idade da empresa) para prever um **número**.
+Z **Regressão logística** usa várias informações para prever a **chance de um sim**: atrasa ou não, fraude ou não.
+Z No exemplo, o valor pede regressão linear; o atraso pede logística.
+M **Coeficiente parcial:** em Y = 10 + 2X1 − 3X2, subir X1 em 1 aumenta Y em 2, **com X2 parado**.
+M **R²:** parte da variação de Y explicada pelo modelo. Nunca cai quando se acrescenta variável; por isso se usa o **R² ajustado** para comparar.
+M **Multicolinearidade:** explicativas muito parecidas entre si. Os coeficientes ficam instáveis; mede-se pelo VIF.
+M **Suposições dos erros:** média zero, variância constante (homocedasticidade), independência e normalidade para os testes.
+M **Logística:** modela o logaritmo da chance (odds). Chance = p ÷ (1 − p). A probabilidade fica sempre entre 0 e 1.
+M **Interpretação:** e elevado ao coeficiente é a **razão de chances**. Se vale 2, a chance dobra a cada unidade.
+M **Avaliação do classificador:** acurácia, precisão (dos alertas, quantos eram verdade) e recall ou sensibilidade (das fraudes, quantas foram pegas).
+P Odds de 3 para 1 é probabilidade de 3/4, e não de 1/3.
+P Correlação ou coeficiente significativo não provam causa.
+P Se só 1% são fraudes, dizer “ninguém frauda” acerta 99%. Acurácia alta engana.
+A A linear é uma régua: responde “quanto”. A logística é um termômetro de zero a cem por cento: responde “qual a chance”.
+E Prever o valor da arrecadação do mês: linear múltipla.
+E Prever se a declaração cairá em malha: logística.
+N Uma receita de bolo.|Regressão múltipla.|Ingredientes=Variáveis explicativas;Quantidade de cada um=Coeficientes;Bolo pronto=Previsão;Diferença do esperado=Erro|No bolo os ingredientes reagem juntos; no modelo simples, os efeitos apenas se somam.
+D R² ajustado: penaliza variável inútil.
+D VIF alto: multicolinearidade.
+D Odds = p ÷ (1 − p). p = odds ÷ (1 + odds).
+D Precisão: acertos entre os alertas. Recall: acertos entre os casos reais.
+D Homocedasticidade: variância constante dos erros.
+R Um modelo dá odds de 4 para inadimplência. Qual a probabilidade?|**Fórmula:** p = odds ÷ (1 + odds).|**Conta:** 4 ÷ 5.|**Resultado:** 0,8.|**Conclusão:** 80% de chance.
+X Usar regressão linear para resposta sim ou não.|Ela pode prever chance menor que 0 ou maior que 1.
+X Escolher o modelo pelo maior R² comum.|Use o ajustado ou dados de teste.
+X Ler o coeficiente sem “mantidas as demais”.|O efeito é parcial.
+Q Com suas palavras: por que a acurácia pode enganar quando a fraude é rara?
+V Quando usar logística?|Quando a resposta é sim ou não.
+V O que o R² ajustado corrige?|O aumento automático com variáveis inúteis.
+V Se e^β = 1,5, o que ocorre?|A chance aumenta 50% por unidade.
+F CONC: Regressão linear múltipla e logística.

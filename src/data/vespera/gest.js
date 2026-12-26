@@ -49,4 +49,10 @@ export const VESPERA_GEST = {
     pegadinhas: ['**Vedações à contratante (art. 4º):** criar subordinação com empregados da contratada, indicar pessoas, prever a remuneração deles no edital, pedir tarefas fora do objeto.', 'Preposto é da **contratada**; fiscal e gestor são da Administração.', 'Exceção do art. 3º, § 2º: empresas públicas de TIC criadas para esse fim.', 'A gestão estratégica de TIC deve ficar com o **Estado**.'],
     base: ['Decreto estadual 15.404/2014, arts. 2º a 8º.'],
   },
+  'GEST-13': {
+    cai: ['**Projeto:** esforço **temporário** para criar produto, serviço ou resultado **único**. **Operação:** trabalho contínuo e repetido.', '**Grupos de processos:** iniciação, planejamento, execução, monitoramento e controle, encerramento. Eles se sobrepõem.', '**Termo de abertura:** autoriza o projeto e dá autoridade ao gerente.', '**EAP (estrutura analítica):** divide o escopo em entregas menores; o nível mais baixo é o **pacote de trabalho**.', '**Caminho crítico:** a sequência **mais longa** de atividades; define o menor prazo possível.', '**Ciclo de vida:** preditivo (escopo definido no início), iterativo, incremental, **ágil** ou híbrido.', '**Scrum:** papéis de dono do produto, Scrum Master e desenvolvedores; ciclos curtos (sprints) de até um mês.'],
+    numeros: ['Restrições clássicas: escopo, prazo e custo, com efeito na qualidade.', 'Folga no caminho crítico: em regra, **zero**.', 'Valor agregado: variação de custo = VA − CR; variação de prazo = VA − VP; IDC = VA ÷ CR; IDP = VA ÷ VP. Abaixo de 1: acima do custo ou atrasado.', 'Portfólio > programa > projeto.'],
+    pegadinhas: ['Monitoramento acontece **durante todo** o projeto, e não só no fim.', 'Caminho crítico é o **mais longo**, e não o mais curto.', 'Compressão (crashing) adiciona recursos e custo; paralelismo (fast tracking) sobrepõe atividades e aumenta o risco.', 'Aumento de escopo sem controle: mudança precisa ser analisada e aprovada.', 'Ágil não significa sem planejamento: planeja-se em ciclos.'],
+    base: ['Gerenciamento de projetos (conceitos do Guia PMBOK e do Guia do Scrum), com texto próprio.'],
+  },
 };
