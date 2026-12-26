@@ -28,7 +28,7 @@ const CENAS = {
   ...lote('rlm', ['rlm-01-condicional', 'rlm-02-conjuntos', 'rlm-03-numeros', 'rlm-04-proporcoes', 'rlm-05-deducoes', 'rlm-06-sequencias', 'rlm-07-dados', 'rlm-08-contagem', 'rlm-09-geometria', 'rlm-10-estatistica']),
   ...lote('adm', ['adm-01-fundamentos', 'adm-02-organizacao', 'adm-05-poderes', 'adm-06-ato', 'adm-07-servicos', 'adm-08-controle', 'adm-09-institutos']),
   ...lote('gest', ['gest-01-estrutura', 'gest-02-comportamento', 'gest-03-equipes', 'gest-04-6es', 'gest-05-qualidade']),
-  ...lote('est', ['est-01-dados', 'est-02-frequencias', 'est-03-posicao']),
+  ...lote('est', ['est-01-dados', 'est-02-frequencias', 'est-03-posicao', 'est-04-dispersao', 'est-05-exploracao', 'est-06-distribuicoes', 'est-07-inferencia', 'est-08-regressao', 'est-09-series']),
   'adm-16-aula': doLote('gest', 'gest-06-licitacoes'), // aula daqui: videoaula de outro lote
 };
 // Prontos, mas fora da aula até o dono aprovar. Para publicar, passe o lote para CENAS.
