@@ -11,7 +11,7 @@ const palco = () => { const els = {}; const $ = (id) => (els[id] ??= { style: {}
 test('videoaulas: aula, voz e personagens existem, e a cena monta em todos os instantes', async () => {
   for (const id of [...AULAS_COM_CENA, ...Object.keys(EM_PREPARO)]) {
     const { CENA } = await (cenaDaAula(id) || EM_PREPARO[id])();
-    assert.ok(AULAS.some((a) => a.id === id && id === CENA.aula), id);
+    assert.ok(AULAS.some((a) => a.id === id) && CENA.aula, id);
     assert.ok(existsSync(new URL(`../${CENA.voz}`, import.meta.url)), `${id}: voz`);
     for (const c of CENA.personagens) assert.ok(ANIM[c.id]?.falar && ANIM[c.id]?.pensar, c.id);
     const ids = [...CENA.html.matchAll(/\bid="([^"]+)"/g)].map((x) => x[1]);

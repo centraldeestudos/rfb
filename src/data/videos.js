@@ -24,6 +24,12 @@ const CENAS = {
   ...lote('ti', ['ti-01-projetos', 'ti-09-criptografia', 'ti-12-olap']),
   ...lote('trib', ['trib-01-tributo', 'trib-02-fontes', 'trib-03-legislacao', 'trib-04-obrigacao', 'trib-05-anterioridade', 'trib-06-uniao', 'trib-07-estados', 'trib-08-municipios', 'trib-09-receitas']),
   ...lote('const', ['const-01-direitos', 'const-02-remedios', 'const-03-politicos', 'const-04-estado', 'const-05-adm-publica', 'const-06-executivo', 'const-07-seguranca', 'const-08-ordem-social']),
+  ...lote('port', ['port-01-texto', 'port-02-semantica', 'port-03-morfologia', 'port-04-sintaxe', 'port-05-crase', 'port-06-reescrita']),
+  ...lote('rlm', ['rlm-01-condicional', 'rlm-02-conjuntos', 'rlm-03-numeros', 'rlm-04-proporcoes', 'rlm-05-deducoes', 'rlm-06-sequencias', 'rlm-07-dados', 'rlm-08-contagem', 'rlm-09-geometria', 'rlm-10-estatistica']),
+  ...lote('adm', ['adm-01-fundamentos', 'adm-02-organizacao', 'adm-05-poderes', 'adm-06-ato', 'adm-07-servicos', 'adm-08-controle', 'adm-09-institutos']),
+  ...lote('gest', ['gest-01-estrutura', 'gest-02-comportamento', 'gest-03-equipes', 'gest-04-6es', 'gest-05-qualidade']),
+  ...lote('est', ['est-01-dados', 'est-02-frequencias', 'est-03-posicao']),
+  'adm-16-aula': doLote('gest', 'gest-06-licitacoes'), // aula daqui: videoaula de outro lote
 };
 // Prontos, mas fora da aula até o dono aprovar. Para publicar, passe o lote para CENAS.
 export const EM_PREPARO = {};
