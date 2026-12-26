@@ -497,7 +497,7 @@ export const TREINO_LTRI_3 = [
     '30 de setembro de cada ano. ~ Mês ligado à entrega da declaração.',
     '1º de julho de cada ano. ~ Não é a data da lei.',
     'na data da compra do imóvel. ~ O fato gerador é anual.'),
-  q('08-14', 'Uma pessoa física explora, só ou com a família, sua única propriedade rural, de 28 hectares, situada no interior da Bahia, fora do Polígono das Secas. Quanto ao ITR:',
+  q('08-14', 'Uma pessoa física explora, só ou com a família, sua única propriedade rural, de 28 hectares, situada no interior do Paraná. Quanto ao ITR:',
     'Gleba pequena, de quem só tem ela: não paga ITR.',
     'há imunidade, por ser pequena gleba rural. ~ Art. 153, § 4º, II, da Constituição e art. 2º, III, da Lei 9.393/1996 (até 30 hectares na regra geral).',
     'há isenção só pela metade do imposto devido. ~ A desoneração é total.',
