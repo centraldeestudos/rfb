@@ -531,7 +531,7 @@ let vozes = [];
 function carregarVozes() { vozes = window.speechSynthesis?.getVoices() || []; }
 if (leitor) { carregarVozes(); window.speechSynthesis.onvoiceschanged = () => { carregarVozes(); if (location.hash.startsWith('#/ajustes')) render(); }; }
 const vozAtual = () => escolherVoz(vozes, S?.ajustes?.voz);
-// Narração neural gravada (voz Brian): quando a aula tem áudio atualizado, toca o arquivo; senão, usa a voz do aparelho.
+// Narração neural gravada (voz do professor Paulo): quando a aula tem áudio atualizado, toca o arquivo; senão, usa a voz do aparelho.
 let audioEl = null;
 // Videoaula interativa: o player sobrevive às novas renderizações da mesma aula e se cala quando o aluno sai dela.
 let videoVivo = null; // { id, api }
@@ -558,7 +558,7 @@ function pararAudio() { videoVivo?.api.pausar(); if (audioEl) { audioEl.pause();
 const nomeVoz = (v) => v.name.replace(/^Microsoft\s+/, '').replace(/\s*-\s*Portuguese.*$/i, '');
 function ttsHTML(temAudio = false) {
   if (!temAudio && !leitor) return '';
-  const rotulo = temAudio ? 'Voz: Brian (narração gravada)' : vozAtual() ? `Voz: ${nomeVoz(vozAtual())}` : '';
+  const rotulo = temAudio ? 'Voz: professor Paulo (narração gravada)' : vozAtual() ? `Voz: ${nomeVoz(vozAtual())}` : '';
   return `<div class="tts" aria-label="Leitura em voz alta"><button class="btn small" data-act="ouvir">▶ Ouvir</button><button class="btn small" data-act="pausarVoz">Pausar</button><button class="btn small" data-act="continuarVoz">Retomar</button><button class="btn small" data-act="pararVoz">Parar</button>${rotulo ? `<span class="small muted voz-nome">${esc(rotulo)}</span>` : ''}</div>`;
 }
 function ligarTTS(textoFn, audioFn = null) {

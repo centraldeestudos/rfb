@@ -1,4 +1,4 @@
-// Narração neural das aulas (arquivos de áudio gerados com a voz Brian Multilingual).
+// Narração neural das aulas (arquivos de áudio gerados com a voz do professor Paulo, ElevenLabs).
 // O texto lido é o mesmo da tela, preparado para a fala; o hash garante que o áudio corresponde ao texto atual.
 import { prepararTexto } from './voz.js';
 import { NARRACAO } from '../data/narracao.js';
