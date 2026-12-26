@@ -18,7 +18,7 @@ import { VESPERA_EST } from './est.js';
 // Aulas novas da Receita: o resumo sai da própria aula, para os dois nunca discordarem.
 const maiuscula = (s) => s[0].toUpperCase() + s.slice(1);
 const DAS_AULAS = Object.fromEntries(AULAS_RFB.map((a) => [a.topico, {
-  cai: [...a.camadas.zero.slice(0, 1), ...a.camadas.melhor], numeros: a.definicao.itens,
+  cai: [...a.camadas.zero.filter((z) => z.startsWith('**')), ...a.camadas.melhor], numeros: a.definicao.itens,
   pegadinhas: [...a.camadas.prova, ...a.errosFrequentes.map(([e, c]) => `**Erro comum:** ${e[0].toLowerCase()}${e.slice(1)} **Certo:** ${maiuscula(c)}`)],
   base: a.referencias.map((r) => `${r.titulo}${r.trechos ? ` — ${r.trechos}` : ''}`),
 }]));

@@ -558,7 +558,7 @@ function ligarVideoaula() {
 function pararAudio() { videoVivo?.api.pausar(); if (audioEl) { audioEl.pause(); audioEl.removeAttribute('src'); audioEl = null; } }
 const nomeVoz = (v) => v.name.replace(/^Microsoft\s+/, '').replace(/\s*-\s*Portuguese.*$/i, '');
 function ttsHTML(temAudio = false) {
-  if (!temAudio && !leitor) return '';
+  if (!temAudio) return ''; // só com voz gravada, como nas questões (a voz do aparelho soava mal)
   const rotulo = temAudio ? 'Voz: professor Paulo (narração gravada)' : vozAtual() ? `Voz: ${nomeVoz(vozAtual())}` : '';
   return `<div class="tts" aria-label="Leitura em voz alta"><button class="btn small" data-act="ouvir">▶ Ouvir</button><button class="btn small" data-act="pausarVoz">Pausar</button><button class="btn small" data-act="continuarVoz">Retomar</button><button class="btn small" data-act="pararVoz">Parar</button>${rotulo ? `<span class="small muted voz-nome">${esc(rotulo)}</span>` : ''}</div>`;
 }
@@ -2137,7 +2137,7 @@ function viewAula(id) {
   <div class="eyebrow">${esc(a.topico)} · aula completa · ≈${a.duracaoMin} min</div>
   <h1 class="titulo-licao">${esc(a.titulo)}</h1>
   <p class="sub">${esc(a.subtitulo)}</p>
-  <p class="aviso small">${esc(a.aviso || 'Rascunho em revisão: conferido pelo autor contra a fonte citada no fim da aula; revisão humana pendente.')}</p>
+  <p class="aviso small">${esc(a.aviso || 'Rascunho em revisão: escrito com base nas fontes citadas no fim da aula; revisão humana pendente.')}</p>
   ${vespera(a.topico) ? `<p style="margin:0 0 1rem"><a class="btn ghost small" href="#/vespera/${a.topico}">📄 Resumo de véspera</a></p>` : ''}
 
   <section class="card"><div class="eyebrow">Objetivo</div><p style="margin:.2rem 0 0;font-size:1.05rem">${esc(a.objetivo)}</p></section>
