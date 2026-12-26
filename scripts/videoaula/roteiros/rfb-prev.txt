@@ -1,0 +1,152 @@
+# prev-01-seguridade|Quem precisa pagar?|b
+g: Professor, um quer cirurgia, outro quer se aposentar, e a idosa nunca contribuiu. Quem precisa ter pago?
+n: Só quem quer se aposentar! A previdência exige contribuição.
+1: A seguridade tem três partes. Saúde é para todos. Assistência é para quem precisa.
+2: E previdência é para quem contribui.
+x: Existe benefício sem dinheiro garantido?
+q: Uma lei pode criar benefício sem dizer de onde vem o dinheiro?
+r: Não pode! É a regra da contrapartida.
+q: Agora, a pegadinha. Escolher quais necessidades atender é seletividade ou distributividade?
+r: Seletividade! Distributividade é proteger mais quem mais precisa.
+A Cirurgia, idosa|ou aposentadoria|Só um exige|azul
+S fo Saúde: para todos@1:saúde; fd Assistência: quem precisa@1:assistência; fc Previdência: quem contribui@2:previdência
+X Benefício sem|dinheiro garantido?@dinheiro
+O Criar benefício<br>sem fonte de custeio?|Pode|*Não pode|CF, art. 195, § 5º@contrapartida
+O Escolher o que atender é…|*Seletividade|Distributividade|Distribuir: a quem mais precisa@distributividade
+Z Saúde: todos|Assistência: quem precisa|Previdência: quem contribui
+
+# prev-02-legislacao|Qual lei vale?|d
+g: Professor, o segurado morreu em janeiro, e a lei mudou em março. Qual lei vale para a pensão?
+n: A de janeiro! Vale a lei do dia da morte.
+1: O benefício segue a lei de quando a pessoa completou os requisitos.
+2: Já a contribuição nova espera noventa dias depois da publicação da lei.
+x: E precisa esperar o ano seguinte?
+q: A contribuição para a seguridade espera virar o ano?
+r: Não espera! Só os noventa dias.
+q: Agora, a pegadinha. A lei não diz quando começa. No Brasil, são trinta ou quarenta e cinco dias?
+r: Quarenta e cinco! É a regra geral.
+A Morreu em janeiro,|a lei mudou em março|Vale a de janeiro|ok
+S fd Pensão: lei do dia da morte@1:benefício; td Súmula 340 do STJ@1:requisitos; fc Contribuição: 90 dias@2:contribuição
+X Precisa esperar|o ano seguinte?@seguinte
+O A contribuição espera<br>virar o ano?|Espera|*Não espera|CF, art. 195, § 6º@noventa
+O Lei sem data de início<br>vale depois de…|30 dias|*45 dias|LINDB, art. 1º@quarenta
+Z Pensão: lei do óbito|Contribuição: 90 dias|Sem data: 45 dias
+
+# prev-03-segurados|Diarista ou doméstica?|b
+g: Professor, Marta limpa a mesma casa três vezes por semana. Rosa vai uma vez em cada casa. É tudo igual?
+n: Não é! Marta é doméstica. Rosa é contribuinte individual.
+1: Mais de dois dias por semana, na mesma casa de família: empregada doméstica.
+2: Até dois dias: diarista, por conta própria.
+x: E o trabalhador do porto?
+q: Ele serve a vários navios, escalado pelo órgão gestor. É avulso ou empregado?
+r: Avulso! Trabalha para várias empresas, sem vínculo.
+q: Agora, a pegadinha. O síndico que só não paga o condomínio é segurado obrigatório?
+r: É! A isenção da taxa conta como pagamento.
+A 3 dias numa casa|ou 1 dia em cada?|São diferentes!|azul
+S fo Mais de 2 dias: doméstica@1:dois; to LC nº 150/2015@1:empregada; fd Até 2 dias: diarista@2:diarista; td Contribuinte individual@2:própria
+X E o trabalhador|do porto?@porto
+O Escalado pelo órgão gestor,<br>para vários navios:|*Avulso|Empregado|Várias empresas, sem vínculo@várias
+O Síndico isento da taxa<br>é segurado obrigatório?|Não é|*É|A isenção vale como pagamento@isenção
+Z Mais de 2 dias: doméstica|Porto, sem vínculo: avulso|Síndico isento contribui
+
+# prev-04-empresa|A igreja é empresa?|d
+g: Professor, uma igreja contratou uma secretária. Para a previdência, ela é empresa?
+n: É tratada como empresa! Quem usa trabalho pago tem deveres.
+1: Também entram a cooperativa, a associação, o condomínio e a embaixada estrangeira.
+2: Família que contrata babá é empregador doméstico.
+x: E precisa ter lucro?
+q: Só é empresa quem busca lucro?
+r: Não! Com lucro ou sem lucro.
+q: Agora, a pegadinha. O porteiro do condomínio é empregado ou doméstico?
+r: Empregado! Condomínio não é família.
+A Igreja contratou|uma secretária|Vale como empresa|azul
+S fd Cooperativa e associação@1:cooperativa; fd Condomínio@1:condomínio; fd Embaixada estrangeira@1:embaixada; fo Família: empregador doméstico@2:família
+X E precisa|ter lucro?@lucro
+O Só é empresa<br>quem busca lucro?|É|*Não é|Com ou sem lucro@sem
+O O porteiro do<br>condomínio é…|*Empregado|Doméstico|Condomínio não é família@família
+Z Usa trabalho pago: deveres|Lucro não importa|Doméstico: só família
+
+# prev-05-financiamento|O que entra na conta?|b
+g: Professor, Ana recebeu salário, décimo terceiro e vale-transporte. A contribuição incide sobre tudo?
+n: Não! Incide sobre salário e décimo terceiro.
+1: Vale-transporte, dado na forma da lei, fica de fora. Férias indenizadas também.
+2: O empregado paga por faixas: sete e meio, nove, doze e quatorze por cento.
+x: Então quem ganha mais paga quatorze sobre tudo?
+q: Os quatorze por cento valem para o salário inteiro?
+r: Não! Cada alíquota vale só para a sua faixa.
+q: Agora, a pegadinha. O MEI paga cinco ou onze por cento do salário mínimo?
+r: Cinco! Onze é o plano simplificado.
+A Salário, 13º e|vale-transporte|Entra tudo?|azul
+S fo Salário e 13º: entram@1:valetransporte; fc Vale-transporte: fora@1:fora; fc Férias indenizadas: fora@1:férias; ta 7,5% · 9% · 12% · 14%@2:sete
+X 14% sobre|tudo?@tudo
+O 14% valem para<br>o salário inteiro?|Valem|*Não valem|Cada faixa, a sua alíquota@faixa
+O O MEI paga sobre<br>o salário mínimo…|*5%|11%|11%: plano simplificado@onze
+Z Salário e 13º entram|Alíquota por faixa|MEI: 5% do mínimo
+
+# prev-06-prazos|Oito anos depois|d
+g: Professor, Paulo se aposentou há oito anos e achou um erro no cálculo. Ainda dá tempo?
+n: Dá! O prazo para pedir a revisão é de dez anos.
+1: Mas ele não recebe oito anos de diferença. Só os últimos cinco.
+2: Dez anos para revisar: decadência. Cinco anos para receber as parcelas: prescrição.
+x: E o INSS também tem prazo?
+q: O INSS errou a favor da pessoa, sem má-fé. Tem cinco ou dez anos para anular?
+r: Dez anos! Com má-fé, esse prazo não protege.
+q: Agora, a pegadinha. Uma criança perde as parcelas antigas pela prescrição?
+r: Não perde! Contra a criança, o prazo não corre.
+A Erro de|8 anos atrás|Ainda dá tempo!|ok
+S lc Diferença: 8 anos=não@1:oito; lo Últimos 5 anos=sim@1:cinco; fd Revisar: 10 anos@2:dez; fa Parcelas: 5 anos@2:cinco
+X E o INSS|também tem prazo?@prazo
+O O INSS tem quanto<br>para anular?|5 anos|*10 anos|Lei 8.213/1991, art. 103-A@dez
+O A criança perde<br>as parcelas antigas?|*Não perde|Perde|O prazo não corre@corre
+Z Revisão: 10 anos|Parcelas: 5 anos|Criança: sem prescrição
+
+# prev-07-crimes|Descontou e não pagou|b
+g: Professor, um empresário descontou dos empregados e não repassou. Outro escondeu empregados da folha. É o mesmo crime?
+n: Não é! O primeiro é apropriação. O segundo é sonegação.
+1: Na apropriação, ele ficou com o dinheiro que era do segurado.
+2: Na sonegação, ele escondeu informação para pagar menos.
+x: Dá para escapar da punição?
+q: Na apropriação, antes da fiscalização, basta confessar?
+r: Não basta! Tem que declarar, confessar e pagar.
+q: Agora, a pegadinha. Na sonegação, o Código Penal exige o pagamento nessa hora?
+r: Não exige! Fala em declarar e confessar.
+A Ficou com o desconto|ou escondeu?|Dois crimes!|cre
+S fc Apropriação@1:apropriação; tc Descontou e não repassou@1:dinheiro; fd Sonegação@2:sonegação; td Escondeu para pagar menos@2:escondeu
+X Dá para escapar|da punição?@punição
+O Na apropriação,<br>basta confessar?|Basta|*Não basta|Declarar, confessar e pagar@pagar
+O Na sonegação, exige<br>o pagamento?|*Não exige|Exige|CP, art. 337-A, § 1º@declarar
+Z Descontou: apropriação|Escondeu: sonegação|Apropriação: tem que pagar
+
+# prev-10-qualidade|Ainda está protegido?|d
+g: Professor, Marcos parou de contribuir há dezoito meses e ficou doente. Ainda está protegido?
+n: Pode estar! Existe o período de graça.
+1: A regra é de doze meses. Mais doze para quem já pagou mais de cento e vinte contribuições seguidas.
+2: E mais doze para quem prova o desemprego. O máximo é de trinta e seis.
+x: Marcos pagou sete anos e está desempregado.
+q: Ele tem doze ou vinte e quatro meses?
+r: Vinte e quatro! Doze da regra e doze do desemprego.
+q: Agora, a pegadinha. E quem contribui como facultativo?
+r: Só seis meses! O prazo dele é menor.
+A Parou há|18 meses|Período de graça!|ok
+S lo Regra geral=12 meses@1:doze; la Mais de 120 contribuições=+ 12@1:cento; ld Prova o desemprego=+ 12@2:desemprego; lc Máximo=36 meses@2:máximo
+X 7 anos pagos,|desempregado@desempregado
+O Marcos tem…|12 meses|*24 meses|12 + 12 do desemprego@desemprego
+O E o facultativo?|*6 meses|12 meses|O prazo é menor@menor
+Z Regra: 12 meses|Desemprego: mais 12|Facultativo: 6 meses
+
+# prev-15-regimes|Perdeu os dez anos?|b
+g: Professor, Carla trabalhou dez anos na empresa e virou servidora. Ela perde esse tempo?
+n: Não perde! O tempo vai com ela. É a contagem recíproca.
+1: Ela pede a certidão no INSS, que é o regime de origem. Depois, entrega no órgão público.
+2: Os dois regimes acertam o dinheiro entre si.
+x: E se ela trabalhou nos dois ao mesmo tempo?
+q: O mesmo período pode ser contado em dobro?
+r: Não pode! Cada mês conta uma vez só.
+q: Agora, a pegadinha. Quem só tem cargo em comissão vai para o regime próprio?
+r: Não vai! Fica no Regime Geral, do INSS.
+A 10 anos na empresa,|agora é servidora|O tempo conta!|ok
+S fd Certidão no INSS@1:certidão; fa Entrega no órgão público@1:entrega; fo Os regimes acertam as contas@2:dinheiro
+X Trabalhou nos dois|ao mesmo tempo?@mesmo
+O O período pode<br>contar em dobro?|*Não pode|Pode|Cada mês, uma vez só@mês
+O Só cargo em comissão:<br>qual regime?|Próprio|*Geral (INSS)|CF, art. 40, § 13@geral
+Z O tempo vai junto|Certidão: regime de origem|Comissão: Regime Geral

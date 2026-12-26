@@ -1,0 +1,870 @@
+# trib-10-aula|Comprei a padaria e a dívida|b
+g: Professor, comprei uma padaria e continuei o negócio. O antigo dono devia tributos. A conta é minha?
+n: Pode ser! Depende do que o vendedor fez depois.
+1: Ele parou de trabalhar: você responde por tudo.
+2: Ele continuou, ou voltou em até seis meses: primeiro cobram dele. Você vem depois.
+x: E se eu confessar antes da fiscalização?
+q: Confessei e paguei antes de qualquer fiscalização. A multa cai?
+r: Cai! É a denúncia espontânea.
+q: Agora, a pegadinha. Ela vale para a declaração entregue atrasada?
+r: Não vale! Essa é uma obrigação acessória.
+A Comprei a padaria.|A dívida é minha?|Depende do vendedor|azul
+S fc Ele parou: você responde@1:parou; fo Voltou em 6 meses: ele antes@2:seis; to Você vem depois@2:depois
+X E se eu confessar|antes?@antes
+O Confessei e paguei antes:|*A multa cai|A multa fica|Denúncia espontânea@espontânea
+O Vale para declaração<br>atrasada?|Vale|*Não vale|Obrigação acessória@acessória
+Z Parou: você paga|Voltou: ele antes|Confessou antes: sem multa
+
+# trib-11-aula|Qual alíquota vale?|d
+g: Professor, a alíquota era dez por cento no dia do fato, e hoje é cinco. O Fisco lança com qual?
+n: Com dez! Vale a lei do dia do fato gerador.
+1: A obrigação nasce com o fato gerador.
+2: O crédito nasce com o lançamento, que só a autoridade faz.
+x: E a multa, se diminuiu?
+q: A multa caiu, e o caso não terminou. Usa a multa nova?
+r: Usa! Para multa, a lei melhor volta no tempo.
+q: Agora, a pegadinha. O lançamento é obrigatório ou o fiscal escolhe?
+r: É obrigatório! Ele não pode escolher.
+A Era 10%,|hoje é 5%|Vale 10%|cre
+S fd Fato gerador: obrigação@1:obrigação; fo Lançamento: crédito@2:lançamento; to Só a autoridade faz@2:autoridade
+X E a multa,|se diminuiu?@diminuiu
+O A multa caiu, e o caso<br>não acabou:|*Multa nova|Multa antiga|A lei melhor volta@melhor
+O O lançamento é…|*Obrigatório|Escolha do fiscal|Atividade vinculada@obrigatório
+Z Alíquota: dia do fato|Lançar: criar o crédito|Multa: a melhor
+
+# trib-12-aula|Parcelei, acabou?|b
+g: Professor, parcelei a dívida. Ela acabou?
+n: Não acabou! Ficou em pausa enquanto você paga.
+1: Suspender é pausar: parcelamento, depósito, liminar, recurso.
+2: Extinguir é acabar: pagamento, compensação, prescrição.
+3: Excluir é impedir que nasça: isenção e anistia.
+x: E as declarações?
+q: O crédito está suspenso. Posso parar de entregar declaração?
+r: Não pode! A obrigação acessória continua.
+q: Agora, a pegadinha. Remissão suspende ou extingue?
+r: Extingue! É o perdão da dívida.
+A Parcelei.|A dívida acabou?|Só está em pausa|azul
+S fd Suspender: pausa@1:pausar; fo Extinguir: acaba@2:acabar; fc Excluir: não nasce@3:nasça; tc Isenção e anistia@3:isenção
+X E as|declarações?@declarações
+O Suspenso: paro<br>de declarar?|Paro|*Continuo|Obrigação acessória fica@acessória
+O A remissão…|Suspende|*Extingue|É o perdão da dívida@perdão
+Z Parcelar: pausa|Pagar: acaba|Isentar: não nasce
+
+# trib-13-aula|Vendeu a casa e devia|d
+g: Professor, a dívida foi inscrita em janeiro, e em março ele vendeu a única casa de aluguel. A venda vale contra o Fisco?
+n: Em regra, não vale! Presume-se fraude.
+1: O marco é a inscrição na dívida ativa.
+2: Se ele guardou bens que bastem para pagar, não há fraude.
+x: E a casa onde ele mora?
+q: O bem que a lei torna totalmente impenhorável responde pela dívida?
+r: Não responde! Ele fica de fora.
+q: Agora, a pegadinha. A fraude conta da citação ou da inscrição?
+r: Da inscrição! A prova troca as duas.
+A Inscrita em janeiro,|vendeu em março|Presume fraude!|cre
+S fc Marco: inscrição@1:inscrição; fo Guardou bens: sem fraude@2:guardou
+X E a casa|onde ele mora?@mora
+O Bem impenhorável<br>responde?|*Não responde|Responde|Fica de fora@fora
+O A fraude conta da…|Citação|*Inscrição|A prova troca as duas@troca
+Z Inscreveu: cuidado|Bens bastam: sem fraude|Impenhorável: fora
+
+# trib-14-aula|Atrasou ou nunca paga?|b
+g: Professor, uma empresa atrasou um mês. Outra nunca paga e abre firma nova todo ano. A lei trata igual?
+n: Não trata! O Código do Contribuinte separa os dois.
+1: Devedor contumaz tem três marcas: dívida substancial, reiterada e injustificada.
+2: O bom pagador ganha tratamento melhor.
+x: Basta uma das marcas?
+q: A dívida é muito alta, mas é a primeira vez. É contumaz?
+r: Não é! Precisa das três juntas.
+q: Agora, a pegadinha. Essa lei vale só para a União?
+r: Não! Vale também para Estados e Municípios.
+A Atrasou um mês|ou nunca paga?|A lei separa|azul
+S fc Substancial@1:substancial; fc Reiterada@1:reiterada; fc Injustificada@1:injustificada; to Bom pagador: vantagem@2:pagador
+X Basta uma|das marcas?@marcas
+O Dívida alta, mas é<br>a primeira vez:|*Não é|É contumaz|Precisa das três@três
+O A lei vale só<br>para a União?|Só União|*Todos os entes|Estados e Municípios@municípios
+Z Contumaz: três marcas|Eventual não é contumaz|Vale para todos
+
+# trib-15-aula|O auto de infração do Natal|d
+g: Professor, recebi um auto de infração em quinze de dezembro. O prazo corre no Natal?
+n: Não corre! De vinte de dezembro a vinte de janeiro, ele para.
+1: A primeira defesa é a impugnação: vinte dias úteis.
+2: Ela abre a disputa e suspende a cobrança.
+x: E se eu for à Justiça?
+q: Entrei na Justiça pelo mesmo motivo. O processo no Fisco continua?
+r: Não! É como desistir da via administrativa.
+q: Agora, a pegadinha. Os prazos contam em dias corridos ou úteis?
+r: Úteis! É a regra nova.
+A Auto em|15 de dezembro|O prazo para!|ok
+S fc Pausa: 20/12 a 20/1@1:primeira; fd Impugnação: 20 dias úteis@1:vinte; fo Suspende a cobrança@2:suspende
+X E se eu for|à Justiça?@justiça
+O Mesmo tema na Justiça:|Seguem os dois|*Desiste do Fisco|Renúncia à via administrativa@desistir
+O Os prazos contam em…|Dias corridos|*Dias úteis|Regra nova@nova
+Z Impugnar: 20 dias úteis|Natal: prazo parado|Justiça: renúncia
+
+# trib-16-aula|Dever não é crime?|b
+g: Professor, uma empresa declarou certo e não pagou. Outra escondeu vendas. Quem cometeu crime?
+n: Em regra, só a que escondeu! Fraude é o que faz o crime.
+1: O artigo primeiro exige resultado: deixar de pagar o tributo.
+2: O artigo segundo não exige. Basta a conduta.
+x: E o fiscal que cobra por fora?
+q: O fiscal exigiu dinheiro para não lançar. É concussão comum?
+r: Não é! Há um crime próprio na lei tributária.
+q: Agora, a pegadinha. Antes do lançamento definitivo, já existe o crime do artigo primeiro?
+r: Ainda não! É a súmula vinculante vinte e quatro.
+A Declarou e não pagou|ou escondeu vendas?|Crime é a fraude|cre
+S fc Art. 1º: exige resultado@1:resultado; fd Art. 2º: basta a conduta@2:conduta
+X E o fiscal que|cobra por fora?@fiscal
+O Exigiu para não lançar:|Concussão comum|*Crime próprio|Lei nº 8.137, art. 3º@próprio
+O Antes do lançamento<br>definitivo, há art. 1º?|Já existe|*Ainda não|Súmula Vinculante 24@vinculante
+Z Dever não é crime|Fraudar é|Art. 1º: após o lançamento
+
+# trib-17-aula|A sociedade de um dia|d
+g: Professor, dois estranhos abriram empresa hoje e fecharam amanhã. Um saiu com o dinheiro, e o outro, com o imóvel. Pode?
+n: É simulação! Era uma compra e venda disfarçada.
+1: Elisão: caminho lícito, em geral antes do fato gerador.
+2: Evasão: esconder ou fraudar.
+3: Elusão: parece lícito, mas é artificial.
+x: Então economizar é errado?
+q: Escolhi o regime mais barato que a lei permite. É ilícito?
+r: Não é! Isso é planejamento.
+q: Agora, a pegadinha. Fiz antes do fato gerador. Isso garante que é lícito?
+r: Não garante! Pode ser simulado.
+A Abriu hoje,|fechou amanhã|É simulação!|cre
+S fo Elisão: lícita@1:lícito; fc Evasão: fraude@2:evasão; fd Elusão: artificial@3:elusão
+X Economizar|é errado?@errado
+O Escolher o regime<br>mais barato:|É ilícito|*É permitido|É planejamento@planejamento
+O Antes do fato gerador,<br>é sempre lícito?|*Nem sempre|Sempre|Pode ser simulado@simulado
+Z Elisão: pode|Evasão: fraude|Elusão: disfarce
+
+# const-09-aula|Quem está no topo?|b
+g: Professor, duas leis brigam entre si, e as duas brigam com a Constituição. Quem vence?
+n: A Constituição! Ela está no topo.
+1: Lei que contraria a Constituição não vale. É a supremacia.
+2: O Estado tem três elementos: povo, território e governo soberano.
+x: E o preâmbulo?
+q: O preâmbulo da Constituição tem força de norma?
+r: Não tem! O Supremo já decidiu.
+q: Agora, a pegadinha. Um artigo original da Constituição pode valer mais que outro?
+r: Não pode! Não há hierarquia entre eles.
+A Duas leis contra|a Constituição|Vence a Constituição|ok
+S fc Contrariou: não vale@1:contraria; fd Povo@2:povo; fd Território@2:território; fd Governo soberano@2:soberano
+X E o|preâmbulo?@preâmbulo
+O O preâmbulo é norma?|É|*Não é|Decisão do STF@supremo
+O Um artigo original<br>vale mais que outro?|*Não vale|Vale|Não há hierarquia@hierarquia
+Z Constituição no topo|Preâmbulo: não é norma|Originais: iguais
+
+# const-10-aula|A greve que espera a lei|d
+g: Professor, a Constituição diz que o servidor faz greve nos termos da lei. Sem a lei, o direito some?
+n: Não some! Mas a norma ainda não rende tudo.
+1: Plena: já nasce pronta.
+2: Contida: nasce pronta, mas a lei pode diminuir.
+3: Limitada: nasce curta, e a lei completa.
+x: A greve do servidor é qual?
+q: Ela depende da lei para render tudo. É contida ou limitada?
+r: Limitada! A lei vem completar.
+q: Agora, a pegadinha. Profissão livre, com as exigências da lei. É contida ou limitada?
+r: Contida! Vale já, e a lei pode restringir.
+A “Nos termos|da lei específica”|O direito não some|azul
+S fo Plena: pronta@1:pronta; fc Contida: a lei diminui@2:diminuir; fd Limitada: a lei completa@3:completa
+X A greve do|servidor é qual?@qual
+O Greve do servidor:|Contida|*Limitada|A lei vem completar@completar
+O Profissão livre,<br>com exigências da lei:|*Contida|Limitada|A lei pode restringir@restringir
+Z Plena: pronta|Contida: a lei corta|Limitada: a lei completa
+
+# const-11-aula|Qualquer juiz pode?|b
+g: Professor, meu juiz pode dizer que a lei é inconstitucional?
+n: Pode! Mas só no seu caso. É o controle difuso.
+1: Para tirar a lei de todos, vai ao Supremo. É o controle concentrado.
+2: Vício formal: errou o caminho. Vício material: errou o conteúdo.
+x: E lei do Município?
+q: Lei municipal contra a Constituição Federal: cabe ação direta no Supremo?
+r: Não cabe! Pode caber a arguição de descumprimento.
+q: Agora, a pegadinha. Quem propôs a ação direta pode desistir?
+r: Não pode! O interesse é de todos.
+A Meu juiz pode|afastar a lei?|Pode, no seu caso|ok
+S fd Difuso: no seu caso@1:tirar; fo Concentrado: para todos@1:concentrado; fc Formal: o caminho@2:caminho; fc Material: o conteúdo@2:conteúdo
+X E lei do|Município?@município
+O Lei municipal x<br>Constituição Federal:|ADI no STF|*ADPF|Ou o controle difuso@arguição
+O Desistir da ação direta:|*Não pode|Pode|Interesse de todos@todos
+Z Difuso: um caso|Concentrado: todos|Municipal: ADPF
+
+# const-12-aula|Quanto dura uma MP?|d
+g: Professor, o Congresso não votou a medida provisória. Ela dura quanto?
+n: Sessenta dias, e mais sessenta. Depois, perde o efeito desde o começo.
+1: No recesso, o prazo para.
+2: A Câmara representa o povo. O Senado representa os Estados, com três por Estado.
+x: E se for rejeitada?
+q: Pode voltar com o mesmo texto na mesma sessão legislativa?
+r: Não pode! Só na próxima.
+q: Agora, a pegadinha. A medida aumentou o imposto de renda e não virou lei no mesmo ano. Vale no ano seguinte?
+r: Não vale! Tinha que virar lei até o fim do ano.
+A O Congresso|não votou|60 + 60 dias|azul
+S fc Recesso: o prazo para@1:recesso; fd Câmara: o povo@2:câmara; fo Senado: os Estados@2:senado; to Três por Estado@2:três
+X E se for|rejeitada?@rejeitada
+O Volta na mesma sessão?|Volta|*Não volta|Só na próxima@próxima
+O Aumentou o IR e não virou<br>lei no ano:|*Não vale ainda|Vale no seguinte|Lei até 31 de dezembro@fim
+Z 60 + 60, fora recesso|Rejeitada: outra sessão|Imposto: lei no ano
+
+# const-13-aula|STJ ou STF?|b
+g: Professor, uma decisão contrariou a lei federal, e outra, a Constituição. Para onde vai cada recurso?
+n: Lei federal: recurso especial, no STJ. Constituição: recurso extraordinário, no STF.
+1: O Supremo tem onze ministros e guarda a Constituição.
+2: O Superior Tribunal de Justiça tem, no mínimo, trinta e três.
+x: E o processo contra um banco?
+q: Ação contra o Banco do Brasil: Justiça Estadual ou Federal?
+r: Estadual! Ele é sociedade de economia mista.
+q: Agora, a pegadinha. E contra a Caixa?
+r: Federal! Ela é empresa pública da União.
+A Lei federal|ou Constituição?|STJ ou STF|azul
+S fd STF: 11 ministros@1:onze; td Guarda a Constituição@1:guarda; fo STJ: no mínimo 33@2:trinta
+X Processo contra|um banco?@banco
+O Banco do Brasil:|*Justiça Estadual|Justiça Federal|Economia mista@mista
+O Caixa Econômica:|Justiça Estadual|*Justiça Federal|Empresa pública@pública
+Z Lei federal: STJ|Constituição: STF|Caixa: Federal
+
+# const-14-aula|Age antes ou pede antes?|d
+g: Professor, uma enchente ameaça a ordem de uma região. O Presidente age antes do Congresso?
+n: Age! No estado de defesa, ele decreta e avisa em vinte e quatro horas.
+1: Defesa: lugar determinado, situação menos grave.
+2: Sítio: caso nacional, guerra, ou quando a defesa não bastou. Aí, ele pede antes.
+x: E quem for preso?
+q: No estado de defesa, o preso pode ficar incomunicável?
+r: Não pode! A Constituição proíbe.
+q: Agora, a pegadinha. As Forças Armadas são um poder moderador?
+r: Não são! O Supremo já decidiu.
+A Enchente ameaça|uma região|Defesa: age e avisa|ok
+S fo Defesa: lugar determinado@1:determinado; fc Sítio: nacional ou guerra@2:nacional; tc Pede antes@2:pede
+X E quem|for preso?@preso
+O Preso incomunicável<br>na defesa?|Pode|*Não pode|A Constituição proíbe@proíbe
+O Forças Armadas são<br>poder moderador?|*Não são|São|Decisão do STF@supremo
+Z Defesa: 24 horas|Sítio: autorização antes|Preso: comunica
+
+# const-15-aula|Uma estrada em três anos|b
+g: Professor, o governo quer fazer uma estrada em três anos. Em que lei isso entra?
+n: No plano plurianual! Porque passa de um ano.
+1: A lei de diretrizes escolhe as prioridades do ano.
+2: A lei orçamentária põe o dinheiro.
+x: Quem propõe essas leis?
+q: As três são de iniciativa do Executivo ou do Legislativo?
+r: Do Executivo! O Legislativo vota.
+q: Agora, a pegadinha. A guerra começou. O crédito extraordinário pode vir por medida provisória?
+r: Pode! É o único crédito que pode.
+A Uma estrada|em três anos|Plano plurianual!|ok
+S fd PPA: mais de um ano@1:lei; fa LDO: prioridades@1:prioridades; fo LOA: o dinheiro@2:dinheiro
+X Quem propõe|essas leis?@propõe
+O A iniciativa é do…|*Executivo|Legislativo|O Legislativo vota@vota
+O Crédito por medida<br>provisória:|Suplementar|*Extraordinário|É o único@único
+Z PPA: plano longo|LDO: prioridades|LOA: dinheiro
+
+# const-16-aula|O governo padeiro|d
+g: Professor, o governo quer abrir uma padaria para vender pão barato. Pode?
+n: Em regra, não pode! A economia é da iniciativa privada.
+1: Só pode por segurança nacional ou relevante interesse coletivo.
+2: A ordem econômica valoriza o trabalho humano e a livre iniciativa.
+x: Empresa grande demais é proibida?
+q: Ser grande já é abuso?
+r: Não é! A lei pune o abuso do poder econômico.
+q: Agora, a pegadinha. Morei muitos anos em terreno público. Vira meu por usucapião?
+r: Não vira! Bem público não se ganha assim.
+A Governo|dono de padaria?|Em regra, não|cre
+S fo Segurança nacional@1:segurança; fo Relevante interesse coletivo@1:coletivo; fd Trabalho e livre iniciativa@2:trabalho
+X Grande demais|é proibido?@proibida
+O Ser grande já é abuso?|*Não é|É|A lei pune o abuso@pune
+O Usucapião de<br>bem público:|Pode|*Não pode|Bem público não se ganha@público
+Z Economia: particular|Estado: exceção|Público: sem usucapião
+
+# adm-10-aula|Três cidades e um aterro|b
+g: Professor, três cidades pequenas querem um aterro, mas nenhuma consegue pagar sozinha. O que fazem?
+n: Um consórcio público! Elas criam juntas uma pessoa jurídica.
+1: O Terceiro Setor é outra coisa: entidades privadas, sem lucro, que ajudam o Estado.
+2: Organização social assina contrato de gestão.
+x: E a OSCIP?
+q: A OSCIP assina contrato de gestão ou termo de parceria?
+r: Termo de parceria! A prova troca os dois.
+q: Agora, a pegadinha. A entidade que recebe dinheiro público vira pública?
+r: Não vira! Continua privada.
+A Três cidades,|um aterro|Consórcio público!|ok
+S fd Terceiro Setor: privado@1:privadas; td Sem fim de lucro@1:lucro; fo OS: contrato de gestão@2:gestão
+X E a|OSCIP?@oscip
+O A OSCIP assina…|Contrato de gestão|*Termo de parceria|A prova troca os dois@troca
+O Recebeu dinheiro<br>público:|Vira pública|*Segue privada|Terceiro Setor@continua
+Z Cidades: consórcio|OS: gestão|OSCIP: parceria
+
+# adm-11-aula|Posse sem exercício|d
+g: Professor, Ana tomou posse e não começou a trabalhar em quinze dias. O que acontece?
+n: Ela é exonerada! Tomou posse, mas não entrou em exercício.
+1: Se não tivesse tomado posse em trinta dias, a nomeação ficaria sem efeito.
+2: Provimento preenche o cargo. Vacância deixa o cargo vago.
+x: Exoneração é castigo?
+q: Qual é punição: exoneração ou demissão?
+r: Demissão! A exoneração não pune.
+q: Agora, a pegadinha. Pode subir para outra carreira sem concurso?
+r: Não pode! A súmula vinculante quarenta e três proíbe.
+A Tomou posse|e não apareceu|Exonerada!|cre
+S fd Posse: 30 dias@1:trinta; fc Sem posse: sem efeito@1:efeito; fo Provimento: preenche@2:preenche; ta Vacância: deixa vago@2:vago
+X Exoneração|é castigo?@castigo
+O Qual é punição?|Exoneração|*Demissão|Exoneração não pune@pune
+O Mudar de carreira<br>sem concurso:|*Não pode|Pode|Súmula Vinculante 43@vinculante
+Z Posse: 30 dias|Exercício: 15 dias|Demissão: castigo
+
+# adm-12-aula|O contracheque|b
+g: Professor, no contracheque tem vencimento, gratificação e diária. Conta tudo para a aposentadoria?
+n: Não conta! A diária só repõe um gasto.
+1: Vencimento é o básico do cargo.
+2: Remuneração é o vencimento mais as vantagens permanentes.
+x: E as férias?
+q: Preciso pedir o adicional de férias?
+r: Não precisa! Ele vem sozinho.
+q: Agora, a pegadinha. O servidor virou vereador, e o horário permite. Ele acumula?
+r: Acumula! Se não der horário, afasta-se do cargo.
+A Vencimento,|gratificação, diária|Diária não conta|cre
+S fd Vencimento: o básico@1:básico; fo Remuneração: + vantagens@2:vantagens; fc Diária: repõe gasto@2:permanentes
+X E as|férias?@férias
+O Adicional de férias:|Precisa pedir|*Vem sozinho|Independe de pedido@sozinho
+O Vereador, com horário<br>compatível:|Afasta-se|*Acumula|Sem horário: afasta-se@horário
+Z Indenização não incorpora|Remuneração: soma|Vereador: veja o horário
+
+# adm-13-aula|Trinta e um dias sem vir|d
+g: Professor, um servidor faltou trinta e um dias seguidos porque quis. O que acontece?
+n: Demissão! É abandono de cargo.
+1: Precisa passar de trinta dias seguidos, com intenção.
+2: Nenhuma pena sai sem apuração e sem defesa.
+x: E falta leve?
+q: Falta leve costuma dar advertência ou demissão?
+r: Advertência! Se repetir, suspensão.
+q: Agora, a pegadinha. É obrigatório ter advogado no processo disciplinar?
+r: Não é! A falta de advogado, sozinha, não anula.
+A 31 dias seguidos,|porque quis|Abandono de cargo|cre
+S fc Mais de 30 dias seguidos@1:trinta; tc Com intenção@1:intenção; fo Sempre com defesa@2:defesa
+X E falta|leve?@leve
+O Falta leve:|*Advertência|Demissão|Repetiu: suspensão@suspensão
+O Advogado no PAD:|É obrigatório|*É facultativo|Súmula Vinculante 5@anula
+Z 30 dias: abandono|Leve: advertência|Sempre defesa
+
+# adm-14-aula|Negaram sem dizer por quê|b
+g: Professor, o órgão negou meu pedido e não disse por quê. Vale?
+n: Não vale! Quem nega direito precisa explicar o motivo.
+1: Você pode recorrer, em regra, em dez dias.
+2: Se há lei própria, ela vem primeiro. Esta lei completa o que falta.
+x: E o recurso pode piorar?
+q: O recurso pode agravar a situação? E a revisão?
+r: O recurso pode! A revisão não pode.
+q: Agora, a pegadinha. Precisa pagar depósito para recorrer?
+r: Não precisa! O Supremo proibiu.
+A Negaram|sem o motivo|Não vale!|cre
+S fo Recurso: 10 dias@1:dez; fd Lei própria vem antes@2:própria; td Esta lei completa@2:completa
+X O recurso|pode piorar?@piorar
+O Quem não pode agravar?|Recurso|*Revisão|O recurso pode@revisão
+O Depósito para recorrer:|Precisa|*Não precisa|Súmula Vinculante 21@proibiu
+Z Negou: explique|Recurso: 10 dias|Revisão não agrava
+
+# adm-15-aula|Errou a conta sem querer|d
+g: Professor, o gestor errou a conta sem má intenção e causou prejuízo. É improbidade?
+n: Não é! Hoje só há improbidade com dolo, a vontade de fazer errado.
+1: São três grupos: enriquecer ilicitamente, causar prejuízo e violar princípios.
+2: Todos exigem a intenção.
+x: Então ele não responde por nada?
+q: Sem dolo, ele ainda pode ter que devolver o dinheiro?
+r: Pode! Mas por outro caminho, e não por improbidade.
+q: Agora, a pegadinha. Entender a lei de outro jeito é improbidade?
+r: Não é! Divergência não é desonestidade.
+A Errou a conta|sem má intenção|Não é improbidade|ok
+S fc Enriquecimento ilícito@1:enriquecer; fc Prejuízo ao erário@1:prejuízo; fc Violar princípios@1:princípios; fd Todos: só com dolo@2:intenção
+X Ele não responde|por nada?@nada
+O Sem dolo, pode ter<br>que devolver?|*Pode|Não pode|Por outro caminho@caminho
+O Interpretar diferente:|*Não é|Improbidade|Divergência não é má-fé@divergência
+Z Sem dolo, sem improbidade|Três grupos|Culpa: outro caminho
+
+# adm-17-aula|O aço dobrou de preço|b
+g: Professor, no meio da obra, veio uma guerra, e o aço dobrou de preço. A empresa pode pedir revisão?
+n: Pode! É o reequilíbrio do contrato.
+1: O fato tem que ser imprevisível, ou de efeito que ninguém calcularia.
+2: A Administração também tem poderes extras: alterar, fiscalizar, punir e extinguir.
+x: Ela pode aumentar quanto quiser?
+q: Aumentar a obra em quarenta por cento, contra a vontade da empresa. Pode?
+r: Não pode! O limite geral é vinte e cinco.
+q: Agora, a pegadinha. A inidoneidade vale só no órgão que puniu?
+r: Não! Vale em todos os entes.
+A Veio a guerra,|o aço dobrou|Peça o reequilíbrio|ok
+S fo Fato imprevisível@1:imprevisível; fd Alterar, fiscalizar@2:alterar; fc Punir, extinguir@2:punir
+X Aumentar|quanto quiser?@quiser
+O +40% sem acordo:|*Não pode|Pode|Limite geral: 25%@limite
+O A inidoneidade vale…|Só em um órgão|*Em todos os entes|Impedimento: só um ente@todos
+Z Imprevisível: revisão|Limite geral: 25%|Inidôneo: em todos
+
+# adm-18-aula|O CPF do desconto|d
+g: Professor, a farmácia pediu meu CPF para dar desconto. O que ela tem que me dizer?
+n: Para que usa, por quanto tempo e com quem divide!
+1: Você é o titular. A farmácia é a controladora.
+2: Saúde, religião e biometria são dados sensíveis. Precisam de mais proteção.
+x: E dado de empresa?
+q: O CNPJ é dado pessoal?
+r: Não é! Dado pessoal é de gente.
+q: Agora, a pegadinha. O legítimo interesse permite usar dado de saúde?
+r: Não permite! Não serve para dado sensível.
+A “Seu CPF,|para o desconto?”|Pergunte para quê|azul
+S fd Titular: você@1:titular; fa Controladora: a farmácia@1:controladora; fc Sensível: saúde, religião@2:saúde
+X E dado|de empresa?@empresa
+O O CNPJ é dado pessoal?|É|*Não é|Dado pessoal é de gente@gente
+O Legítimo interesse serve<br>para dado de saúde?|*Não serve|Serve|É dado sensível@sensível
+Z Diga para quê|Saúde: sensível|CNPJ: não é pessoal
+
+# adm-19-aula|Para que você quer saber?|b
+g: Professor, pedi o contrato da merenda, e perguntaram para que eu quero. Sou obrigado a dizer?
+n: Não é! Basta se identificar e dizer o que procura.
+1: A regra é a publicidade. O sigilo é a exceção.
+2: O órgão responde na hora ou em até vinte dias, mais dez com justificativa.
+x: E se negarem?
+q: Negaram. Posso recorrer?
+r: Pode! E a negativa tem que ser explicada.
+q: Agora, a pegadinha. O sigilo fiscal acabou com essa lei?
+r: Não acabou! Ele tem lei própria.
+A “Para que você|quer o contrato?”|Não precisa dizer!|ok
+S fo Regra: publicidade@1:publicidade; fc Exceção: sigilo@1:sigilo; fd 20 dias, mais 10@2:vinte
+X E se|negarem?@negarem
+O Negaram o pedido:|Acabou|*Cabe recurso|A negativa é explicada@explicada
+O O sigilo fiscal…|Acabou|*Continua|Tem lei própria@própria
+Z Pedir sem motivo|20 dias, mais 10|Sigilo fiscal continua
+
+# prev-24-aula|A obra e a construtora|d
+g: Professor, contratei uma construtora, e ela não pagou a contribuição dos empregados. A Receita cobra de mim?
+n: Pode cobrar! Na obra, o dono responde junto.
+1: Isso é responsabilidade solidária: cobram de qualquer um, pelo valor todo.
+2: E ninguém pode exigir que cobrem do outro primeiro.
+x: E aqueles onze por cento da nota?
+q: A retenção de onze por cento é um tributo a mais?
+r: Não é! É um adiantamento.
+q: Agora, a pegadinha. A entidade é imune. A loja que ela mantém, com outro CNPJ, também é?
+r: Não é! A imunidade não passa para a loja.
+A A construtora|não pagou|Podem cobrar de você|cre
+S fc Solidária: de qualquer um@1:solidária; tc Pelo valor todo@1:todo; fd Sem escolher a ordem@2:primeiro
+X E os 11%|da nota?@nota
+O A retenção de 11% é…|Tributo a mais|*Adiantamento|Cessão de mão de obra@adiantamento
+O A loja da entidade imune:|É imune|*Não é imune|Tem CNPJ próprio@passa
+Z Obra: dono responde|11%: adiantamento|Imunidade não passa
+
+# cont-10-aula|Perfeito, mas atrasado|b
+g: Professor, o relatório é perfeito, mas chegou dois anos depois. Serve?
+n: Serve pouco! Informação útil ajuda a decidir na hora certa.
+1: Duas qualidades são fundamentais: ser relevante e ser fiel ao que aconteceu.
+2: Outras melhoram: comparar, verificar, chegar a tempo e ser fácil de entender.
+x: E o que é um ativo?
+q: Preciso ser dono do bem para ele ser meu ativo?
+r: Não precisa! Basta controlar.
+q: Agora, a pegadinha. Chegar a tempo é qualidade fundamental?
+r: Não é! É de melhoria.
+A Relatório perfeito,|dois anos depois|Serve pouco|cre
+S fd Relevante@1:relevante; fd Fiel ao que houve@1:fiel; fo Melhoram: comparar, verificar@2:comparar; to Tempo e clareza@2:tempo
+X E o que é|um ativo?@ativo
+O Para ser ativo, preciso…|Ser dono|*Controlar|Propriedade não é exigida@controlar
+O Chegar a tempo é…|Fundamental|*De melhoria|Tempestividade@melhoria
+Z Fundamental: 2|Melhoria: 4|Ativo: controle
+
+# cont-11-aula|Doze camisas vendidas|d
+g: Professor, comprei dez camisas a vinte reais e dez a trinta. Vendi doze. Quanto custaram?
+n: Depende do critério!
+1: Primeiro que entra, primeiro que sai: dez de vinte, mais duas de trinta. Duzentos e sessenta.
+2: Pela média, cada uma custa vinte e cinco. Doze custam trezentos.
+x: E o frete?
+q: O frete da compra entra no custo ou é despesa?
+r: Entra no custo! O frete da venda é despesa.
+q: Agora, a pegadinha. Desconto por pagar antes reduz o custo?
+r: Não reduz! É receita financeira.
+A 10 a R$ 20, 10 a R$ 30|Vendi 12|Depende do critério|azul
+S fd PEPS: 200 + 60 = 260@1:sessenta; fo Média: 12 × 25 = 300@2:trezentos
+X E o|frete?@frete
+O Frete da compra:|*Custo|Despesa|Frete da venda: despesa@despesa
+O Desconto por pagar antes:|Reduz o custo|*Receita financeira|Não mexe no estoque@financeira
+Z PEPS: os primeiros|Média: divide igual|Frete de compra: custo
+
+# cont-12-aula|Pronta ou ligada?|b
+g: Professor, a máquina ficou pronta em maio, mas só ligaram em agosto. Quando começa a depreciar?
+n: Em maio! Quando ela está pronta para uso.
+1: O custo soma o preço, os tributos não recuperáveis e os gastos para deixar pronta.
+2: Depois, divida pela vida útil que a empresa espera.
+x: Posso usar a taxa do Fisco?
+q: A taxa fiscal manda na contabilidade?
+r: Não manda! Vale a vida útil esperada.
+q: Agora, a pegadinha. A fama que a empresa construiu sozinha entra como ativo?
+r: Não entra! Só a comprada em um negócio.
+A Pronta em maio,|ligada em agosto|Começa em maio|ok
+S fd Preço@1:preço; fc Tributos não recuperáveis@1:tributos; fo Gastos para deixar pronta@1:gastos; td Divida pela vida útil@2:útil
+X Posso usar a|taxa do Fisco?@fisco
+O A taxa fiscal manda<br>na contabilidade?|*Não manda|Manda|Vida útil esperada@esperada
+O Fama criada<br>pela empresa:|*Não é ativo|É ativo|Só a comprada@comprada
+Z Pronta: deprecia|Custo: até ficar pronta|Fama própria: fora
+
+# cont-13-aula|Três processos na Justiça|d
+g: Professor, a empresa tem três processos. Um deve perder, outro talvez, e o último é quase impossível. O que registra?
+n: Só o primeiro! Provável, e com valor estimado, vira provisão.
+1: Possível: vai para a nota explicativa.
+2: Remoto: não precisa nem de nota.
+x: E as férias dos empregados?
+q: As férias são provisão ou obrigação quase certa?
+r: Obrigação quase certa! Registre mês a mês.
+q: Agora, a pegadinha. Possível é metade do valor no balanço?
+r: Não é! Fica só na nota.
+A Provável, possível|ou remoto?|Só o provável entra|azul
+S fc Provável: provisão@1:possível; fd Possível: nota explicativa@1:nota; fo Remoto: nada@2:remoto
+X E as férias dos|empregados?@férias
+O Férias a pagar:|Provisão incerta|*Obrigação quase certa|Registre mês a mês@mês
+O Possível vai<br>ao balanço?|Pela metade|*Só na nota|Nada de meio valor@nota
+Z Provável: registra|Possível: nota|Remoto: nada
+
+# cont-14-aula|Posso sacar todo o lucro?|b
+g: Professor, a companhia lucrou um milhão. O dono pode sacar tudo?
+n: Não pode! A lei manda separar uma parte antes.
+1: Reserva legal: cinco por cento do lucro, até chegar a vinte por cento do capital.
+2: Depois, vêm as outras reservas e o dividendo obrigatório.
+x: E o capital que o sócio prometeu?
+q: O sócio prometeu e ainda não pagou. Isso soma ou diminui o capital?
+r: Diminui! É o capital a realizar.
+q: Agora, a pegadinha. A reserva legal é sobre a receita ou sobre o lucro?
+r: Sobre o lucro!
+A Lucro de 1 milhão:|sacar tudo?|Separe antes!|cre
+S fd Reserva legal: 5% do lucro@1:cinco; td Até 20% do capital@1:vinte; fo Outras reservas@2:reservas; fa Dividendo obrigatório@2:dividendo
+X E o capital que|ele prometeu?@prometeu
+O Prometido e não pago:|Soma|*Diminui|Capital a realizar@realizar
+O Os 5% são sobre…|A receita|*O lucro|Sempre o lucro@lucro
+Z 5% do lucro|Limite: 20% do capital|Prometido: redutora
+
+# cont-15-aula|Lucrou e está sem dinheiro|d
+g: Professor, a empresa lucrou oitenta mil e está sem dinheiro. Como?
+n: Vendeu a prazo! Lucro não é caixa.
+1: Quem explica a diferença é a demonstração dos fluxos de caixa.
+2: Ela tem três grupos: operação, investimento e financiamento.
+x: E a venda da máquina?
+q: Vendi uma máquina à vista. Entra em operação ou em investimento?
+r: Investimento! Pelo valor recebido.
+q: Agora, a pegadinha. Os clientes devem mais do que antes. O caixa sobe ou cai?
+r: Cai! O dinheiro ainda não entrou.
+A Lucro: R$ 80 mil|Caixa: zero|Vendeu a prazo!|cre
+S fd Operação@2:operação; fa Investimento@2:investimento; fo Financiamento@2:financiamento
+X E a venda|da máquina?@máquina
+O Vendi a máquina:|Operação|*Investimento|Pelo valor recebido@recebido
+O Clientes devem mais:<br>o caixa…|Sobe|*Cai|Ainda não entrou@entrou
+Z Lucro não é caixa|Máquina: investimento|Cliente sobe, caixa cai
+
+# cont-16-aula|Vendi por cento e dez|b
+g: Professor, à vista era cem mil. Vendi por cento e dez, para receber em um ano. Qual é a receita da venda?
+n: Cem mil! Os outros dez mil são juros.
+1: É o ajuste a valor presente. Ele separa a venda do financiamento.
+2: Os juros entram aos poucos, ao longo do ano.
+x: E se a taxa mudar?
+q: A taxa do mercado mudou depois. Refaço o ajuste?
+r: Não refaz! Vale a taxa do dia da venda.
+q: Agora, a pegadinha. O gasto para emitir ações é despesa do mês?
+r: Não é! Ele reduz o patrimônio líquido.
+A À vista: 100 mil|A prazo: 110 mil|Receita: 100 mil|ok
+S fd Venda: 100 mil@1:venda; fo Juros: 10 mil@1:financiamento; to Entram ao longo do ano@2:ano
+X E se a|taxa mudar?@mudar
+O A taxa mudou depois.<br>Refaço?|Refaço|*Não refaço|Taxa do dia da venda@dia
+O Gasto para emitir ações:|Despesa do mês|*Reduz o PL|Patrimônio líquido@patrimônio
+Z Separe venda e juros|Taxa do dia da venda|Ações: no PL
+
+# cont-17-aula|Trinta por cento da outra|d
+g: Professor, tenho trinta por cento de uma empresa. Ela lucrou duzentos mil e pagou cinquenta mil de dividendos. O que muda?
+n: Seu investimento sobe quarenta e cinco mil!
+1: Sobe trinta por cento do lucro: sessenta mil.
+2: Desce trinta por cento do dividendo: quinze mil.
+x: O dividendo não é receita?
+q: Na equivalência patrimonial, o dividendo recebido é receita?
+r: Não é! Ele diminui o investimento.
+q: Agora, a pegadinha. A mais-valia é o mesmo que o ágio por rentabilidade futura?
+r: Não é! A mais-valia vem de bens que valem mais.
+A Lucro: 200 mil|Dividendos: 50 mil|Sobe 45 mil|ok
+S fo + 30% de 200 = 60@1:sessenta; fc − 30% de 50 = 15@2:quinze; fd Muda: 45 mil@2:quinze
+X O dividendo não|é receita?@receita
+O O dividendo recebido…|É receita|*Reduz o investimento|Já entrou no lucro@diminui
+O Mais-valia é goodwill?|*Não é|É|Vem de bens que valem mais@bens
+Z Lucro: sobe|Dividendo: desce|Mais-valia: dos bens
+
+# cont-18-aula|Vale menos que isso?|b
+g: Professor, a máquina está por quinhentos mil no balanço, mas ninguém paga mais de quatrocentos e cinquenta. Está errado?
+n: Só se o uso dela também render menos!
+1: Ache dois valores: vender hoje e continuar usando.
+2: Fique com o maior. Esse é o valor recuperável.
+3: Se o balanço está acima dele, registre a perda.
+x: E se o uso render mais?
+q: O uso rende quinhentos e vinte. Há perda?
+r: Não há! Basta um dos dois passar.
+q: Agora, a pegadinha. O valor recuperável é o maior ou o menor dos dois?
+r: O maior! A prova troca.
+A Balanço: 500 mil|Mercado: 450 mil|Veja o uso antes|azul
+S fd Vender: quanto rende?@1:vender; fa Usar: quanto rende?@1:usando; fo Fique com o maior@2:maior; tc Balanço acima: perda@3:perda
+X E se o uso|render mais?@uso
+O O uso rende 520 mil:|Há perda|*Não há perda|Basta um passar@basta
+O Valor recuperável:|*O maior|O menor|A prova troca@troca
+Z Vender ou usar|Fique com o maior|Acima dele: perda
+
+# cont-19-aula|A loja alugada no balanço|d
+g: Professor, a rede alugou uma loja por cinco anos. O prédio não é dela. Aparece no balanço?
+n: Aparece! Não o prédio, mas o direito de usar.
+1: De um lado, o direito de uso, no ativo.
+2: Do outro, a dívida dos aluguéis, no passivo, a valor presente.
+x: E a despesa de aluguel?
+q: Continua a despesa de aluguel todo mês?
+r: Não continua! Entram a depreciação e os juros.
+q: Agora, a pegadinha. O prédio alugado para o próprio empregado é investimento?
+r: Não é! Conta como uso próprio.
+A Loja alugada|por cinco anos|Está no balanço!|ok
+S fd Ativo: direito de uso@1:ativo; fc Passivo: aluguéis a pagar@2:passivo; tc A valor presente@2:presente
+X E a despesa|de aluguel?@aluguel
+O Todo mês, registro…|Aluguel|*Depreciação e juros|O aluguel sai@depreciação
+O Alugado ao empregado:|Investimento|*Uso próprio|Não é para renda@próprio
+Z Direito: ativo|Aluguéis: passivo|Empregado: uso próprio
+
+# cont-20-aula|A despesa esquecida|b
+g: Professor, esqueci uma despesa importante de dois anos atrás. Lanço agora?
+n: Não lança! Corrija o passado, como se nunca tivesse errado.
+1: Erro: falha com informação que já existia. Corrige para trás.
+2: Estimativa: era o melhor palpite. Muda só daqui para a frente.
+x: E trocar o critério do estoque?
+q: Troquei o primeiro que sai pela média. É política ou estimativa?
+r: Política! É a regra escolhida. Aplica-se para trás.
+q: Agora, a pegadinha. A vida útil da máquina passou de dez para oito anos. É erro?
+r: Não é! É mudança de estimativa.
+A Esqueci uma despesa|de 2 anos atrás|Corrija o passado|cre
+S fc Erro: para trás@1:trás; fo Estimativa: para a frente@2:frente
+X E trocar o critério|do estoque?@critério
+O PEPS para média:|*Política|Estimativa|É a regra escolhida@regra
+O Vida útil de 10<br>para 8 anos:|Erro|*Estimativa|Vale daqui em diante@estimativa
+Z Erro: volta atrás|Estimativa: para a frente|Política: a regra
+
+# cont-21-aula|Quem respira melhor?|d
+g: Professor, duas empresas têm trezentos mil a receber no ano. Uma deve cento e cinquenta, e a outra, quatrocentos. Quem está melhor?
+n: A primeira! Ela tem dois reais para cada real de dívida.
+1: Isso é a liquidez corrente: ativo circulante dividido pelo passivo circulante.
+2: A segunda tem só setenta e cinco centavos por real.
+x: Quanto maior, melhor?
+q: Liquidez alta demais é sempre boa?
+r: Nem sempre! Pode ser dinheiro parado.
+q: Agora, a pegadinha. A liquidez é dois, e paguei uma dívida à vista. Ela sobe ou cai?
+r: Sobe! Acima de um, pagar melhora o índice.
+A Tenho 300,|devo 150 ou 400|A primeira!|ok
+S fd Ativo ÷ passivo circulante@1:dividido; fo 300 ÷ 150 = 2,0@1:passivo; fc 300 ÷ 400 = 0,75@2:setenta
+X Quanto maior,|melhor?@melhor
+O Liquidez alta demais:|*Nem sempre|Sempre boa|Pode ser dinheiro parado@parado
+O Liquidez 2. Paguei uma<br>dívida à vista:|*Sobe|Cai|Acima de 1, melhora@melhora
+Z Ativo ÷ passivo|Acima de 1: pagar sobe|Compare com o setor
+
+# dados-01-aula|Trezentos e 40 anos?|b
+g: Professor, na planilha, alguém tem trezentos e quarenta anos, e a cidade está escrita de três jeitos. Já calculo?
+n: Não! Primeiro, limpe os dados.
+1: Corrija o erro, a falta, a repetição e o formato.
+2: Dado é o registro. Informação é o dado com sentido. Conhecimento ajuda a decidir.
+x: E o CPF é número?
+q: Posso tirar a média dos CPFs?
+r: Não faz sentido! Ele é só um nome feito de números.
+q: Agora, a pegadinha. Um salário gigante puxa mais a média ou a mediana?
+r: A média! A mediana quase não muda.
+A Idade: 340 anos|SP, S. Paulo, São Paulo|Limpe antes!|cre
+S fc Erro, falta, repetição@1:erro; fd Dado: registro@2:registro; fo Informação: com sentido@2:sentido; fa Conhecimento: decidir@2:decidir
+X E o CPF|é número?@número
+O Média dos CPFs:|*Não faz sentido|Faz sentido|É nominal@nome
+O Um salário gigante puxa…|*A média|A mediana|A mediana quase não muda@mediana
+Z Limpe, depois calcule|CPF: nominal|Extremo puxa a média
+
+# dados-02-aula|O que, por que e o que vem|d
+g: Professor, o chefe perguntou o que aconteceu, por que aconteceu e o que vai acontecer. É a mesma análise?
+n: Não é! São três.
+1: Descritiva: o que aconteceu. Diagnóstica: por quê.
+2: Preditiva: o que vai acontecer. Prescritiva: o que fazer.
+x: E qual gráfico eu uso?
+q: Quero ver a evolução no tempo. Linha ou pizza?
+r: Linha! Ela mostra a subida e a queda.
+q: Agora, a pegadinha. Duas coisas sobem juntas. Uma causa a outra?
+r: Não prova! Correlação não é causa.
+A O quê? Por quê?|E depois?|Três análises|azul
+S fd Descritiva: o que houve@1:descritiva; fa Diagnóstica: por quê@1:diagnóstica; fo Preditiva: o que virá@2:preditiva; fc Prescritiva: o que fazer@2:prescritiva
+X E qual gráfico|eu uso?@gráfico
+O Evolução no tempo:|*Linha|Pizza|Mostra subida e queda@queda
+O Sobem juntas:<br>uma causa a outra?|Causa|*Não prova|Correlação não é causa@correlação
+Z Pergunta manda no gráfico|Tempo: linha|Junto não é causa
+
+# dados-03-aula|Doze ou quarenta e cinco?|b
+g: Professor, o cadastro diz doze empregados, mas são quarenta e cinco. O formato está certo. Qual é o defeito?
+n: Falta acurácia! O dado não bate com a realidade.
+1: Validade é ter o formato certo. Acurácia é ser verdadeiro.
+2: Quem resolve é o responsável pelo dado na área de negócio.
+x: Não é a informática?
+q: A informática é a dona do dado?
+r: Não é! Ela guarda e protege.
+q: Agora, a pegadinha. O CPF tem formato certo, mas é de outra pessoa. É válido e exato?
+r: É válido, mas não é exato!
+A Cadastro: 12|Realidade: 45|Falta acurácia!|cre
+S fd Validade: formato certo@1:formato; fc Acurácia: é verdade@1:verdadeiro; fo Resolve: a área de negócio@2:negócio
+X Não é a|informática?@informática
+O A informática é<br>dona do dado?|*Não é|É|Ela guarda e protege@guarda
+O CPF certo, de<br>outra pessoa:|Válido e exato|*Válido, não exato|Formato não é verdade@exato
+Z Válido: formato|Exato: verdade|Dono: área de negócio
+
+# dados-04-aula|Dois no mesmo arquivo|d
+g: Professor, dois colegas mudaram o mesmo arquivo. Como juntar sem perder nada?
+n: Com controle de versão! O Git guarda cada etapa.
+1: Ele registra quem mudou, quando e por quê.
+2: Se os dois mexeram na mesma linha, dá conflito. Vocês escolhem.
+x: Git e GitHub são iguais?
+q: Qual é o programa: Git ou GitHub?
+r: Git! O outro é um site que guarda os projetos.
+q: Agora, a pegadinha. Subi uma senha e apaguei depois. Estou seguro?
+r: Não está! Ela ficou no histórico. Troque a senha.
+A Dois mexeram|no mesmo arquivo|Use o Git|ok
+S fd Quem, quando, por quê@1:quem; fc Mesma linha: conflito@2:conflito; tc Vocês escolhem@2:escolhem
+X Git e GitHub|são iguais?@iguais
+O O programa é o…|*Git|GitHub|GitHub: um site@site
+O Apaguei a senha:<br>estou seguro?|Estou|*Não estou|Ficou no histórico@histórico
+Z Git: o programa|Conflito: escolha|Senha vazou: troque
+
+# dados-05-aula|Filtro a linha ou o grupo?|b
+g: Professor, quero os Estados com mais de cem empresas ativas. Onde ponho cada filtro?
+n: Ativas filtra a linha. Mais de cem filtra o grupo.
+1: Para a linha, use o filtro where, antes de agrupar.
+2: Para o grupo, use having, depois de contar.
+x: E para apagar?
+q: Escrevi delete sem o where. Apaga uma linha ou a tabela toda?
+r: A tabela toda! Confira sempre o filtro.
+q: Agora, a pegadinha. A contagem vai no where ou no having?
+r: No having! A conta só existe depois de agrupar.
+A Ativas,|mais de 100 empresas|Dois filtros|azul
+S fd WHERE: a linha@1:linha; td Antes de agrupar@1:antes; fo HAVING: o grupo@2:grupo; to Depois de contar@2:contar
+X E para|apagar?@apagar
+O DELETE sem WHERE:|Uma linha|*A tabela toda|Confira o filtro@filtro
+O “Mais de 100” vai no…|WHERE|*HAVING|Depois de agrupar@agrupar
+Z WHERE: linha|HAVING: grupo|Sem filtro: apaga tudo
+
+# dados-06-aula|O item um da lista|d
+g: Professor, a lista tem dez, vinte e trinta. Pedi o item um e veio vinte. Está errado?
+n: Está certo! Em Python, a contagem começa no zero.
+1: Zero é o dez. Um é o vinte. Dois é o trinta.
+2: Na linguagem R, a contagem começa no um.
+x: E somar textos?
+q: O texto dois mais o texto três dá cinco?
+r: Não dá! Os textos se juntam: vinte e três.
+q: Agora, a pegadinha. No R, falta um valor na soma. O resultado sai?
+r: Não sai! Peça para ignorar os que faltam.
+A [10, 20, 30]|item 1?|Vem o 20|ok
+S fd 0 → 10@1:dez; fo 1 → 20@1:vinte; fa 2 → 30@1:trinta; fc No R, começa no 1@2:começa
+X E somar|textos?@textos
+O '2' + '3' dá…|5|*'23'|Texto se junta@juntam
+O No R, NA na soma:|Ignora sozinho|*O resultado é NA|Use na.rm = TRUE@ignorar
+Z Python: começa no 0|R: começa no 1|Texto junta
+
+# ti-06-aula|Pedido e produto|b
+g: Professor, um pedido tem vários produtos, e um produto está em vários pedidos. Quantas tabelas?
+n: Três! Uma fica no meio, ligando as duas.
+1: Chave primária identifica a linha, sem repetir.
+2: Chave estrangeira aponta para outra tabela.
+x: E a tabela do meio?
+q: A tabela do meio guarda uma chave ou as duas?
+r: As duas! A do pedido e a do produto.
+q: Agora, a pegadinha. A chave estrangeira pode ficar vazia?
+r: Pode, se a ligação for opcional! A primária é que não pode.
+A Muitos pedidos,|muitos produtos|Três tabelas|ok
+S fd Primária: identifica@1:identifica; td Não se repete@1:repetir; fo Estrangeira: aponta@2:aponta
+X E a tabela|do meio?@meio
+O A tabela do meio guarda…|Uma chave|*As duas chaves|Pedido e produto@produto
+O Chave estrangeira vazia:|Nunca|*Pode, se opcional|A primária não pode@primária
+Z Muitos x muitos: 3|Primária: única|Estrangeira: aponta
+
+# dados-07-aula|Amigos dos amigos|d
+g: Professor, preciso achar amigos dos amigos entre milhões de pessoas. A tabela resolve bem?
+n: Com dificuldade! O banco de grafos faz isso melhor.
+1: Ele guarda pessoas e ligações, e anda por elas depressa.
+2: Há outros tipos: documento, chave e valor, e colunas.
+x: NoSQL quer dizer sem SQL?
+q: O nome quer dizer sem SQL ou não só SQL?
+r: Não só SQL! O esquema é mais flexível.
+q: Agora, a pegadinha. Ele é sempre mais rápido que a tabela?
+r: Não é! Depende da pergunta.
+A Amigos|dos amigos|Banco de grafos|ok
+S fd Grafo: pessoas e ligações@1:ligações; fa Documento@2:documento; fo Chave e valor@2:chave; fc Colunas@2:colunas
+X NoSQL é|sem SQL?@sem
+O NoSQL significa…|*Não só SQL|Sem SQL|Esquema flexível@flexível
+O É sempre mais rápido?|Sempre|*Depende|Depende da pergunta@depende
+Z Ligações: grafo|Não só SQL|Escolha pela pergunta
+
+# dados-08-aula|Dez terabytes na mesa|b
+g: Professor, o arquivo é enorme e não cabe na memória. Como conto as palavras?
+n: Dividindo! Cada máquina conta um pedaço, e depois se soma tudo.
+1: Mapear é contar em cada pedaço. Reduzir é juntar os totais.
+2: Os três vês clássicos: volume, velocidade e variedade.
+x: E guardar tudo num lago de dados?
+q: O lago de dados sem regra continua útil?
+r: Não! Vira um pântano. Ninguém acha nada.
+q: Agora, a pegadinha. O formato Parquet guarda por linha ou por coluna?
+r: Por coluna! Assim, a análise lê menos.
+A 10 terabytes|não cabem|Divida e some|ok
+S fd Mapear: conta o pedaço@1:mapear; fo Reduzir: junta os totais@1:reduzir; fa Volume, velocidade@2:volume; ta Variedade@2:variedade
+X E guardar tudo|num lago?@lago
+O Lago sem regras:|Continua útil|*Vira pântano|Ninguém acha nada@pântano
+O O Parquet guarda por…|Linha|*Coluna|A análise lê menos@menos
+Z Divida, conte, some|Lago pede governança|Parquet: coluna
+
+# dados-09-aula|Decorou a prova|d
+g: Professor, o modelo acertou noventa e nove por cento no treino e só sessenta nos dados novos. Está bom?
+n: Não está! Ele decorou. É o sobreajuste.
+1: O que vale é acertar no que ele nunca viu.
+2: Por isso, separe: treino, validação e teste.
+x: E se a fraude for rara?
+q: Só um por cento é fraude. Olho só a acurácia?
+r: Não! Veja quantas fraudes ele achou e quantas acusou errado.
+q: Agora, a pegadinha. Posso olhar o teste várias vezes?
+r: Não pode! Só no fim, uma vez.
+A Treino: 99%|Novos: 60%|Ele decorou!|cre
+S fd Treino: aprende@2:treino; fa Validação: ajusta@2:validação; fo Teste: no fim@2:teste
+X E se a fraude|for rara?@rara
+O Fraude rara: olhar<br>só a acurácia?|*Não basta|Basta|Precisão e recall@fraudes
+O Usar o teste…|Várias vezes|*Uma vez, no fim|Senão, ele contamina@uma
+Z Decorar não é aprender|Separe os dados|Teste só no fim
+
+# dados-10-aula|O artigo que não existe|b
+g: Professor, o assistente citou um artigo de lei perfeito, só que ele não existe. O que houve?
+n: Alucinação! O texto convence, mas é falso.
+1: O modelo calcula a próxima palavra provável. Ele não consulta a lei sozinho.
+2: Por isso, confira na fonte oficial antes de usar.
+x: E um bom pedido?
+q: Um bom pedido traz só a pergunta ou também o contexto e o formato?
+r: Contexto e formato também! Fica mais claro.
+q: Agora, a pegadinha. Escrevi não invente. Agora posso confiar?
+r: Ajuda, mas não garante! Confira.
+A Um artigo perfeito|que não existe|Alucinação!|cre
+S fc Calcula a próxima palavra@1:próxima; fo Confira na fonte@2:fonte
+X E um bom|pedido?@pedido
+O Um bom pedido traz…|Só a pergunta|*Contexto e formato|Fica mais claro@claro
+O “Não invente” garante?|Garante|*Não garante|Ajuda, mas confira@confira
+Z Tom seguro não é prova|Dê contexto|Confira sempre
+
+# dados-11-aula|Só clicar em aceitar?|d
+g: Professor, a ferramenta sugeriu autuar uma empresa. O servidor pode só clicar em aceitar?
+n: Não pode! A decisão é da pessoa, com análise própria.
+1: A inteligência artificial apoia. Ela não decide nem responde.
+2: Quem assina precisa saber explicar o porquê.
+x: E se o sistema errar?
+q: O sistema errou, e o servidor assinou. Ele fica livre?
+r: Não fica! A responsabilidade é dele.
+q: Agora, a pegadinha. Posso colar dados fiscais numa ferramenta aberta?
+r: Não pode! O sigilo fiscal vale ali também.
+A A IA sugeriu autuar.|Só aceitar?|Analise antes!|cre
+S fd A IA apoia@1:apoia; fc Não decide, nem responde@1:decide; fo Quem assina explica@2:explicar
+X E se o|sistema errar?@errar
+O O sistema errou,<br>o servidor assinou:|Fica livre|*Ele responde|A responsabilidade é dele@responsabilidade
+O Dado fiscal em<br>ferramenta aberta:|*Não pode|Pode|CTN, art. 198@sigilo
+Z IA apoia, gente decide|Assinou: responde|Sigilo sempre
+
+# dados-12-aula|Qualquer pessoa com o link|b
+g: Professor, mandei o painel para qualquer pessoa com o link. Tem risco?
+n: Tem! O link se espalha, e você não sabe quem viu.
+1: Primeiro, classifique o dado: público, interno, restrito ou sigiloso.
+2: Depois, libere por pessoa ou grupo, com prazo.
+x: E se eu tirar o nome?
+q: Tirei só o nome. O dado está anônimo?
+r: Não está! Outros dados podem revelar a pessoa.
+q: Agora, a pegadinha. Posso guardar a senha dentro do código?
+r: Não pode! Use um cofre de senhas.
+A “Qualquer pessoa|com o link”|Perigo!|cre
+S fd 1º: classifique o dado@1:classifique; fo 2º: libere por pessoa@2:pessoa; to Com prazo@2:prazo
+X E se eu tirar|o nome?@nome
+O Sem o nome,<br>está anônimo?|Está|*Não está|Outros dados revelam@revelar
+O Senha dentro do código:|*Não pode|Pode|Use um cofre@cofre
+Z Classifique antes|Libere por pessoa|Sem nome não é anônimo

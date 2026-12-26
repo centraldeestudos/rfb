@@ -1,0 +1,752 @@
+# comex-01-aula|Comprar de quem é pior?|b
+g: Professor, o país A faz tudo mais rápido que o B. Ainda vale comprar do B?
+n: Vale! O que importa é aquilo de que você abre mão.
+1: Vantagem absoluta é produzir com menos trabalho. É a ideia de Smith.
+2: Vantagem comparativa é ter o menor custo de oportunidade. É a de Ricardo.
+x: Então cada um faz uma coisa?
+q: O país B não é o melhor em nada. Ele ganha com a troca?
+r: Ganha! Basta fazer o que lhe custa menos.
+q: Agora, a pegadinha. O juro pago ao exterior é renda primária ou secundária?
+r: Primária! A remessa do emigrante é secundária.
+A A faz tudo melhor.|Comprar de B?|Vale a pena!|ok
+S fd Absoluta: menos trabalho@1:absoluta; td Adam Smith@1:smith; fo Comparativa: menor renúncia@2:comparativa; to David Ricardo@2:ricardo
+X Cada um faz|uma coisa?@coisa
+O B não é o melhor<br>em nada. Ganha?|*Ganha|Não ganha|Faz o que custa menos@menos
+O Juro pago ao exterior:|*Renda primária|Renda secundária|Secundária: remessas@remessa
+Z Absoluta: Smith|Comparativa: Ricardo|Todos podem ganhar
+
+# comex-02-aula|Desconto só para o amigo|d
+g: Professor, um país baixou a tarifa do café só para um amigo. Os outros podem reclamar?
+n: Podem! Vantagem dada a um vale para todos os membros.
+1: É a regra da nação mais favorecida.
+2: Tratamento nacional é outra: depois de entrar, o produto de fora não pode ser pior tratado.
+x: Não tem exceção?
+q: Um bloco regional pode dar tarifa menor só aos sócios?
+r: Pode! É uma exceção aceita.
+q: Agora, a pegadinha. Limitar a quantidade importada é a regra ou é proibido?
+r: Em regra, é proibido! Há poucas exceções.
+A Tarifa menor|só para o amigo?|Vale para todos!|cre
+S fd Nação mais favorecida@1:regra; td O que dá a um, dá a todos@1:favorecida; fo Tratamento nacional@2:nacional; to Dentro do país, sem piorar@2:pior
+X Não tem|exceção?@exceção
+O Bloco: tarifa menor<br>só aos sócios?|*Pode|Não pode|É exceção aceita@exceção
+O Limitar a quantidade:|É a regra|*Em regra, proibido|GATT, artigo XI@proibido
+Z Um ganhou: todos ganham|Entrou: trate igual|Bloco é exceção
+
+# comex-03-aula|Que bloco é esse?|b
+g: Professor, três países zeraram as tarifas entre si, mas cada um cobra o que quer de fora. Que bloco é?
+n: Área de livre comércio! É o segundo degrau.
+1: Se têm a mesma tarifa para fora, é união aduaneira.
+2: Se também circulam pessoas e capital, é mercado comum.
+3: Com a mesma política econômica, é união econômica.
+x: Qual é o primeiro degrau?
+q: Só um desconto na tarifa. É preferência ou livre comércio?
+r: Preferência tarifária! No livre comércio, a tarifa é zero.
+q: Agora, a pegadinha. O que separa a união aduaneira do livre comércio?
+r: A tarifa externa comum!
+A Zero entre nós,|livre para fora|Livre comércio|azul
+S fd Tarifa externa igual:@1:mesma; td união aduaneira@1:aduaneira; fo + pessoas e capital: mercado@2:pessoas; fc + política: união econômica@3:política
+X Qual é o|primeiro degrau?@degrau
+O Só desconto na tarifa:|*Preferência|Livre comércio|Livre comércio: zero@zero
+O A união aduaneira tem…|*Tarifa externa comum|Moeda única|É o que a separa@externa
+Z Zero: livre comércio|Tarifa comum: aduaneira|Pessoas: mercado comum
+
+# comex-04-aula|O sócio descumpriu|d
+g: Professor, um sócio do Mercosul descumpriu uma regra. Quem julga?
+n: Primeiro, eles negociam. Depois, vem o tribunal arbitral.
+1: Cabe recurso ao Tribunal Permanente de Revisão, em Assunção.
+2: A secretaria fica em Montevidéu. A prova troca as duas cidades.
+x: E a regra do bloco vale direto aqui?
+q: A norma do Mercosul vale no Brasil sem ser incorporada?
+r: Não vale! Ela obriga, mas precisa ser incorporada.
+q: Agora, a pegadinha. O Mercosul já é um mercado comum completo?
+r: Não é! Hoje é uma união aduaneira imperfeita.
+A Um sócio descumpriu.|Quem julga?|Tribunal arbitral|azul
+S fd Recurso: Assunção@1:permanente; td Tribunal Permanente@1:assunção; fc Secretaria: Montevidéu@2:montevidéu
+X A regra vale|direto aqui?@direto
+O Norma sem incorporar<br>vale no Brasil?|*Não vale|Vale|Precisa ser incorporada@incorporada
+O O Mercosul hoje é…|Mercado comum|*União aduaneira|Ainda imperfeita@imperfeita
+Z Tribunal: Assunção|Secretaria: Montevidéu|Incorporar é preciso
+
+# comex-05-aula|A carne proibida|b
+g: Professor, um país proibiu nossa carne por doença, sem prova científica. O que fazemos?
+n: Abrimos uma controvérsia na Organização Mundial do Comércio!
+1: Regra sanitária precisa de base científica.
+2: A organização funciona desde mil novecentos e noventa e cinco e decide, em regra, por consenso.
+x: Já posso revidar?
+q: Posso retaliar por conta própria?
+r: Não pode! Precisa de autorização.
+q: Agora, a pegadinha. Todos os acordos obrigam todos os membros?
+r: Não! Os plurilaterais só valem para quem aderiu.
+A Proibiu a carne|sem prova científica|Leve à OMC!|cre
+S fo Exige base científica@1:científica; fd Desde 1995@2:noventa; td Em regra, consenso@2:consenso
+X Já posso|revidar?@revidar
+O Retaliar por<br>conta própria?|Pode|*Não pode|Precisa de autorização@autorização
+O Todo acordo obriga<br>todos os membros?|*Nem todo|Todo|Plurilateral: quem aderiu@aderiu
+Z Sanitária: com ciência|Retaliar: autorizado|Plurilateral: quem adere
+
+# comex-06-aula|Triplicou a importação|d
+g: Professor, a importação de calçado triplicou, mas o preço é o normal. Cabe antidumping?
+n: Não cabe! Sem preço menor que o da origem, não há dumping.
+1: Se a importação disparou e causou prejuízo grave, o remédio é a salvaguarda.
+2: Se o governo de lá deu subsídio, é medida compensatória.
+x: E a margem pequena?
+q: A margem de dumping é menor que dois por cento. Continua a investigação?
+r: Não continua! É pequena demais.
+q: Agora, a pegadinha. A salvaguarda precisa de prática desleal?
+r: Não precisa! Basta o surto com prejuízo grave.
+A Triplicou, mas com|preço normal|Não é dumping!|cre
+S fc Preço desleal: antidumping@1:remédio; fo Surto: salvaguarda@1:salvaguarda; fd Subsídio: compensatória@2:compensatória
+X E a margem|pequena?@pequena
+O Margem menor que 2%:|Continua|*Encerra|Pequena demais@pequena
+O Salvaguarda exige<br>prática desleal?|*Não exige|Exige|Surto e prejuízo grave@surto
+Z Preço: antidumping|Subsídio: compensatória|Surto: salvaguarda
+
+# comex-07-aula|A comissão por fora|b
+g: Professor, declarei cinquenta mil dólares, mas paguei três mil de comissão de venda à parte. Entra na conta?
+n: Entra! A comissão de venda soma no valor aduaneiro.
+1: O primeiro método é o valor da transação: o preço pago, mais os ajustes.
+2: São seis métodos, em ordem. Só passo ao próximo se o anterior não servir.
+x: E a amostra, que não tem venda?
+q: Sem venda, uso o primeiro método?
+r: Não uso! Vá para o seguinte.
+q: Agora, a pegadinha. No último método, posso usar um valor mínimo fixo?
+r: Não pode! Valor mínimo é proibido.
+A US$ 50 mil + US$ 3 mil|de comissão de venda|Soma tudo!|ok
+S fo 1º: valor da transação@1:transação; to Preço pago + ajustes@1:ajustes; fd Seis métodos, em ordem@2:seis
+X E a amostra,|sem venda?@venda
+O Sem venda, uso<br>o 1º método?|Uso|*Não uso|Vá para o seguinte@seguinte
+O Valor mínimo fixo:|Permitido|*Proibido|Nem no último método@mínimo
+Z Comissão de venda entra|Seis métodos, em ordem|Valor mínimo: nunca
+
+# comex-08-aula|A bicicleta na caixa|d
+g: Professor, a bicicleta veio desmontada na caixa. É peça ou é bicicleta?
+n: É bicicleta! O desmontado vale como completo.
+1: Cada mercadoria tem um código. O Sistema Harmonizado usa seis dígitos.
+2: O Mercosul acrescenta dois. São oito no total.
+x: E um kit com várias coisas?
+q: No kit de varejo, vale o item mais pesado ou o que dá o caráter essencial?
+r: O caráter essencial! Peso não decide.
+q: Agora, a pegadinha. Posso pular direto para a terceira regra?
+r: Não pode! Siga a ordem das regras.
+A Bicicleta|desmontada na caixa|É bicicleta!|ok
+S fd SH: 6 dígitos@1:seis; fo NCM: mais 2@2:dois; to 8 dígitos no total@2:oito
+X E um kit com|várias coisas?@várias
+O No kit, vale o item…|Mais pesado|*Mais essencial|Peso não decide@peso
+O Pular para a Regra 3?|*Não pode|Pode|Siga a ordem@ordem
+Z Desmontado: completo|SH 6 + 2 = NCM|Regras em ordem
+
+# comex-09-aula|Quem compra mesmo?|b
+g: Professor, a loja importa usando uma trading. Quem está comprando?
+n: Depende do dinheiro! De quem é o risco da compra?
+1: Por conta e ordem: a trading só presta o serviço. O dinheiro é da loja.
+2: Por encomenda: a trading compra com recurso próprio e revende à loja.
+x: E se esconder a loja?
+q: Esconder o comprador real é erro simples ou infração grave?
+r: Grave! É interposição fraudulenta.
+q: Agora, a pegadinha. O imposto de importação serve mais para arrecadar?
+r: Não! Serve mais para regular o comércio.
+A A loja usa|uma trading|De quem é o dinheiro?|azul
+S fd Conta e ordem: da loja@1:serviço; td A trading presta serviço@1:loja; fo Encomenda: da trading@2:encomenda; to E revende à loja@2:revende
+X E se esconder|a loja?@esconder
+O Esconder o comprador:|Erro simples|*Infração grave|Interposição fraudulenta@fraudulenta
+O Imposto de importação:|Arrecadar|*Regular|É extrafiscal@regular
+Z Dinheiro da loja: ordem|Da trading: encomenda|Nunca esconda
+
+# comex-10-aula|Quem confia primeiro?|d
+g: Professor, o cliente é novo e mora do outro lado do mundo. Entrego antes ou recebo antes?
+n: Depende de quem aceita o risco!
+1: Pagamento antecipado: o risco é do importador.
+2: Remessa sem saque: o risco é todo do exportador.
+3: No meio, está a carta de crédito: o banco garante, se os documentos estiverem certos.
+x: E se houver erro no documento?
+q: O documento tem uma diferença. O banco pode recusar?
+r: Pode! Ele paga contra documento certo.
+q: Agora, a pegadinha. Hedge protege do calote ou do câmbio?
+r: Do câmbio! É proteção contra a variação.
+A Cliente novo,|longe daqui|De quem é o risco?|azul
+S fo Antecipado: importador@1:importador; fc Sem saque: exportador@2:exportador; fd Carta de crédito: banco@3:banco
+X E se houver erro|no documento?@documento
+O Documento com diferença:|O banco paga|*Pode recusar|Paga documento certo@certo
+O Hedge protege…|Do calote|*Do câmbio|Contra a variação@variação
+Z Antecipado: seguro p/ mim|Sem saque: arriscado|Carta: documentos
+
+# comex-11-aula|O navio afundou|b
+g: Professor, no contrato CIF Santos, o navio afundou no caminho. Quem perde?
+n: O comprador! O risco já era dele desde o embarque.
+1: O vendedor pagou o frete e o seguro até Santos.
+2: Mas pagar o frete não é ficar com o risco. São coisas separadas.
+x: E o FOB?
+q: No FOB, o risco passa no porto de origem ou no destino?
+r: Na origem! Quando a carga está a bordo.
+q: Agora, a pegadinha. O Incoterm diz quem é o dono da mercadoria?
+r: Não diz! Ele trata de entrega, custo e risco.
+A CIF Santos:|o navio afundou|Perde o comprador|cre
+S fd Vendedor paga o frete@1:frete; td E o seguro até Santos@1:seguro; fc Risco: passa no embarque@2:risco
+X E o|FOB?@fob
+O FOB: o risco passa…|*Na origem|No destino|Carga a bordo@bordo
+O Incoterm define o dono?|Define|*Não define|Entrega, custo e risco@custo
+Z CIF: frete não é risco|FOB: a bordo|Incoterm: não é dono
+
+# aud-01-aula|A fraude que apareceu depois|d
+g: Professor, o auditor disse que estava tudo certo, e depois apareceu uma fraude. Ele errou?
+n: Não dá para afirmar! A auditoria dá segurança razoável, e não absoluta.
+1: Ela trabalha com amostras. E fraude combinada entre pessoas é difícil de ver.
+2: Quem faz as demonstrações e previne a fraude é a administração.
+x: E o auditor faz o quê?
+q: O auditor independente opina ou corrige as contas?
+r: Opina! Ele aumenta a confiança de quem lê.
+q: Agora, a pegadinha. O auditor usou um especialista. A responsabilidade se divide?
+r: Não se divide! A opinião é só dele.
+A Opinião limpa,|fraude depois|Ele errou? Nem sempre|azul
+S fd Usa amostras@1:amostras; fc Conluio é difícil de ver@1:combinada; fo Prevenir: a administração@2:administração
+X E o auditor|faz o quê?@auditor
+O O auditor independente…|*Opina|Corrige as contas|Aumenta a confiança@confiança
+O Usou especialista.<br>Divide a culpa?|*Não divide|Divide|A opinião é só dele@opinião
+Z Segurança razoável|Administração previne|Auditor opina
+
+# aud-02-aula|A dívida que ninguém anotou|b
+g: Professor, suspeito de uma dívida que a empresa não registrou. Olho as dívidas registradas?
+n: Não adianta! O que falta não está lá.
+1: Para achar o que falta, vá do documento para o registro.
+2: Para ver se o registro é verdadeiro, vá do registro para o documento.
+x: E a contagem do estoque?
+q: Contar o estoque prova que ele é da empresa?
+r: Não prova! Só prova que ele existe.
+q: Agora, a pegadinha. Os papéis de trabalho são do cliente ou do auditor?
+r: Do auditor! E são sigilosos.
+A A dívida não está|nos registros|Comece no documento|ok
+S fo Falta algo?@1:falta; to Documento → registro@1:documento; fd É verdadeiro?@2:verdadeiro; td Registro → documento@2:registro:2
+X E a contagem|do estoque?@estoque
+O Contar o estoque prova<br>de quem ele é?|*Não prova|Prova|Só que existe@existe
+O Papéis de trabalho são…|Do cliente|*Do auditor|E são sigilosos@sigilosos
+Z Falta: do documento|Existe: do registro|Contar não prova dono
+
+# aud-03-aula|Duzentas de quarenta mil|d
+g: Professor, há quarenta mil notas, e o auditor olha duzentas. Como fala das outras?
+n: Por amostragem! Todas tiveram chance de ser escolhidas.
+1: O preço é o risco: a parte pode não representar o todo.
+2: Escolher só as notas grandes é outra coisa: seleção específica.
+x: E se a nota sorteada sumiu?
+q: O documento sorteado sumiu. Troco por outro?
+r: Não troque! Conta como erro, se não houver outra prova.
+q: Agora, a pegadinha. Olhei as quarenta mil. Ainda é amostragem?
+r: Não é! Você viu tudo.
+A 40 mil notas,|200 examinadas|Amostragem|ok
+S fc Risco: não representar@1:risco; fd Só as grandes:@2:grandes; td seleção específica@2:específica
+X E se a nota|sumiu?@sumiu
+O Documento sorteado<br>sumiu:|Troco por outro|*Conta como erro|Salvo outra prova@prova
+O Examinei todas:|É amostragem|*Não é|Você viu tudo@tudo
+Z Todas com chance|Grandes: específica|Sumiu: é erro
+
+# aud-04-aula|Não deixaram ver o estoque|b
+g: Professor, não deixaram o auditor ver o estoque, que é metade do ativo. Ele diz que está errado?
+n: Não pode! Ele não sabe. Ele se abstém de opinar.
+1: Faça duas perguntas. Primeira: há erro, ou falta prova?
+2: Segunda: o efeito atinge só um ponto, ou é generalizado?
+x: E quando é só um ponto?
+q: O erro é importante, mas só numa conta. Ressalva ou opinião adversa?
+r: Ressalva! Adversa é quando o erro se espalha.
+q: Agora, a pegadinha. O principal assunto da auditoria substitui a ressalva?
+r: Não substitui! São coisas diferentes.
+A Não viu metade|do ativo|Abstenção!|cre
+S fd 1ª: erro ou falta de prova?@1:prova; fo 2ª: um ponto ou geral?@2:generalizado; to Falta de prova geral: abstém@2:generalizado
+X E quando é|só um ponto?@ponto
+O Erro só numa conta:|*Ressalva|Adversa|Adversa: se espalha@espalha
+O PAA substitui<br>a ressalva?|*Não substitui|Substitui|São diferentes@diferentes
+Z Sem prova: abstenção|Erro geral: adversa|Um ponto: ressalva
+
+# aud-05-aula|O caixa ficou negativo|d
+g: Professor, o caixa mostra que saiu mais do que entrou. Pode?
+n: Não dá para gastar o que não se tem! Entrou dinheiro que ninguém registrou.
+1: Por isso a lei presume que houve omissão de receita.
+2: A empresa pode provar o contrário. Mas a prova é dela.
+x: E o estoque aumentado?
+q: Aumentaram o estoque final no papel. O lucro sobe ou cai?
+r: Sobe! O custo fica menor.
+q: Agora, a pegadinha. O sócio pôs dinheiro no caixa. Basta dizer que pôs?
+r: Não basta! Precisa provar a origem e a entrega.
+A Saiu mais|do que entrou|Receita escondida|cre
+S fc Presume omissão de receita@1:presume; fd Cabe prova em contrário@2:contrário; td A prova é da empresa@2:dela
+X E o estoque|aumentado?@aumentado
+O Estoque final maior:<br>o lucro…|*Sobe|Cai|O custo fica menor@menor
+O O sócio pôs dinheiro:|Basta dizer|*Provar tudo|Origem e entrega@origem
+Z Caixa negativo: omissão|Estoque maior: lucro maior|Sócio: provar
+
+# aud-06-aula|A máquina sumida|b
+g: Professor, há uma máquina funcionando na fábrica e nenhum registro dela. O que isso mostra?
+n: Um ativo oculto! Pode ter sido paga com dinheiro escondido.
+1: O contrário também existe: está no papel, mas não na fábrica.
+2: Por isso, vá ao local, olhe a placa, a nota e a data.
+x: E o terreno da construtora?
+q: O terreno foi comprado para construir e vender. É imobilizado ou estoque?
+r: Estoque! Vai ser vendido.
+q: Agora, a pegadinha. O Fisco teme mais o lucro maior ou o menor?
+r: O menor! Lucro menor, imposto menor.
+A Máquina na fábrica,|nada no registro|Ativo oculto!|cre
+S fc Existe, sem registro: oculto@1:contrário; fd No papel, sem existir: falso@1:papel; fo Vá ao local@2:local
+X E o terreno|da construtora?@construtora
+O Terreno para construir<br>e vender:|Imobilizado|*Estoque|Vai ser vendido@vendido
+O O Fisco teme o lucro…|Maior|*Menor|Imposto menor@imposto
+Z Sem registro: oculto|Para vender: estoque|Fisco: lucro menor
+
+# aud-07-aula|A dívida já paga|d
+g: Professor, a dívida foi paga em outubro, mas ainda está no balanço. Por que deixar lá?
+n: Porque pagaram com dinheiro que não podia aparecer!
+1: É o passivo fictício. A lei presume omissão de receita.
+2: O passivo oculto é o contrário: a dívida existe, mas ficou de fora.
+x: Quem precisa provar?
+q: A Receita prova que a dívida não existe, ou a empresa prova que existe?
+r: A empresa prova! O ônus é dela.
+q: Agora, a pegadinha. O passivo oculto melhora ou piora a imagem da empresa?
+r: Melhora! Ela parece dever menos.
+A Paga em outubro,|ainda no balanço|Passivo fictício|cre
+S fc Fictício: não existe mais@1:fictício; tc Presume omissão@1:omissão; fd Oculto: ficou de fora@2:oculto
+X Quem precisa|provar?@provar
+O A prova da dívida é…|Da Receita|*Da empresa|O ônus é dela@ônus
+O Passivo oculto:<br>a imagem…|*Melhora|Piora|Parece dever menos@menos
+Z Fictício: já paga|Oculto: escondida|Empresa prova
+
+# aud-08-aula|As férias do sócio|b
+g: Professor, a empresa pagou as férias do sócio e lançou como despesa. Pode?
+n: Pode pagar, mas não pode abater do lucro! Não é necessária à atividade.
+1: O Fisco procura duas coisas: receita a menos e despesa a mais.
+2: O auditor independente costuma temer o contrário: lucro inflado.
+x: E se tiver nota fiscal?
+q: A nota é perfeita, mas o serviço não foi prestado. Vale como despesa?
+r: Não vale! Tem que provar o serviço.
+q: Agora, a pegadinha. Vendi ao sócio um pouco mais barato. Já é lucro disfarçado?
+r: Não basta! A diferença tem que ser notória.
+A Férias do sócio|como despesa|Não abate do lucro!|cre
+S fc Fisco: receita a menos@1:receita; fc e despesa a mais@1:despesa; fd Independente: lucro inflado@2:inflado
+X E se tiver|nota fiscal?@nota
+O Nota perfeita,<br>sem o serviço:|Vale|*Não vale|Prove o serviço@serviço
+O Um pouco mais barato<br>para o sócio:|*Não basta|É lucro disfarçado|Diferença notória@notória
+Z Só despesa necessária|Nota não basta|Preço: notório
+
+# aud-09-aula|O extrato sem juiz|d
+g: Professor, o fiscal quer ver o extrato bancário da empresa. Precisa de juiz?
+n: Não precisa, se cumprir a lei! O Supremo aceitou.
+1: Primeiro requisito: um processo ou um procedimento fiscal já aberto.
+2: Segundo: o exame dos dados tem que ser indispensável.
+x: E o sigilo acaba?
+q: O sigilo é quebrado ou é transferido ao Fisco?
+r: Transferido! O Fisco também tem que guardar segredo.
+q: Agora, a pegadinha. Essa regra vale igual para a polícia?
+r: Não vale! Cada órgão tem a sua regra.
+A O fiscal quer|o extrato|Sem juiz, com regra|azul
+S fd Procedimento já aberto@1:aberto; fo Exame indispensável@2:indispensável
+X E o sigilo|acaba?@acaba
+O O sigilo é…|Quebrado|*Transferido|O Fisco guarda segredo@segredo
+O Vale igual<br>para a polícia?|*Não vale|Vale|Cada um tem sua regra@regra
+Z Procedimento aberto|Exame indispensável|Sigilo continua
+
+# adp-01-aula|A prefeitura é da família|b
+g: Professor, o prefeito nomeou o primo porque a prefeitura é da família. Que modelo é esse?
+n: Patrimonialismo! Ele trata o que é público como se fosse dele.
+1: A burocracia veio combater isso, com regra, carreira e impessoalidade.
+2: O gerencialismo veio depois, com foco no resultado.
+x: Um acabou com o outro?
+q: Hoje só existe o modelo gerencial?
+r: Não! Os três ainda convivem.
+q: Agora, a pegadinha. O gerencialismo acaba com o concurso público?
+r: Não acaba! Ele muda a ênfase para os resultados.
+A “A prefeitura é|da família”|Patrimonialismo!|cre
+S fc Patrimonial: o meu@1:combater; fd Burocrático: a regra@1:regra; fo Gerencial: o resultado@2:resultado
+X Um acabou|com o outro?@outro
+O Hoje só existe<br>o gerencial?|Só ele|*Os três convivem|Um não apagou o outro@convivem
+O O gerencialismo acaba<br>com o concurso?|Acaba|*Não acaba|Muda a ênfase@ênfase
+Z Patrimonial: é meu|Burocrático: regra|Gerencial: resultado
+
+# adp-02-aula|Quem governa?|d
+g: Professor, o comitê define as metas, e a equipe faz o serviço. Quem governa?
+n: O comitê! A equipe faz a gestão.
+1: Governança tem três verbos: avaliar, direcionar e monitorar.
+2: Gestão planeja, executa e controla o dia a dia.
+x: E liderança, estratégia e controle?
+q: Esses três são funções ou mecanismos da governança?
+r: Mecanismos! As funções são os verbos.
+q: Agora, a pegadinha. Ter apoio político é governança ou governabilidade?
+r: Governabilidade! Governança é capacidade de fazer.
+A O comitê decide,|a equipe faz|Governa o comitê|azul
+S fd Avaliar@1:avaliar; fd Direcionar@1:direcionar; fd Monitorar@1:monitorar; fo Gestão: planejar e executar@2:gestão
+X Liderança,|estratégia, controle?@controle
+O Liderança, estratégia<br>e controle são…|Funções|*Mecanismos|Funções são os verbos@verbos
+O Apoio político é…|Governança|*Governabilidade|Governança: capacidade@capacidade
+Z Governança: direção|Gestão: execução|Apoio: governabilidade
+
+# adp-03-aula|A foto borrada|b
+g: Professor, o órgão publicou o gasto numa foto borrada. Foi transparente?
+n: Não foi! Transparência é informação clara, que se possa usar.
+1: Prestar contas vai além: explicar o que fez e responder por isso.
+2: Sem consequência possível, a prestação de contas fica incompleta.
+x: E a participação do povo?
+q: O controle social substitui o do Tribunal de Contas?
+r: Não substitui! Os dois se somam.
+q: Agora, a pegadinha. O órgão só publica se alguém pedir?
+r: Não! Deve publicar por iniciativa própria.
+A O gasto numa|foto borrada|Não é transparência|cre
+S fd Clara e acessível@1:contas; fo Prestar contas: explicar@1:explicar; fc E responder por isso@1:responder
+X E a participação|do povo?@povo
+O Controle social substitui<br>o Tribunal de Contas?|*Não substitui|Substitui|Os dois se somam@somam
+O Só publica se pedirem?|Só se pedirem|*Por iniciativa|É dever do órgão@iniciativa
+Z Clara e utilizável|Explicar e responder|Publicar sem pedido
+
+# adp-04-aula|A certidão que ele já tem|d
+g: Professor, o órgão pediu uma certidão que o próprio governo já guarda. Eu levo?
+n: Não precisa! O governo deve consultar o que já tem.
+1: Digitalizar não é pôr o formulário na tela. Primeiro, simplifique.
+2: E quem não tem internet continua com direito ao atendimento.
+x: Os órgãos podem trocar meus dados?
+q: Trocar dados entre órgãos respeita a lei de proteção de dados?
+r: Tem que respeitar! Só para a finalidade do serviço.
+q: Agora, a pegadinha. O serviço ficou digital. Pode fechar todo o atendimento presencial?
+r: Não pode! Tem que haver outro caminho.
+A Pedem o que|o governo já tem|Não precisa levar!|ok
+S fd Primeiro, simplifique@1:simplifique; fo Sem internet: também atende@2:internet
+X Podem trocar|meus dados?@dados
+O Trocar dados entre<br>órgãos:|Sem limite|*Com a LGPD|Só para a finalidade@finalidade
+O Fechar todo<br>o presencial?|Pode|*Não pode|Tem que haver outro meio@caminho
+Z Já tem: não peça|Simplifique antes|Sempre outro canal
+
+# adp-05-aula|O aplicativo esquecido|b
+g: Professor, criaram um aplicativo lindo que ninguém usa. É inovação?
+n: Não é! Inovar é pôr em prática algo que gera valor.
+1: Comece pelas pessoas: qual é o problema delas?
+2: Depois, teste pequeno, corrija e só então espalhe.
+x: E se eu só automatizar?
+q: O processo é ruim, e eu automatizei. Ele ficou bom?
+r: Não ficou! Ficou ruim mais depressa.
+q: Agora, a pegadinha. Fizemos trinta reuniões. Isso prova valor?
+r: Não prova! Isso é esforço, e não resultado.
+A Aplicativo lindo|que ninguém usa|Não é inovação|cre
+S fd 1º: o problema das pessoas@1:problema; fo 2º: teste pequeno@2:teste; to Corrija e espalhe@2:espalhe
+X E se eu só|automatizar?@automatizar
+O Automatizei um<br>processo ruim:|Ficou bom|*Ruim mais rápido|Melhore antes@depressa
+O 30 reuniões provam valor?|*Não provam|Provam|É esforço@esforço
+Z Sem uso, não inova|Pessoas antes da tela|Meça o resultado
+
+# adp-06-aula|Mil alunos, nenhum emprego|d
+g: Professor, o programa formou mil alunos, mas nenhum conseguiu emprego. Deu certo?
+n: Entregou o produto, mas não o resultado!
+1: Produto é o que sai: alunos formados. Resultado é o que muda: emprego.
+2: O ciclo tem cinco fases: agenda, formulação, implementação, monitoramento e avaliação.
+x: Monitorar é avaliar?
+q: Acompanhar toda semana, durante a execução, é monitorar ou avaliar?
+r: Monitorar! Avaliar é julgar se valeu a pena.
+q: Agora, a pegadinha. Melhorou depois do programa. Isso prova que foi ele?
+r: Não prova! Pode haver outra causa.
+A Mil formados,|nenhum emprego|Faltou resultado!|cre
+S fd Produto: alunos formados@1:produto; fo Resultado: emprego@1:resultado; ta Cinco fases, em ciclo@2:cinco
+X Monitorar|é avaliar?@avaliar
+O Acompanhar durante<br>a execução:|*Monitorar|Avaliar|Avaliar: julgar@julgar
+O Melhorou depois.<br>Foi o programa?|*Não prova|Foi, com certeza|Pode haver outra causa@causa
+Z Produto: o que sai|Resultado: o que muda|Depois não é por causa
+
+# gest-09-aula|O relógio e o clima|b
+g: Professor, uma fábrica cronometra os gestos, e a outra cuida do clima. De quem são essas ideias?
+n: O relógio é de Taylor! O clima é de Mayo.
+1: Taylor olhou a tarefa. Fayol olhou a estrutura da empresa.
+2: Mayo descobriu que o grupo e a atenção mudam a produção.
+x: E quando tudo depende?
+q: Não há um jeito único: depende do ambiente. É a teoria contingencial ou a clássica?
+r: Contingencial! A palavra-chave é depende.
+q: Agora, a pegadinha. A burocracia de Weber olha as pessoas ou a estrutura?
+r: A estrutura! Com regras e cargos.
+A Relógio|ou bom clima?|Taylor e Mayo|azul
+S fd Taylor: a tarefa@1:tarefa; fc Fayol: a estrutura@1:estrutura; fo Mayo: as pessoas@2:mayo
+X E quando|tudo depende?@depende
+O “Depende do ambiente”:|*Contingencial|Clássica|Não há um só jeito@depende
+O Weber olha…|As pessoas|*A estrutura|Regras e cargos@cargos
+Z Taylor: tarefa|Fayol e Weber: estrutura|Mayo: pessoas
+
+# gest-10-aula|Três prazos, três planos|d
+g: Professor, a diretoria pensa em cinco anos, o gerente, no ano, e o chefe, na semana. É o mesmo plano?
+n: Não é! São três níveis.
+1: Estratégico: a organização toda, no longo prazo.
+2: Tático: uma área. Operacional: a tarefa do dia.
+x: E ameaça ou fraqueza?
+q: Chegou um concorrente novo. É ameaça ou fraqueza?
+r: Ameaça! Vem de fora, e você não controla.
+q: Agora, a pegadinha. Equipe sem treino é ameaça ou fraqueza?
+r: Fraqueza! É de dentro.
+A 5 anos, 1 ano|ou 1 semana?|Três níveis|azul
+S fd Estratégico: tudo@1:estratégico; fa Tático: uma área@2:tático; fo Operacional: a tarefa@2:operacional
+X E ameaça|ou fraqueza?@fraqueza
+O Concorrente novo:|*Ameaça|Fraqueza|Vem de fora@fora
+O Equipe sem treino:|Ameaça|*Fraqueza|É de dentro@dentro
+Z Tudo: estratégico|Área: tático|Fora: ameaça
+
+# gest-11-aula|Nota dez para todos|b
+g: Professor, o chefe deu nota dez para todos, para não ter briga. Tem problema?
+n: Tem! É o erro de leniência. Ninguém sabe onde melhorar.
+1: Efeito halo: uma qualidade contamina toda a nota.
+2: Tendência central: nota média para todo mundo.
+x: E o que é competência?
+q: Fez o curso, mas não usa no trabalho. É competência?
+r: Ainda não! Ela aparece na prática.
+q: Agora, a pegadinha. Ele é simpático, então leva nota alta em tudo. É halo ou leniência?
+r: Halo! Um traço puxou o resto.
+A Nota 10 para todos|para evitar briga|Leniência!|cre
+S fc Halo: um traço contamina@1:halo; fd Central: todos na média@2:média
+X E o que é|competência?@competência
+O Fez o curso, mas<br>não usa:|É competência|*Ainda não|Aparece na prática@prática
+O Simpático: nota alta<br>em tudo:|*Halo|Leniência|Um traço puxou o resto@traço
+Z Todos 10: leniência|Um traço: halo|Todos 5: central
+
+# gest-12-aula|Raro, mas enorme|d
+g: Professor, a chance de o sistema cair é baixa, mas o estrago é enorme. Vale agir?
+n: Vale! O risco junta a chance e o impacto.
+1: Separe as partes: fio velho é a causa. Incêndio é o evento.
+2: Perder os arquivos é a consequência.
+x: E fazer seguro?
+q: O seguro elimina o risco ou divide o custo?
+r: Divide o custo! O risco continua.
+q: Agora, a pegadinha. O controle custa mais que o prejuízo. Compensa?
+r: Em regra, não compensa! Pense no custo e no benefício.
+A Chance baixa,|estrago enorme|Vale agir!|cre
+S fd Causa: fio velho@1:causa; fc Evento: incêndio@1:incêndio; fa Consequência: perda@2:consequência
+X E fazer|seguro?@seguro
+O O seguro…|Elimina o risco|*Divide o custo|O risco continua@continua
+O Controle mais caro<br>que o prejuízo:|*Em regra, não|Compensa|Custo e benefício@benefício
+Z Risco: chance × impacto|Causa, evento, efeito|Seguro divide
+
+# fin-01-aula|A praça, a ajuda e o freio|b
+g: Professor, o governo faz uma praça, ajuda famílias pobres e segura os preços. É tudo a mesma função?
+n: Não é! São três funções.
+1: Praça: alocativa. Oferece o que o mercado não oferece bem.
+2: Ajuda às famílias: distributiva. Segurar os preços: estabilizadora.
+x: E o bem público?
+q: Uma pessoa aproveita a luz da rua. Sobra menos para a outra?
+r: Não sobra menos! Por isso é bem público.
+q: Agora, a pegadinha. Tudo o que o Estado oferece é bem público?
+r: Não é! Uma vaga na escola, por exemplo, pode acabar.
+A Praça, ajuda|e preços|Três funções|azul
+S fd Praça: alocativa@1:alocativa; fo Ajuda: distributiva@2:distributiva; fc Preços: estabilizadora@2:estabilizadora
+X E o bem|público?@público
+O A luz da rua para um<br>tira do outro?|Tira|*Não tira|Por isso é bem público@público
+O Tudo do Estado<br>é bem público?|*Nem tudo|Tudo|Vaga na escola acaba@vaga
+Z Alocativa: oferece|Distributiva: reparte|Estabilizadora: equilibra
+
+# fin-02-aula|O governo ficou mais rico?|d
+g: Professor, o governo pegou um empréstimo e recebeu uma caução. Ficou mais rico?
+n: Não ficou! Tudo isso ele vai devolver.
+1: Ingresso é qualquer dinheiro que entra.
+2: Receita, no sentido próprio, é o que fica e aumenta o patrimônio.
+x: E a caução entra no orçamento?
+q: A caução é receita orçamentária ou extraorçamentária?
+r: Extraorçamentária! Só está guardada.
+q: Agora, a pegadinha. O imposto sobre consumo pesa mais, em proporção, no rico ou no pobre?
+r: No pobre! Ele gasta quase toda a renda.
+A Empréstimo|e caução|Não ficou mais rico|cre
+S fd Ingresso: tudo que entra@1:ingresso; fo Receita: o que fica@2:fica
+X A caução entra|no orçamento?@orçamento
+O A caução é…|Orçamentária|*Extraorçamentária|Só está guardada@guardada
+O O imposto de consumo<br>pesa mais…|No rico|*No pobre|Gasta quase toda a renda@renda
+Z Entrou: ingresso|Ficou: receita|Consumo: regressivo
+
+# econ-01-aula|A gasolina subiu|b
+g: Professor, a gasolina subiu dez por cento, e só caiu dois por cento a venda. O posto fatura mais?
+n: Fatura! A procura reagiu pouco. Ela é inelástica.
+1: Preço sobe, a procura cai. Preço sobe, a oferta cresce.
+2: Onde as duas se encontram, há equilíbrio.
+x: E quando há substituto?
+q: Com muitos substitutos, a procura fica mais ou menos elástica?
+r: Mais! É fácil trocar.
+q: Agora, a pegadinha. O preço caiu, e comprei mais. A curva mudou de lugar?
+r: Não mudou! Você andou na mesma curva.
+A Preço: +10%|Venda: −2%|Fatura mais!|ok
+S fc Preço sobe: procura cai@1:procura; fo Preço sobe: oferta cresce@1:oferta; fd Equilíbrio: se encontram@2:equilíbrio
+X E quando há|substituto?@substituto
+O Muitos substitutos:|*Mais elástica|Menos elástica|É fácil trocar@trocar
+O O preço caiu,<br>comprei mais:|A curva mudou|*Andei na curva|Mudou só a quantidade@andou
+Z Reage pouco: inelástica|Substituto: elástica|Preço: anda na curva
+
+# econ-02-aula|O sexto pedaço de pizza|d
+g: Professor, o primeiro pedaço de pizza é ótimo. O sexto, nem tanto. Isso tem nome?
+n: Tem! Utilidade marginal decrescente.
+1: A reta do orçamento mostra o que cabe no bolso.
+2: A curva de indiferença mostra escolhas que agradam igual.
+3: A melhor escolha é onde as duas se encostam.
+x: E se tudo dobrar?
+q: Dobraram a renda e os preços. A escolha muda?
+r: Não muda! O poder de compra é o mesmo.
+q: Agora, a pegadinha. Todo bem inferior é de Giffen?
+r: Não é! Todo Giffen é inferior, mas o contrário não vale.
+A 1º pedaço: ótimo|6º: nem tanto|Agrada cada vez menos|azul
+S fd Reta: o que cabe no bolso@1:bolso; fo Curva: agradam igual@2:igual; fc Melhor: onde se encostam@3:encostam
+X E se tudo|dobrar?@dobrar
+O Renda e preços<br>dobraram:|*Não muda|A escolha muda|Mesmo poder de compra@poder
+O Todo inferior é Giffen?|Todo|*Nem todo|Todo Giffen é inferior@contrário
+Z Cada um a mais: menos|Reta encosta na curva|Giffen é inferior
+
+# econ-03-aula|Cozinheiro demais|b
+g: Professor, o segundo cozinheiro ajudou muito, mas o quinto atrapalhou. Por quê?
+n: Porque a cozinha não cresceu! São os rendimentos decrescentes.
+1: No curto prazo, alguma coisa é fixa, como a cozinha.
+2: No longo prazo, tudo pode mudar, até o tamanho dela.
+x: E dobrar tudo?
+q: Dobrei tudo e a produção mais que dobrou. É ganho de escala?
+r: É! Escala é no longo prazo, com tudo mudando.
+q: Agora, a pegadinha. Lucro econômico zero é prejuízo?
+r: Não é! O dono ganha o mesmo que ganharia em outro lugar.
+A O 5º cozinheiro|atrapalhou|A cozinha é fixa|cre
+S fd Curto prazo: algo é fixo@1:fixa; fo Longo prazo: tudo muda@2:tudo
+X E dobrar|tudo?@tudo
+O Dobrei tudo, e rendeu<br>mais que o dobro:|*Ganho de escala|Rendimento marginal|É no longo prazo@longo
+O Lucro econômico zero<br>é prejuízo?|*Não é|É|Paga o que ganharia fora@lugar
+Z Curto: algo fixo|Longo: escala|Zero não é prejuízo
+
+# econ-04-aula|Quem manda no preço?|d
+g: Professor, a feira tem vinte barracas de tomate, e a cidade, uma só empresa de água. Quem manda no preço?
+n: Na feira, ninguém! Na água, a empresa.
+1: Feira parece concorrência perfeita: cada um aceita o preço.
+2: Uma só empresa é monopólio: ela escolhe o preço.
+3: Nos dois, produz até a receita marginal igualar o custo marginal.
+x: Então o monopólio cobra o que quiser?
+q: O monopolista pode cobrar qualquer preço e vender igual?
+r: Não pode! Se cobra demais, vende menos.
+q: Agora, a pegadinha. O cartel costuma durar para sempre?
+r: Não! Cada um ganha se furar o acordo.
+A 20 barracas|ou 1 empresa?|Quem manda no preço?|azul
+S fo Feira: aceita o preço@1:aceita; fc Monopólio: escolhe@2:escolhe; fd Receita mg = custo mg@3:marginal
+X Cobra o que|quiser?@quiser
+O Monopolista cobra<br>qualquer preço?|Cobra|*A demanda limita|Caro demais: vende menos@menos
+O O cartel é…|Estável|*Instável|Cada um quer furar@furar
+Z Muitos: aceitam|Um só: escolhe|Cartel é frágil
+
+# econ-05-aula|O rio sujo não está no preço|b
+g: Professor, a fábrica suja o rio, e o pescador perde a renda. O preço mostra isso?
+n: Não mostra! É uma externalidade negativa.
+1: O custo cai em quem não participou. Aí se produz demais.
+2: Na vacina é o contrário: ela protege os outros. O mercado produz de menos.
+x: E a informação escondida?
+q: Só quem é doente procurou o plano. É seleção adversa ou risco moral?
+r: Seleção adversa! Acontece antes do contrato.
+q: Agora, a pegadinha. Eficiente quer dizer justo?
+r: Não quer! Pode ser eficiente e muito desigual.
+A A fábrica suja,|o pescador paga|Falha de mercado|cre
+S fc Negativa: produz demais@1:demais; fo Positiva: produz de menos@2:vacina; to Exemplo: vacina@2:menos
+X E a informação|escondida?@escondida
+O Só o doente procura<br>o plano:|*Seleção adversa|Risco moral|Antes do contrato@antes
+O Eficiente é justo?|Sempre|*Nem sempre|Pode ser desigual@desigual
+Z Negativa: demais|Antes: seleção adversa|Depois: risco moral
+
+# econ-06-aula|Nove em cada dez já pagaram|d
+g: Professor, a carta diz: nove em cada dez vizinhos já pagaram. Isso obriga alguém?
+n: Não obriga! É um empurrãozinho. Em inglês, nudge.
+1: Muda o jeito de mostrar a escolha, sem proibir nada.
+2: O cérebro tem um modo rápido, automático, e um modo lento, atento.
+x: E a multa?
+q: A multa também é um empurrãozinho desses?
+r: Não é! Ela muda o bolso.
+q: Agora, a pegadinha. Esconder o botão de cancelar é um bom empurrão?
+r: Não é! Isso atrapalha a pessoa.
+A “9 em cada 10|já pagaram”|É um nudge|azul
+S fo Não proíbe nada@1:proibir; fd Sistema 1: rápido@2:rápido; fa Sistema 2: lento@2:lento
+X E a|multa?@multa
+O Multa é nudge?|*Não é|É|Ela mexe no bolso@bolso
+O Esconder o botão<br>de cancelar:|Bom nudge|*É sludge|Atrapalha a pessoa@atrapalha
+Z Nudge: sem proibir|Rápido e lento|Multa não é nudge
+
+# econ-07-aula|A farinha já está no pão|b
+g: Professor, o moinho vendeu farinha por cem, e a padaria, pão por cento e oitenta. O PIB é duzentos e oitenta?
+n: Não! É cento e oitenta. A farinha já está no pão.
+1: Conte só o valor adicionado: cem do moinho, mais oitenta da padaria.
+2: Ou conte só o produto final. Dá o mesmo número.
+x: E a ajuda do governo às famílias?
+q: O benefício pago a uma família entra como gasto do governo no PIB?
+r: Não entra! É só transferência.
+q: Agora, a pegadinha. Comprei ações na bolsa. Isso é investimento no PIB?
+r: Não é! Só mudou o dono do papel.
+A Farinha: 100|Pão: 180|PIB: 180|ok
+S fd Moinho: 100@1:cem; fd Padaria: + 80@1:oitenta; fo Produto final: 180@2:final
+X E a ajuda|às famílias?@famílias
+O O benefício entra<br>no PIB como gasto?|*Não entra|Entra|É transferência@transferência
+O Comprar ações é<br>investimento no PIB?|É|*Não é|Só mudou o dono@dono
+Z Só o valor adicionado|Transferência: fora|Ação: fora
+
+# econ-08-aula|O dólar foi a seis|d
+g: Professor, o dólar foi de cinco para seis reais. O real ganhou ou perdeu valor?
+n: Perdeu! Agora você precisa de mais reais por dólar.
+1: Quem exporta gosta: recebe mais reais.
+2: Quem importa ou viaja paga mais caro.
+x: E a empresa estrangeira que abre fábrica aqui?
+q: Esse investimento é uma dívida do Brasil?
+r: Não é dívida! Mas gera remessa de lucros.
+q: Agora, a pegadinha. A taxa de câmbio subiu. O real valorizou?
+r: Não! Desvalorizou. Subiu o preço do dólar.
+A Dólar: R$ 5|para R$ 6|O real perdeu valor|cre
+S fo Exportador: ganha@1:exporta; fc Importador: paga mais@2:importa; tc Viagem: mais cara@2:caro
+X E a fábrica|estrangeira aqui?@fábrica
+O Investimento direto<br>é dívida?|*Não é|É|Mas remete lucros@lucros
+O A taxa subiu.<br>O real…|Valorizou|*Desvalorizou|Dólar mais caro@dólar
+Z Taxa sobe: real cai|Exportador gosta|Importador sofre
+
+# econ-09-aula|Da Selic ao pão|b
+g: Professor, o Banco Central subiu os juros. Como isso chega ao preço do pão?
+n: O crédito fica caro! As pessoas compram menos, e os preços sobem menos.
+1: O juro alto também atrai dólar, e o importado fica mais barato.
+2: E as empresas passam a esperar inflação menor.
+x: Dinheiro serve para quê?
+q: Guardar para usar depois é meio de troca ou reserva de valor?
+r: Reserva de valor! A inflação estraga essa função.
+q: Agora, a pegadinha. O dinheiro na conta corrente é base monetária?
+r: Não é! Ele entra nos meios de pagamento.
+A Juro maior|e o preço do pão|Crédito caro, freio|azul
+S fd Crédito mais caro@1:juro; fo Dólar mais barato@1:dólar; fa Expectativa menor@2:inflação
+X Dinheiro serve|para quê?@quê
+O Guardar para depois:|Meio de troca|*Reserva de valor|A inflação estraga@inflação
+O Conta corrente é<br>base monetária?|É|*Não é|É meio de pagamento@pagamento
+Z Juro sobe, compra cai|Dólar tende a cair|Conta: M1, não base
+
+# econ-10-aula|Cem que viram mais|d
+g: Professor, o governo gastou cem em obras, e a economia cresceu mais de cem. Como?
+n: Pelo multiplicador! O dinheiro passa de mão em mão.
+1: O operário recebe e gasta no mercado. O dono do mercado gasta em outro lugar.
+2: Gastar mais ou cobrar menos imposto: política expansionista.
+x: E o contrário?
+q: Na crise, o governo cortou gastos. Ele suavizou ou piorou a queda?
+r: Piorou! É política pró-cíclica.
+q: Agora, a pegadinha. Quem poupa mais aumenta ou diminui o multiplicador?
+r: Diminui! O dinheiro para de girar.
+A Gastou 100,|cresceu mais de 100|Multiplicador!|ok
+S fo O operário gasta@1:operário; fo O mercado gasta também@1:dono; fd Expansionista: gastar mais@2:imposto; td ou tributar menos@2:expansionista
+X E o|contrário?@contrário
+O Cortar gasto na crise:|Suaviza|*Piora a queda|É pró-cíclica@pró-cíclica
+O Poupar mais:<br>o multiplicador…|Aumenta|*Diminui|O dinheiro não gira@girar
+Z Um gasta, outro recebe|Crise: contracíclica|Poupança freia
+
+# econ-11-aula|O que o Real fez diferente|b
+g: Professor, em mil novecentos e oitenta e seis congelaram os preços e não deu certo. Por que o Real deu?
+n: Porque o congelamento parou o relógio, mas não tirou a causa!
+1: A inflação era inercial: hoje se aumentava pelo que subiu ontem.
+2: O Real usou antes a unidade real de valor, a URV, para alinhar os preços.
+3: Só depois trocou a moeda.
+x: A URV era dinheiro?
+q: Dava para pagar o pão com uma nota de URV?
+r: Não dava! Ela era só uma medida.
+q: Agora, a pegadinha. O Plano Real congelou os preços?
+r: Não congelou! Essa é a diferença.
+A 1986: congelou|1994: não congelou|O Real venceu|ok
+S fc Inércia: copia ontem@1:ontem; fd URV: alinhou os preços@2:alinhar; fo Depois, a nova moeda@3:moeda
+X A URV era|dinheiro?@dinheiro
+O Pagar o pão com URV?|*Não dava|Dava|Só uma medida@medida
+O O Real congelou preços?|*Não congelou|Congelou|É a diferença@diferença
+Z Congelar não cura|URV: medida|Real: sem congelar
+
+# econ-12-aula|Sobrou, e a dívida cresceu|d
+g: Professor, o governo gastou menos do que arrecadou, e a dívida cresceu. Como?
+n: Por causa dos juros!
+1: O resultado primário não conta os juros. O nominal conta.
+2: Sobraram vinte, mas os juros foram cinquenta. Faltaram trinta, e a dívida cresceu.
+x: E vender uma estatal?
+q: Vender a estatal melhora o resultado primário de todo ano?
+r: Não melhora! Entra só uma vez.
+q: Agora, a pegadinha. Pegar dinheiro emprestado é receita primária?
+r: Não é! É dívida.
+A Gastou menos,|e a dívida cresceu|Foram os juros!|cre
+S fo Primário: sem juros@1:primário; fc Nominal: com juros@1:nominal; fd 20 − 50 = −30@2:trinta
+X E vender|uma estatal?@estatal
+O Vender estatal melhora<br>o primário todo ano?|Melhora|*Não melhora|Entra só uma vez@vez
+O Empréstimo é<br>receita primária?|*Não é|É|É dívida@dívida
+Z Primário: sem juros|Nominal: com juros|Empréstimo é dívida

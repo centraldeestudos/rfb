@@ -1,0 +1,564 @@
+# ing-01-aula|Eventually não é eventualmente|b
+g: Professor, o texto diz: eventually, the importer paid. Ele pagou de vez em quando?
+n: Não! Eventually é por fim. Ele demorou, mas pagou.
+1: Essa palavra é um falso amigo: parece português, mas engana.
+2: Olhe as palavras vizinhas: quem faz, o que faz e o resultado.
+x: E actually?
+q: Actually é atualmente ou na verdade?
+r: Na verdade! Atualmente é currently.
+q: Agora, a pegadinha. No texto da aduana, duty é dever ou imposto?
+r: Imposto! O sentido vem da frase.
+A Eventually,|the importer paid|Por fim, pagou!|ok
+S fc Falso amigo: engana@1:falso; fd Quem faz?@2:quem; fd O que faz?@2:faz; fo Qual o resultado?@2:resultado
+X E|actually?@actually
+O Actually é…|atualmente|*na verdade|Atualmente: currently@currently
+O Na aduana, duty é…|dever|*imposto|O sentido vem da frase@frase
+Z Eventually: por fim|Actually: na verdade|Olhe a frase
+
+# ing-02-aula|May ou must?|d
+g: Professor, uma frase diz may, e a outra diz must. Muda muito?
+n: Muda tudo! May é talvez. Must é obrigação.
+1: O verbo principal diz a ação. O auxiliar diz com que força.
+2: Should é conselho. Can é poder ou conseguir.
+x: E a forma negativa?
+q: Mustn't quer dizer proibido ou não precisa?
+r: Proibido! Não precisa é don't have to.
+q: Agora, a pegadinha. Whose fala de posse ou de lugar?
+r: De posse! Lugar é where.
+A The refund may…|The refund must…|Talvez ou obrigação|azul
+S fd May: é possível@1:força; fc Must: é obrigatório@1:força; fo Should: conselho@2:should; fa Can: poder@2:can
+X E a forma|negativa?@negativa
+O Mustn’t:|*É proibido|Não precisa|Não precisa: don’t have to@have
+O Whose indica…|*Posse|Lugar|Lugar: where@where
+Z May: talvez|Must: obrigação|Mustn’t: proibido
+
+# ing-03-aula|Do que o texto fala?|b
+g: Professor, o texto fala de um cachorro, de máquinas e de onze apreensões. Qual é o assunto?
+n: O trabalho do cachorro! O resto só apoia.
+1: Tema é o assunto. Ideia principal é o que o autor diz sobre ele.
+2: Apague uma frase. Se o recado continua, ela era detalhe.
+x: E a alternativa que está no texto?
+q: A alternativa é verdadeira, mas fala só de um número. É a ideia principal?
+r: Não é! É um detalhe.
+q: Agora, a pegadinha. A alternativa diz always, mas o texto diz sometimes. Está certa?
+r: Está errada! Ela exagera o texto.
+A Cachorro, máquinas|e 11 apreensões|Qual é o assunto?|azul
+S fd Tema: o assunto@1:tema; fo Ideia principal: o recado@1:principal; fc Teste: apague a frase@2:apague; tc O recado continua? Detalhe@2:detalhe
+X E a que está|no texto?@texto
+O Verdadeira, mas<br>é só um número:|Ideia principal|*Detalhe|Pequena demais@detalhe
+O O texto diz “sometimes”,<br>a opção, “always”:|Certa|*Errada|Ela exagera@exagera
+Z Ache o recado|Detalhe não é ideia|Always exagera
+
+# ing-04-aula|Oito caixas abertas|d
+g: Professor, só duas das dez caixas estavam lacradas. O texto diz que abriram oito?
+n: Ele não diz, mas garante! Isso é inferência.
+1: Explícito é o que está escrito. Implícito é o que o texto garante.
+2: Quem abriu as caixas? O texto não fala. Aí, seria adivinhar.
+x: Como não cair na armadilha?
+q: A alternativa é verdade no mundo, mas não está no texto. Marco?
+r: Não marque! Precisa de prova no texto.
+q: Agora, a pegadinha. Hardly tem sentido positivo ou negativo?
+r: Negativo! Quer dizer quase não.
+A Só 2 das 10 caixas|lacradas|8 foram abertas|ok
+S fd Explícito: está escrito@1:escrito; fo Implícito: o texto garante@1:garante; fc Sem prova: adivinhar@2:adivinhar
+X Como não cair|na armadilha?@armadilha
+O Verdade no mundo,<br>fora do texto:|Marco|*Não marco|Precisa de prova@prova
+O Hardly:|Positivo|*Negativo|Quase não@quase
+Z Inferir: com prova|Sem prova: adivinhar|Hardly: quase não
+
+# ing-05-aula|A placa da frase|b
+g: Professor, posso trocar however por therefore?
+n: Não pode! Um opõe, e o outro conclui.
+1: Conectivo é uma placa. However avisa: vem o contrário.
+2: Therefore avisa: vem a conclusão. Moreover soma mais uma ideia.
+x: E as palavras it, they e this?
+q: Para saber a quem they se refere, olho para trás ou para o fim do texto?
+r: Para trás! Troque e releia a frase.
+q: Agora, a pegadinha. Dois textos tratam de lados diferentes do tema. É contradição?
+r: Não é! Um pode completar o outro.
+A However|ou therefore?|Não troque!|cre
+S fc However: contrário@1:contrário; fo Therefore: conclusão@2:conclusão; fd Moreover: soma@2:soma
+X E as palavras|it, they, this?@this
+O They se refere…|*Ao que veio antes|Ao fim do texto|Troque e releia@releia
+O Lados diferentes<br>do tema:|Contradição|*Complemento|Um completa o outro@completar
+Z However: opõe|Therefore: conclui|Volte e troque
+
+# est-10-aula|O alerta tocou, e é fraude?|d
+g: Professor, o sistema acerta noventa por cento das fraudes. Tocou o alerta. A chance de fraude é noventa por cento?
+n: Não é! Depende de quantas fraudes existem.
+1: Pense em cem declarações, com dez fraudes. O alerta pega nove.
+2: Nas noventa corretas, ele erra em vinte por cento: dezoito alarmes falsos.
+3: São vinte e sete alertas, e só nove são fraude. Um terço!
+x: Qual é o segredo?
+q: Conto só os casos com alerta ou todos os cem?
+r: Só os com alerta! O mundo encolheu.
+q: Agora, a pegadinha. Pelo menos um: calculo cada caso ou uso um menos nenhum?
+r: Um menos nenhum! É mais rápido.
+A Acerta 90%|e o alerta tocou|Não é 90%!|cre
+S fo 10 fraudes: 9 alertas@1:nove; fc 90 corretas: 18 falsos@2:dezoito; fd 9 em 27 = 1/3@3:terço
+X Qual é|o segredo?@segredo
+O O alerta tocou.<br>Conto…|*Só os com alerta|Todos os 100|O mundo encolheu@encolheu
+O Pelo menos um:|Cada caso|*1 − nenhum|É mais rápido@rápido
+Z Conte em 100 casos|Alerta: mundo menor|Pelo menos um: 1 − nenhum
+
+# est-11-aula|Esperei, e nada|b
+g: Professor, chegam dois caminhões por hora. Esperei meia hora, e nada. Agora a chance aumentou?
+n: Não aumentou! A exponencial não tem memória.
+1: Poisson conta quantas vezes algo acontece num intervalo.
+2: Exponencial mede quanto tempo você espera até o próximo.
+x: E a conta?
+q: São dois por hora. Em meia hora, a média é um ou dois?
+r: Um! Ajuste a taxa ao tempo pedido.
+q: Agora, a pegadinha. Na exponencial, a média é maior ou menor que a mediana?
+r: Maior! Ela não é simétrica.
+A 2 por hora.|Meia hora e nada|A chance é a mesma|azul
+S fd Poisson: quantas vezes@1:quantas; fo Exponencial: quanto tempo@2:tempo; to Não tem memória@2:próximo
+X E a|conta?@conta
+O 2 por hora.<br>Média em 30 minutos:|*1|2|Ajuste a taxa ao tempo@taxa
+O Exponencial: a média é…|*Maior que a mediana|Menor que a mediana|Não é simétrica@simétrica
+Z Poisson: contar|Exponencial: esperar|Confira a unidade
+
+# est-12-aula|O que é o valor-p?|d
+g: Professor, deu valor p de três por cento. A hipótese tem três por cento de chance de ser verdadeira?
+n: Não! Esse é o erro mais comum.
+1: O valor p supõe que a hipótese nula é verdadeira.
+2: Ele diz a chance de sair um resultado tão extremo quanto este, ou mais.
+3: Valor pequeno: os dados não combinam com a hipótese. Rejeite.
+x: E se eu não rejeitar?
+q: Não rejeitei. Provei que a hipótese é verdadeira?
+r: Não provou! Só faltou evidência.
+q: Agora, a pegadinha. Rejeitei a um por cento. Rejeito também a cinco?
+r: Também! O contrário é que não vale sempre.
+A Valor-p de 3%:|chance da hipótese?|Não é isso!|cre
+S fd Supõe H0 verdadeira@1:supõe; fc Chance de algo tão extremo@2:extremo; fo Pequeno: rejeite H0@3:rejeite
+X E se eu|não rejeitar?@rejeitar
+O Não rejeitei H0.<br>Provei que é verdade?|*Não provei|Provei|Só faltou evidência@evidência
+O Rejeito a 1%.<br>E a 5%?|*Também rejeito|Não rejeito|O contrário não vale@contrário
+Z Supõe H0 verdadeira|Pequeno: rejeite|Não rejeitar não prova
+
+# est-13-aula|Quanto ou se?|b
+g: Professor, quero prever quanto a empresa paga e se ela atrasa. Uso o mesmo modelo?
+n: Não usa! Quanto é número. Se atrasa é sim ou não.
+1: Para o número, regressão linear, com várias informações.
+2: Para o sim ou não, regressão logística. Ela dá a chance.
+x: E a chance de três para um?
+q: Três para um é probabilidade de setenta e cinco ou de trinta e três por cento?
+r: Setenta e cinco! São três em quatro.
+q: Agora, a pegadinha. Só um por cento é fraude. Acertar noventa e nove por cento é bom?
+r: Pode enganar! Dizer que ninguém frauda já acerta isso.
+A Quanto paga?|E se atrasa?|Dois modelos|azul
+S fd Quanto: linear@1:linear; td Prevê um número@1:informações; fc Se: logística@2:logística; tc Prevê a chance@2:chance
+X E a chance de|três para um?@três
+O 3 para 1 é…|*75%|33%|3 em 4@quatro
+O 1% é fraude.<br>Acertar 99% é bom?|Sempre|*Pode enganar|“Ninguém frauda”: 99%@ninguém
+Z Número: linear|Sim ou não: logística|Acurácia engana
+
+# ltri-01-aula|Empréstimo é renda?|d
+g: Professor, Marta pegou vinte mil de empréstimo e ganhou cinco mil de honorários. Paga imposto de tudo?
+n: Não! Só dos honorários. O empréstimo ela vai devolver.
+1: Renda é o que aumenta o patrimônio.
+2: Entrou dinheiro, mas nasceu uma dívida igual? Não houve aumento.
+x: E a indenização?
+q: A indenização só repôs o carro batido. É renda?
+r: Não é! Só voltou o que se perdeu.
+q: Agora, a pegadinha. Dinheiro de atividade ilícita paga imposto de renda?
+r: Paga! O tributo não olha a origem.
+A Empréstimo: 20 mil|Honorários: 5 mil|Só os honorários!|ok
+S fo Renda: aumenta o patrimônio@1:aumenta; fc Empréstimo: nasce dívida@2:dívida; tc Não houve aumento@2:houve
+X E a|indenização?@indenização
+O Só repôs o carro:<br>é renda?|É|*Não é|Voltou o que se perdeu@voltou
+O Renda de atividade<br>ilícita:|*Paga imposto|Não paga|Não olha a origem@origem
+Z Aumentou: é renda|Dívida igual: não é|Origem não importa
+
+# ltri-02-aula|Três jeitos de pagar|b
+g: Professor, Paulo tem salário, aluguel e vendeu um terreno com lucro. Paga tudo do mesmo jeito?
+n: Não! São três caminhos.
+1: Do salário, a empresa desconta na fonte.
+2: O aluguel pago por pessoa física vai no carnê-leão, todo mês.
+3: O lucro do terreno é ganho de capital, separado e definitivo.
+x: E o décimo terceiro?
+q: O imposto do décimo terceiro entra no ajuste anual?
+r: Não entra! A tributação é só na fonte.
+q: Agora, a pegadinha. O aluguel foi pago por uma empresa. É carnê-leão?
+r: Não é! A empresa retém na fonte.
+A Salário, aluguel|e terreno vendido|Três caminhos|azul
+S fd Salário: na fonte@1:fonte; fo Aluguel: carnê-leão@2:carnê-leão; fc Terreno: ganho de capital@3:ganho
+X E o décimo|terceiro?@terceiro
+O O 13º entra no<br>ajuste anual?|*Não entra|Entra|Só na fonte@fonte
+O Aluguel pago<br>por empresa:|Carnê-leão|*Retido na fonte|A empresa retém@retém
+Z Pessoa física: carnê-leão|Empresa: na fonte|Lucro na venda: separado
+
+# ltri-03-aula|Real ou presumido?|d
+g: Professor, a clínica quase não tem despesa, e a indústria ganha bem pouco. O mesmo regime serve?
+n: Pode não servir! O imposto é sobre o lucro, e há três jeitos de achar.
+1: Real: parte da contabilidade e faz ajustes. Tende a ser melhor para margem pequena.
+2: Presumido: aplica um percentual sobre a receita, sem olhar despesa.
+3: Arbitrado: quando a escrita falta ou não merece fé.
+x: E o ganho de capital?
+q: No presumido, o ganho de capital entra inteiro ou com percentual?
+r: Inteiro! O percentual é só para a receita da atividade.
+q: Agora, a pegadinha. Qualquer despesa diminui o lucro real?
+r: Não! Tem que ser necessária à atividade.
+A Clínica e indústria:|mesmo regime?|Compare os lucros|azul
+S fd Real: contabilidade@1:contabilidade; fo Presumido: percentual@2:percentual; fc Arbitrado: escrita sem fé@3:arbitrado
+X E o ganho|de capital?@capital
+O Presumido: ganho<br>de capital entra…|*Inteiro|Com percentual|Percentual: só a atividade@atividade
+O Qualquer despesa<br>é dedutível?|Qualquer|*Só a necessária|Usual e normal@necessária
+Z Margem alta: presumido|Margem baixa: real|Sem escrita: arbitrado
+
+# ltri-04-aula|O lucro que viajou|b
+g: Professor, a fábrica vende por cem, mas vendeu à própria filial de fora por sessenta. Pode?
+n: O preço é ajustado! O lucro não pode fugir para outro país.
+1: São os preços de transferência. Use o preço que estranhos combinariam.
+2: Faltaram quarenta por peça. Essa diferença volta para a base do imposto.
+x: E o prejuízo antigo da empresa?
+q: Mudou o dono e também o ramo. O prejuízo antigo ainda pode ser usado?
+r: Não pode! Mudaram os dois.
+q: Agora, a pegadinha. O resultado da equivalência patrimonial é tributado?
+r: Não é! Ele é excluído da conta.
+A Vende por 100,|à filial, por 60|O lucro viajou!|cre
+S fd Preço entre estranhos@1:estranhos; fc Faltaram R$ 40 por peça@2:quarenta; tc Volta para a base@2:volta
+X E o prejuízo|antigo?@prejuízo
+O Mudou o dono<br>e o ramo:|Usa o prejuízo|*Perde o prejuízo|Os dois mudaram@dois
+O Equivalência patrimonial:|Tributada|*Excluída|Sai da conta@excluído
+Z Preço de estranhos|Diferença volta à base|Dono e ramo: perdeu
+
+# ltri-05-aula|Um lucro, dois tributos|d
+g: Professor, a empresa pagou imposto de renda e também contribuição sobre o mesmo lucro. Pode?
+n: Pode! São dois tributos diferentes, e a Constituição autoriza.
+1: A contribuição sobre o lucro financia a seguridade social.
+2: Ela segue o mesmo caminho do imposto: real, presumido ou arbitrado.
+x: E quem exporta?
+q: A empresa que exporta fica livre da contribuição sobre o lucro?
+r: Não fica! A imunidade é da receita, e não do lucro.
+q: Agora, a pegadinha. Posso descontar essa contribuição do lucro real?
+r: Não pode! Ela não é dedutível.
+A Imposto e contribuição|sobre o mesmo lucro|Pode!|ok
+S fo CSLL: seguridade social@1:seguridade; fd Mesmo regime do IRPJ@2:mesmo; td Real, presumido, arbitrado@2:real
+X E quem|exporta?@exporta
+O Exportador paga CSLL?|*Paga|Não paga|Imune é a receita@receita
+O A CSLL é dedutível?|*Não é|É|Nem do IRPJ, nem dela@dedutível
+Z Dois tributos, um lucro|CSLL: seguridade|Exportou: CSLL incide
+
+# ltri-06-aula|Mais alíquota, mesmo IR|b
+g: Professor, duas lojas venderam igual. Uma tem alíquota bem maior, mas paga quase o mesmo. Como?
+n: Porque ela desconta créditos das compras!
+1: No cumulativo, a alíquota é baixa e não há crédito: três vírgula sessenta e cinco por cento.
+2: No não cumulativo, é nove vírgula vinte e cinco, mas as compras geram crédito.
+x: E se sobrar crédito?
+q: O crédito que sobrou se perde ou passa para o mês seguinte?
+r: Passa! Use depois.
+q: Agora, a pegadinha. O aumento espera o ano seguinte ou só noventa dias?
+r: Só noventa dias! É contribuição.
+A Mesma venda,|alíquotas diferentes|O crédito explica|azul
+S fc Cumulativo: 3,65%@1:cumulativo; tc Sem crédito@1:crédito; fo Não cumulativo: 9,25%@2:nove; to Compras geram crédito@2:geram
+X E se sobrar|crédito?@crédito
+O Crédito que sobrou:|Se perde|*Passa ao mês seguinte|Use depois@depois
+O O aumento espera…|O ano seguinte|*90 dias|É contribuição@noventa
+Z 3,65%: sem crédito|9,25%: com crédito|Aumento: 90 dias
+
+# ltri-07-aula|Só botei na garrafa|d
+g: Professor, a empresa comprou azeite em tambor e pôs em garrafas com a marca dela. Isso é industrializar?
+n: É! Mudou a apresentação do produto.
+1: São cinco operações: transformar, beneficiar, montar, acondicionar e renovar.
+2: Pôr em garrafa é acondicionar. Paga o imposto sobre produtos industrializados.
+x: E a caixa do transporte?
+q: A caixa serve só para transportar. É industrialização?
+r: Não é! Ela não muda a apresentação.
+q: Agora, a pegadinha. Importei um carro para meu uso. Paga esse imposto?
+r: Paga! O Supremo já decidiu.
+A Azeite do tambor|para a garrafa|É industrializar!|ok
+S fd Transformar, beneficiar@1:transformar; fd Montar, renovar@1:montar; fo Acondicionar: a garrafa@2:garrafa
+X E a caixa do|transporte?@transporte
+O Caixa só para<br>transportar:|É industrialização|*Não é|Não muda a apresentação@apresentação
+O Carro importado para<br>uso próprio:|*Paga IPI|Não paga|STF, Tema 643@supremo
+Z 5 operações|Garrafa: acondicionar|Uso próprio: paga
+
+# ltri-08-aula|O imposto que muda hoje|b
+g: Professor, o governo aumentou hoje o imposto sobre empréstimos, e já vale hoje. Pode?
+n: Pode! É o imposto sobre operações financeiras. Ele precisa agir rápido.
+1: Ele não espera noventa dias nem o ano seguinte. E muda por decreto.
+2: O imposto da terra é diferente: precisa de lei e espera os dois prazos.
+x: E a contribuição dos combustíveis?
+q: O governo baixou e depois voltou a alíquota da Cide. Espera noventa dias?
+r: Espera! Só não precisa esperar o ano seguinte.
+q: Agora, a pegadinha. Ouro como aplicação financeira paga ICMS?
+r: Não paga! Só o imposto federal, uma vez.
+A Aumentou hoje,|vale hoje|É o IOF!|ok
+S fo IOF: vale já, por decreto@1:decreto; fc ITR: lei e dois prazos@2:terra
+X E a contribuição dos|combustíveis?@combustíveis
+O A Cide que voltou…|*Espera 90 dias|Vale na hora|Só dispensa o ano@ano
+O Ouro como investimento:|ICMS|*Só IOF|Uma vez, na origem@vez
+Z IOF: na hora|ITR: espera tudo|Cide: 90 dias
+
+# ltri-09-aula|O tributo que aparece|d
+g: Professor, o produto custa cem, e a alíquota é dez por cento. Quanto a pessoa paga?
+n: Cento e dez! O tributo novo é cobrado por fora, e aparece na nota.
+1: É a contribuição sobre bens e serviços, da União. Ela substitui o Pis e a Cofins.
+2: Ela é irmã do imposto dos Estados e Municípios: a mesma base, as mesmas regras.
+x: E a cesta básica?
+q: A cesta básica nacional tem alíquota zero ou reduzida?
+r: Zero! A saúde e a educação é que têm redução.
+q: Agora, a pegadinha. O tributo novo entra na própria base?
+r: Não entra! Por isso é por fora.
+A Custa R$ 100,|alíquota de 10%|Paga R$ 110|ok
+S fd CBS: da União@1:união; td Substitui PIS e Cofins@1:substitui; fo IBS: Estados e Municípios@2:estados; to Mesmas regras@2:regras
+X E a cesta|básica?@básica
+O Cesta básica nacional:|*Alíquota zero|Reduzida em 60%|Saúde e educação: redução@redução
+O A CBS entra na<br>própria base?|*Não entra|Entra|É por fora@fora
+Z Por fora: 100 + 10|CBS e IBS: irmãos|Cesta básica: zero
+
+# ltri-10-aula|O imposto do pecado|b
+g: Professor, cigarro e bebida vão ter um imposto a mais. Para quê?
+n: Para desestimular! É o Imposto Seletivo, da União.
+1: Ele atinge o que faz mal à saúde ou ao meio ambiente.
+2: Incide uma vez só. E não dá crédito a quem revende.
+x: E ele vale na hora?
+q: Um aumento respeita as duas anterioridades?
+r: Respeita! O ano seguinte e os noventa dias.
+q: Agora, a pegadinha. Seletividade e Imposto Seletivo são a mesma coisa?
+r: Não são! Seletividade é técnica. O Seletivo é um tributo.
+A Cigarro e bebida:|imposto a mais?|Para desestimular|cre
+S fc Faz mal à saúde@1:saúde; fc Ou ao meio ambiente@1:ambiente; fd Uma vez só@2:vez; td Sem crédito@2:crédito
+X E ele vale|na hora?@hora
+O O aumento respeita…|*As duas esperas|Nenhuma espera|Ano seguinte e 90 dias@noventa
+O Seletividade é…|O mesmo imposto|*Uma técnica|O Seletivo é um tributo@técnica
+Z Desestimula o consumo|Uma vez, sem crédito|Espera os dois prazos
+
+# ltri-11-aula|Uma guia só|d
+g: Professor, a padaria paga uma guia só. O que vai dentro?
+n: Oito tributos! Da União, do Estado e do Município.
+1: Microempresa fatura até trezentos e sessenta mil por ano. A de pequeno porte, até quatro milhões e oitocentos mil.
+2: Fora da guia ficam o fundo de garantia, o imposto de importação e outros.
+x: E quem tem dívida?
+q: A dívida foi parcelada. Ainda pode entrar no Simples?
+r: Pode! Parcelada, ela fica suspensa.
+q: Agora, a pegadinha. O imposto sobre empréstimos está na guia?
+r: Não está! Paga por fora.
+A A padaria paga|uma guia só|8 tributos dentro|ok
+S fd ME: até R$ 360 mil@1:microempresa; fa EPP: até R$ 4,8 milhões@1:pequeno; fc Fora: FGTS, importação@2:fora
+X E quem|tem dívida?@dívida
+O Dívida parcelada:|*Pode entrar|Não pode|Está suspensa@suspensa
+O O IOF está na guia?|Está|*Não está|Paga por fora@fora
+Z Uma guia: DAS|ME: 360 mil|FGTS fica fora
+
+# adua-01-aula|A aduana em Goiás|b
+g: Professor, um galpão em Goiás guarda mercadoria importada. A aduana manda lá?
+n: Manda! O território aduaneiro é o país inteiro.
+1: Zona primária: porto, aeroporto e ponto de fronteira alfandegados.
+2: Zona secundária: todo o resto, até o mar territorial e o espaço aéreo.
+x: Então todo porto é zona primária?
+q: Um porto que não foi alfandegado é zona primária?
+r: Não é! Precisa ser alfandegado.
+q: Agora, a pegadinha. A zona secundária está fora do controle da aduana?
+r: Não está! Ela também é fiscalizada.
+A Um galpão|em Goiás|A aduana atua!|ok
+S fc Primária: por onde chega@1:primária; tc Porto, aeroporto, fronteira@1:porto; fd Secundária: todo o resto@2:secundária
+X Todo porto é|zona primária?@primária
+O Porto não alfandegado:|*Não é primária|Zona primária|Precisa ser alfandegado@alfandegado
+O Zona secundária tem<br>fiscalização?|*Tem|Não tem|Ela também é fiscalizada@fiscalizada
+Z Aduana: país inteiro|Primária: alfandegada|Secundária: o resto
+
+# adua-02-aula|Faltaram duas caixas|d
+g: Professor, o navio declarou cem caixas, e desceram noventa e oito. Quem percebe?
+n: A conferência final do manifesto! Ela compara o declarado com o que desceu.
+1: O conhecimento de carga descreve cada remessa.
+2: O manifesto reúne tudo o que o veículo traz.
+x: E o veículo, até quando é controlado?
+q: O controle acaba na chegada ou só quando ele sai do país?
+r: Só quando sai! Vai da entrada até a saída.
+q: Agora, a pegadinha. O dono não começou o despacho no prazo. É abandono?
+r: É! Não precisa ter esquecido.
+A Declarou 100,|desceram 98|Confira o manifesto|azul
+S fd Conhecimento: cada remessa@1:remessa; fo Manifesto: a carga toda@2:manifesto
+X E o veículo,|até quando?@quando
+O O controle do veículo<br>acaba…|Na chegada|*Na saída do país|Da entrada até a saída@saída
+O Perdeu o prazo<br>do despacho:|*É abandono|Não é abandono|Não precisa esquecer@esquecido
+Z Conhecimento: remessa|Manifesto: tudo|Perdeu o prazo: abandono
+
+# adua-03-aula|Caiu no canal vermelho|b
+g: Professor, a carga caiu no canal vermelho. O que acontece?
+n: Olham os documentos e também a mercadoria!
+1: Verde: libera direto. Amarelo: só os documentos.
+2: Cinza: olham também o valor, por suspeita de fraude.
+x: E depois de liberar?
+q: Desembaraçou. A Receita ainda pode revisar?
+r: Pode! Desembaraço não é homologação.
+q: Agora, a pegadinha. Cancelei a declaração. A infração some?
+r: Não some! O que foi cometido fica.
+A Caiu no|canal vermelho|Documento e carga|cre
+S fo Verde: libera@1:verde; fa Amarelo: documentos@1:amarelo; fc Vermelho: e a mercadoria@1:documentos; td Cinza: também o valor@2:cinza
+X E depois|de liberar?@liberar
+O Desembaraçou.<br>Ainda pode revisar?|*Pode|Não pode|Não é homologação@homologação
+O Cancelar a declaração<br>apaga a infração?|*Não apaga|Apaga|O que foi feito fica@fica
+Z Verde: libera|Vermelho: abre a carga|Cinza: vê o valor
+
+# adua-04-aula|Os instrumentos do show|d
+g: Professor, a banda trouxe instrumentos para três shows e vai embora. Paga imposto?
+n: Não paga na entrada! É admissão temporária.
+1: O bem entra, fica por um prazo e volta. Os tributos ficam suspensos.
+2: Já o trânsito aduaneiro leva a carga de um lugar a outro, sob controle.
+x: E se a banda quiser ficar mais?
+q: Posso pedir a prorrogação depois do vencimento?
+r: Não pode! Peça antes.
+q: Agora, a pegadinha. A máquina veio para trabalhar aqui por um tempo. Suspende tudo?
+r: Não! No uso econômico, paga em proporção ao tempo.
+A Instrumentos para|três shows|Admissão temporária|ok
+S fo Entra, fica e volta@1:entra; to Tributos suspensos@1:suspensos; fd Trânsito: vai sob controle@2:trânsito
+X E se quiser|ficar mais?@mais
+O Prorrogação: pedir…|*Antes de vencer|Depois de vencer|Sempre antes@antes
+O Máquina para trabalhar:|Suspende tudo|*Paga proporcional|Uso econômico@proporção
+Z Veio e volta: temporária|De um lugar a outro: trânsito|Prorrogue antes
+
+# adua-05-aula|Guardar e pagar depois|b
+g: Professor, quero trazer cinquenta máquinas e pagar os tributos só quando vender. Dá?
+n: Dá! É o entreposto aduaneiro.
+1: A mercadoria fica em recinto controlado, com os tributos suspensos.
+2: Há outros depósitos. Pergunte sempre: para que serve o estoque?
+x: Por exemplo?
+q: Peças para manutenção: depósito especial ou afiançado?
+r: Especial! O afiançado é da companhia estrangeira de transporte.
+q: Agora, a pegadinha. Na loja franca, a venda ao passageiro é suspensa ou isenta?
+r: Isenta! A suspensão vira isenção na venda.
+A Trazer agora,|pagar ao vender|Entreposto!|ok
+S fo Fica em recinto controlado@1:recinto; to Tributos suspensos@1:suspensos; fd Para que serve o estoque?@2:estoque
+X Por|exemplo?@exemplo
+O Peças de manutenção:|*Depósito especial|Afiançado|Afiançado: transportadora@afiançado
+O Loja franca, na venda:|Suspensão|*Isenção|A suspensão vira isenção@vira
+Z Estoque: entreposto|Peças: especial|Loja franca: isenção
+
+# adua-06-aula|O sapato que vai embora|d
+g: Professor, a fábrica importa couro e exporta todos os sapatos. Paga imposto do couro?
+n: Não precisa! O drawback evita exportar tributo.
+1: Vou exportar: suspensão. Já exportei e quero repor: isenção.
+2: Já paguei e exportei: restituição.
+x: E o Recof?
+q: O Recof é um tipo de drawback?
+r: Não é! É um regime de empresa habilitada, com controle contínuo.
+q: Agora, a pegadinha. Exportei e agora vou repor o estoque. É suspensão ou isenção?
+r: Isenção! A exportação já aconteceu.
+A Importa couro,|exporta sapato|Drawback!|ok
+S fd Vou exportar: suspensão@1:suspensão; fo Já exportei: isenção@1:isenção; fc Já paguei: restituição@2:restituição
+X E o|Recof?@recof
+O O Recof é drawback?|É|*Não é|Empresa habilitada@habilitada
+O Já exportei e vou repor:|Suspensão|*Isenção|Já aconteceu@aconteceu
+Z Vou: suspensão|Já fui: isenção|Paguei: restituição
+
+# adua-07-aula|O celular de Manaus|b
+g: Professor, o celular foi montado em Manaus e veio para São Paulo. As peças pagaram imposto?
+n: Pagaram, mas reduzido! Desde que cumprido o processo produtivo básico.
+1: A mercadoria estrangeira entra em Manaus com isenção.
+2: Quando sai para o resto do país, é a internação. Aí muda o tratamento.
+x: E a zona de exportação?
+q: A empresa da zona de processamento de exportação pode vender no Brasil?
+r: Pode! Paga os tributos devidos.
+q: Agora, a pegadinha. Zona Franca e área de livre comércio são iguais?
+r: Não são! Só a Zona Franca tem o polo industrial.
+A Montado em Manaus,|vendido em SP|Imposto reduzido|ok
+S fo Entra com isenção@1:isenção; fc Sai para o país: internação@2:internação; tc Muda o tratamento@2:muda
+X E a zona|de exportação?@exportação
+O Empresa em ZPE vende<br>no Brasil?|*Pode|Não pode|Paga os tributos@tributos
+O ZFM e ALC são iguais?|*Não são|São|Só a ZFM tem o polo@polo
+Z Entra: isenção|Sai: internação|ZPE também vende aqui
+
+# adua-08-aula|Frete entra na conta?|d
+g: Professor, paguei dez mil dólares, mais novecentos de frete e cem de seguro. O imposto é sobre quanto?
+n: Sobre onze mil! É o valor aduaneiro.
+1: Some o preço, o frete e o seguro até o porto de descarga.
+2: E a data que vale é a do registro da declaração.
+x: E a amostra grátis?
+q: O brinde veio de graça. Está livre do imposto?
+r: Não está! Grátis não é isento.
+q: Agora, a pegadinha. Produto brasileiro que foi e voltou paga imposto?
+r: Em regra, paga! Há exceções, como a devolução por defeito.
+A 10.000 + 900 + 100|qual é a base?|US$ 11.000|ok
+S fd Preço, frete e seguro@1:frete; fo Até o porto de descarga@1:descarga; fc Data: registro da declaração@2:registro
+X E a amostra|grátis?@grátis
+O Brinde de graça:|Livre|*Tributável|Grátis não é isento@isento
+O Produto brasileiro<br>que voltou:|Nunca paga|*Em regra, paga|Exceção: defeito@defeito
+Z Preço + frete + seguro|Data: registro|Grátis não é isento
+
+# adua-09-aula|Tributo em cima de tributo|b
+g: Professor, já calculei o imposto de importação. Acabou?
+n: Não acabou! Ele entra na base do próximo.
+1: Primeiro, o valor aduaneiro. Depois, o imposto de importação.
+2: Aí vem o imposto sobre produtos industrializados, sobre a soma dos dois.
+x: E o ICMS?
+q: O Pis e a Cofins da importação levam o ICMS na base?
+r: Não levam! O Supremo decidiu.
+q: Agora, a pegadinha. O direito antidumping é tributo?
+r: Não é! É uma medida de defesa comercial.
+A Imposto de importação|calculado|Não acabou!|cre
+S fd 1º: valor aduaneiro@1:valor; fa 2º: II@1:importação; fc 3º: IPI, sobre a soma@2:soma
+X E o|ICMS?@icms
+O PIS e Cofins levam<br>o ICMS na base?|Levam|*Não levam|Decisão do STF@supremo
+O Antidumping é tributo?|*Não é|É|Defesa comercial@defesa
+Z Valor aduaneiro primeiro|II entra na base do IPI|Antidumping: não é tributo
+
+# adua-10-aula|A mala de mil e seiscentos|d
+g: Professor, voltei de avião com mil e seiscentos dólares em compras. Quanto pago?
+n: Trezentos dólares! Só o excesso é tributado.
+1: A cota por via aérea é de mil dólares. O excesso é de seiscentos.
+2: O imposto é metade do excesso: trezentos.
+x: E se eu dividir com meu marido?
+q: O casal pode juntar as duas cotas para um só bem?
+r: Não pode! A cota é individual.
+q: Agora, a pegadinha. Dez celulares iguais são bagagem?
+r: Não são! Isso indica comércio.
+A US$ 1.600 na mala,|de avião|Paga US$ 300|cre
+S fo Cota aérea: US$ 1.000@1:mil; fd Excesso: US$ 600@1:seiscentos; fc Metade: US$ 300@2:trezentos
+X E dividir com|o marido?@marido
+O Juntar duas cotas<br>para um só bem?|*Não pode|Pode|A cota é individual@individual
+O 10 celulares iguais:|São bagagem|*Não são|Indica comércio@comércio
+Z Cota: US$ 1.000|50% do excesso|Cota não se junta
+
+# adua-11-aula|O fundo falso|b
+g: Professor, o caminhão trazia eletrônicos num fundo falso. O dono disse que não sabia. Perde tudo?
+n: A mercadoria, perde! O caminhão depende da responsabilidade do dono.
+1: A infração não precisa de intenção, em regra.
+2: Mas, para perder o veículo, é preciso demonstrar a responsabilidade do dono.
+x: E se ele pagar o tributo?
+q: Pagou o tributo depois. O perdimento cai?
+r: Não cai! Não depende do pagamento.
+q: Agora, a pegadinha. O valor do caminhão e o da carga são comparados?
+r: São! A proporção conta.
+A Fundo falso|com eletrônicos|Perde a mercadoria|cre
+S fc Infração: sem intenção@1:intenção; fd Veículo: provar a culpa@2:veículo; td Responsabilidade do dono@2:responsabilidade
+X E se ele pagar|o tributo?@pagar
+O Pagou o tributo depois:|*Não cai|O perdimento cai|Não depende disso@depende
+O Compara o valor<br>do veículo e da carga?|*Compara|Não compara|A proporção conta@proporção
+Z Mercadoria: perdida|Veículo: ver o dono|Pagar não apaga
+
+# adua-12-aula|Apreenderam a carga|d
+g: Professor, a Receita apreendeu a carga. O dono pode se defender?
+n: Pode! Ele recebe o auto de infração e faz a impugnação.
+1: Hoje há duas instâncias. Perdeu na primeira, recorre à segunda.
+2: Já a defesa comercial é outra coisa: protege a indústria do país.
+x: E o produto vendido muito barato?
+q: Veio com preço de dumping, mas não causou dano. Cabe o direito antidumping?
+r: Não cabe! Precisa haver dano.
+q: Agora, a pegadinha. O direito antidumping é uma multa?
+r: Não é! Nem multa, nem tributo.
+A Apreenderam a carga.|E agora?|Dá para se defender|ok
+S fo Auto e impugnação@1:duas; fd Duas instâncias@1:instâncias; fc Defesa comercial: indústria@2:indústria
+X E o produto|barato demais?@barato
+O Dumping sem dano:|Cabe a medida|*Não cabe|Precisa haver dano@dano
+O Antidumping é multa?|*Não é|É|Nem multa, nem tributo@tributo
+Z Apreendeu: impugne|Duas instâncias|Dumping exige dano
+
+# adua-13-aula|Por que ela passa rápido?|b
+g: Professor, duas empresas importam o mesmo produto. Uma libera em horas. Por quê?
+n: Ela pode ser um operador econômico autorizado!
+1: É a empresa certificada: baixo risco e regras em dia.
+2: A aduana gasta tempo com quem tem risco. Quem é confiável passa mais rápido.
+x: Então ela não é fiscalizada?
+q: O operador autorizado fica livre da fiscalização?
+r: Não fica! Só é fiscalizado com menos frequência.
+q: Agora, a pegadinha. O Remessa Conforme é o mesmo programa?
+r: Não é! Ele é do comércio eletrônico.
+A Uma libera em horas,|a outra, em dias|Ela é OEA|ok
+S fo Certificada: baixo risco@1:certificada; to Regras em dia@1:regras; fd Confiável passa rápido@2:confiável
+X Então não é|fiscalizada?@fiscalizada
+O OEA fica livre<br>da fiscalização?|*Não fica|Fica|Menos frequência@frequência
+O Remessa Conforme é OEA?|É|*Não é|Comércio eletrônico@eletrônico
+Z OEA: baixo risco|Ainda é fiscalizada|Remessa: compras online
