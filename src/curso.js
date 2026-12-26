@@ -1,5 +1,6 @@
 // Configuração do curso. Numa central nova, o que muda está aqui e em src/data/ (edital e conteúdo).
 // Não coloque aqui nada que imite o órgão (brasão, logotipo, nome de domínio): o projeto é independente.
+// Exceção: o ícone usa o símbolo da Receita, por decisão do dono em 25/12/2026. O aviso "sem vínculo" fica no app.
 export const CURSO = {
   id: 'rfb',                         // curto, minúsculo, sem espaço. É o endereço (/rfb/) e a chave do progresso salvo.
   sigla: 'RFB',                   // aparece no topo: "Curso: RFB · cargo"
